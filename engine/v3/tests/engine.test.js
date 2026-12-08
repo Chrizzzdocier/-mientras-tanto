@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { validateAdventure } from '../src/schema.js';
+import { fresh, restore, createStore } from '../src/session.js';
+import { attempt, evaluate } from '../src/rules.js';
+const story=JSON.parse(readFileSync(new URL('../content/receta-secreta.json', import.meta.url)));
+test('adventure schema has valid references',()=>assert.deepEqual(validateAdventure(story),[]));
+test('broken dependencies are rejected',()=>{const copy=structuredClone(story);copy.mechanics[1].requires=['missing'];assert.match(validateAdventure(copy).join(','),/dependencia desconocida/);});
+test('checkpoint restores exact dialogue and partial mechanism',()=>{const s=fresh(story);s.page='person:nico';s.history=['home','hub','suspects'];s.selectedDialogue='2-1';s.talked=['2-1'];s.puzzles.folder='ct';assert.deepEqual(restore(JSON.stringify(s),story),s);});
+test('incompatible save safely starts a fresh adventure',()=>{const s=fresh(story);s.contentVersion='1.0.0';assert.deepEqual(restore(JSON.stringify(s),story),fresh(story));assert.deepEqual(restore('{bad',story),fresh(story));});
+test('restricted storage reports lack of persistence without blocking play',()=>{const storage={getItem(){throw Error('blocked')},setItem(){throw Error('blocked')}};const store=createStore(storage,story);store.save(fresh(story));assert.equal(store.available(),false);});
+test('mechanisms require prerequisites and do not reveal on wrong answer',()=>{const s=fresh(story);assert.equal(attempt(story,s,'folder','cts').ok,false);assert.equal(attempt(story,s,'lock','111').ok,false);assert.equal(attempt(story,s,'lock','372').ok,true);assert.equal(attempt(story,s,'folder','cts').ok,true);assert.ok(s.seen.includes('recipe'));});
+test('normal and expert require independent evidence and dialogues',()=>{const s=fresh(story);s.seen=['clock','audit','recipe','delivery','video'];s.talked=['3-1'];s.proof=[...s.seen];s.suspect='vera';assert.equal(evaluate(story,s).ok,true);s.mode='expert';assert.equal(evaluate(story,s).ok,false);s.talked.push('0-1','1-1','2-0','2-1');assert.equal(evaluate(story,s).ok,true);s.proof=[];assert.equal(evaluate(story,s).ok,false);});
+test('each difficulty has solvable evidence and dialogue references',()=>{for(const mode of Object.keys(story.modes)){const s=fresh(story,mode);s.seen=[...story.modes[mode].required];s.talked=[...story.modes[mode].dialogue];s.proof=[...s.seen];s.suspect='vera';assert.equal(evaluate(story,s).ok,true);}});
