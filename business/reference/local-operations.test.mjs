@@ -1,0 +1,12 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {state,recordManualPayment,addMonthUTC,queue,overview} from './local-operations.mjs';
+const now=Date.UTC(2026,11,8),d=86400000;const r={id:'a',paidUntil:now+10*d,payments:[]};const p={id:'p1',restaurantId:'a',amount:30000,method:'transfer'};
+test('early renewal preserves time',()=>assert.equal(recordManualPayment(r,p,now).paidUntil,addMonthUTC(r.paidUntil)));
+test('late renewal starts now',()=>assert.equal(recordManualPayment({...r,paidUntil:now-d},p,now).paidUntil,addMonthUTC(now)));
+test('month end clamps',()=>assert.equal(addMonthUTC(Date.UTC(2027,0,31)),Date.UTC(2027,1,28)));
+test('duplicate id idempotent',()=>{let a=recordManualPayment(r,p,now);assert.equal(recordManualPayment(a,p,now),a)});
+test('wrong restaurant rejected',()=>assert.throws(()=>recordManualPayment(r,{...p,restaurantId:'b'},now)));
+test('manual suspension survives payment',()=>assert.equal(state(recordManualPayment({...r,suspended:true},p,now),now),'suspended'));
+test('grace boundary',()=>{assert.equal(state({...r,paidUntil:now},now),'grace');assert.equal(state({...r,paidUntil:now-3*d},now),'expired')});
+test('cancelled cannot renew without explicit action',()=>assert.throws(()=>recordManualPayment({...r,cancelled:true},p,now)));
+test('reminder deduplication key stable',()=>assert.equal(queue({...r,paidUntil:now+d},now).key,queue({...r,paidUntil:now+d},now+d/2).key));
+test('50 accounts summarized without individual actions',()=>assert.equal(overview(Array.from({length:50},(_,i)=>({...r,id:String(i)})),now).active,50));
