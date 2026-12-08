@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 2,
+  "adventures": [
+    {
+      "id": "receta-secreta",
+      "file": "receta-secreta.json",
+      "title": "El robo de la receta secreta",
+      "status": "Investigación clásica",
+      "category": "misterio",
+      "engine": "mystery",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 5,
+        "max": 12
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "3.0.1"
+    },
+    {
+      "id": "C01",
+      "file": "C01.json",
+      "title": "El mural que cambió de acera",
+      "status": "Misterio visual",
+      "category": "misterio",
+      "engine": "mystery",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 5,
+        "max": 12
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "1.0.0-prototype"
+    },
+    {
+      "id": "C07",
+      "file": "C07.json",
+      "title": "El menú del lunes imposible",
+      "status": "Misterio narrativo",
+      "category": "misterio",
+      "engine": "mystery",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 5,
+        "max": 12
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "3.3.0"
+    },
+    {
+      "id": "A06",
+      "file": "A06.json",
+      "title": "Biblioteca sin pasillos",
+      "status": "Acertijo espacial",
+      "category": "escape",
+      "engine": "escape",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 5,
+        "max": 15
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "3.3.0"
+    },
+    {
+      "id": "ER05",
+      "file": "ER05.json",
+      "title": "Cámara de niebla de papel",
+      "status": "Acertijo óptico",
+      "category": "escape",
+      "engine": "escape",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 3,
+        "max": 15
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "3.3.0"
+    },
+    {
+      "id": "ME01",
+      "file": "ME01.json",
+      "title": "La valija de la marea",
+      "description": "El correo del puerto llega flotando. Cuando crucen las rampas, entrega cada valija al muelle de su sello.",
+      "status": "Escapes breves",
+      "category": "microescape",
+      "engine": "escape",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 6
+      },
+      "duration": {
+        "min": 3,
+        "max": 5
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "1.5.0"
+    },
+    {
+      "id": "ME02",
+      "file": "ME02.json",
+      "title": "El teatro de las sombras",
+      "description": "Falta una función para el cierre del teatro. Repara la linterna y recupera las siluetas del telón.",
+      "status": "Escapes breves",
+      "category": "microescape",
+      "engine": "escape",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 6
+      },
+      "duration": {
+        "min": 3,
+        "max": 5
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "1.5.0"
+    },
+    {
+      "id": "S01",
+      "file": "social.json",
+      "title": "La primera sobremesa",
+      "description": "Para romper el hielo sin interrogatorio: pequeños gustos, escenas inventadas y planes improbables.",
+      "status": "En un celular compartido",
+      "category": "citas",
+      "engine": "social",
+      "ageMin": 13,
+      "players": {
+        "min": 2,
+        "max": 2
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [],
+      "confidence": {
+        "min": 1,
+        "max": 3
+      },
+      "playable": true,
+      "contentVersion": "1.5.0"
+    },
+    {
+      "id": "S02",
+      "file": "social.json",
+      "title": "Nuestro pequeño equipo",
+      "description": "Complicidad en parejas mediante planes diminutos, predicciones juguetonas y recuerdos que quieran compartir.",
+      "status": "En un celular compartido",
+      "category": "parejas",
+      "engine": "social",
+      "ageMin": 13,
+      "players": {
+        "min": 2,
+        "max": 2
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [],
+      "confidence": {
+        "min": 1,
+        "max": 3
+      },
+      "playable": true,
+      "contentVersion": "1.5.0"
+    },
+    {
+      "id": "S03",
+      "file": "social.json",
+      "title": "¿Lo cuentas o lo inventas?",
+      "description": "Verdad o reto de mesa: recuerdos ligeros y pequeñas improvisaciones que nunca obligan a actuar.",
+      "status": "En un celular compartido",
+      "category": "verdad_reto",
+      "engine": "social",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [],
+      "confidence": {
+        "min": 1,
+        "max": 3
+      },
+      "playable": true,
+      "contentVersion": "1.5.0"
+    },
+    {
+      "id": "S04",
+      "file": "social.json",
+      "title": "Ese papel te queda",
+      "description": "¿Quién es más probable? La mesa reparte papeles ficticios, siempre en positivo y con derecho a elegir un personaje inventado.",
+      "status": "En un celular compartido",
+      "category": "camaraderia",
+      "engine": "social",
+      "ageMin": 6,
+      "players": {
+        "min": 3,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [],
+      "confidence": {
+        "min": 1,
+        "max": 3
+      },
+      "playable": true,
+      "contentVersion": "1.5.0"
+    },
+    {
+      "id": "S05",
+      "file": "social.json",
+      "title": "Elige tu absurdo",
+      "description": "Dos opciones igual de improbables. Los argumentos breves importan más que ponerse de acuerdo.",
+      "status": "En un celular compartido",
+      "category": "dilemas",
+      "engine": "social",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [],
+      "confidence": {
+        "min": 1,
+        "max": 3
+      },
+      "playable": true,
+      "contentVersion": "1.5.0"
+    },
+    {
+      "id": "S06",
+      "file": "social.json",
+      "title": "Misión entre platos",
+      "description": "Cooperación de mesa: construir en voz baja, proponer alternativas y terminar la misión a su manera.",
+      "status": "En un celular compartido",
+      "category": "familia",
+      "engine": "social",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [],
+      "confidence": {
+        "min": 1,
+        "max": 3
+      },
+      "playable": true,
+      "contentVersion": "1.5.0"
+    }
+  ]
+}

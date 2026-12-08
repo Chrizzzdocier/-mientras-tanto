@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "id": "ME01",
+  "catalogId": "ME01",
+  "contentVersion": "1.5.0",
+  "type": "escape",
+  "family": "Microescape de planificación espacial",
+  "title": "La valija de la marea",
+  "tagline": "El correo del puerto llega flotando. Cuando crucen las rampas, entrega cada valija al muelle de su sello.",
+  "characters": [],
+  "mechanics": [],
+  "claims": [],
+  "comparisons": [
+    {
+      "id": "marea-vigente",
+      "left": "parte",
+      "right": "anuncio",
+      "relations": [
+        {
+          "id": "a",
+          "label": "Los dos avisos describen la misma marea."
+        },
+        {
+          "id": "b",
+          "label": "El cierre pertenece al turno anterior."
+        }
+      ],
+      "correctRelation": "b",
+      "explanation": "El aviso ANCLA y el parte OLA se refieren a turnos distintos; hoy se puede usar el carril C."
+    }
+  ],
+  "recipes": [
+    {
+      "id": "unir-guia",
+      "inputs": [
+        "croquis-papel",
+        "placa-sello"
+      ],
+      "output": "guia-marea",
+      "reveals": "hoja-guia",
+      "feedback": "El sello OLA encaja con el plano. El tablero de rampa ya es operable."
+    }
+  ],
+  "objects": [
+    {
+      "id": "croquis-papel",
+      "title": "Croquis troquelado",
+      "sceneId": "caseta",
+      "initialState": "suelto",
+      "collectible": true,
+      "requires": [
+        "croquis"
+      ]
+    },
+    {
+      "id": "placa-sello",
+      "title": "Sello OLA",
+      "sceneId": "embarque",
+      "initialState": "suelto",
+      "collectible": true,
+      "requires": [
+        "manifiesto"
+      ]
+    },
+    {
+      "id": "guia-marea",
+      "title": "Guía de rampa",
+      "sceneId": "caseta",
+      "initialState": "ausente"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "caseta",
+      "title": "Caseta de mareas",
+      "theme": "diorama",
+      "art": {
+        "src": "./assets/microescapes/muelle-caseta.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          224
+        ]
+      },
+      "objects": [
+        {
+          "evidenceId": "parte",
+          "x": 27,
+          "y": 46
+        },
+        {
+          "evidenceId": "croquis",
+          "x": 69,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "embarque",
+      "title": "Embarcadero",
+      "theme": "diorama",
+      "art": {
+        "src": "./assets/microescapes/muelle-canal.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          224
+        ]
+      },
+      "objects": [
+        {
+          "evidenceId": "manifiesto",
+          "x": 31,
+          "y": 31
+        },
+        {
+          "evidenceId": "anuncio",
+          "x": 73,
+          "y": 59
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "parte",
+      "title": "Parte de esta marea",
+      "summary": "La compuerta inferior está abierta.",
+      "detail": "Lleva sello OLA. La compuerta de servicio inferior sigue libre, pero solo las boyas pueden permanecer sobre el carril C.",
+      "sceneId": "caseta"
+    },
+    {
+      "id": "croquis",
+      "title": "Croquis troquelado",
+      "summary": "El fondo de la guía tiene dos huecos.",
+      "detail": "El plano desnudo no muestra dónde acaba cada pieza. El sello FARO pertenece a B4, el sobre CARTA a B1.",
+      "sceneId": "caseta"
+    },
+    {
+      "id": "manifiesto",
+      "title": "Manifiesto de carga",
+      "summary": "Dos valijas viajan por rieles diferentes.",
+      "detail": "Faro: filas A y B. Carta: filas B y C. Las boyas viajan por columnas pintadas y deben estacionarse abajo.",
+      "sceneId": "embarque"
+    },
+    {
+      "id": "anuncio",
+      "title": "Cartel del cambio anterior",
+      "summary": "La marca de ancla corresponde al último turno.",
+      "detail": "Con sello ANCLA se cerraba el carril inferior. El papel está seco y quedó bajo el aviso de la última marea.",
+      "sceneId": "embarque"
+    },
+    {
+      "id": "hoja-guia",
+      "title": "Guía compuesta",
+      "summary": "El plano y el sello identifican rutas y destinos.",
+      "detail": "Las valijas no pueden compartir casilla. En la guía, las metas de Faro y Carta se indican con sus sellos; las boyas deben volver al carril inferior sin cambiar de columna.",
+      "sceneId": "caseta"
+    }
+  ],
+  "escape": {
+    "kind": "board",
+    "cells": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "pieces": [
+      {
+        "id": "faro",
+        "title": "Valija Faro",
+        "symbol": "▲",
+        "asset": "./assets/microescapes/ficha-faro.svg",
+        "allowedRows": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "id": "carta",
+        "title": "Valija Carta",
+        "symbol": "✉",
+        "asset": "./assets/microescapes/ficha-carta.svg",
+        "allowedRows": [
+          "B",
+          "C"
+        ],
+        "forbidEdges": [
+          [
+            "B2",
+            "B3"
+          ]
+        ]
+      },
+      {
+        "id": "s2",
+        "title": "Boya de dos muescas",
+        "symbol": "Ⅱ",
+        "asset": "./assets/microescapes/ficha-boyadoble.svg",
+        "allowedCols": [
+          2
+        ]
+      },
+      {
+        "id": "s3",
+        "title": "Boya de tres muescas",
+        "symbol": "Ⅲ",
+        "asset": "./assets/microescapes/ficha-boyatriple.svg",
+        "allowedCols": [
+          3
+        ]
+      }
+    ],
+    "goals": {
+      "faro": "B4",
+      "carta": "B1",
+      "s2": "C2",
+      "s3": "C3"
+    },
+    "variants": {
+      "casual": {
+        "positions": {
+          "faro": "B1",
+          "carta": "B4",
+          "s2": "B2",
+          "s3": "B3"
+        },
+        "hints": [
+          "Encaja el sello OLA en el croquis antes de usar las rampas.",
+          "La valija Faro puede salir de B1 por arriba; la Carta puede salir de B4 por abajo.",
+          "Despeja C2 y C3 hasta pasar la Carta; estaciona ambas boyas abajo al final."
+        ]
+      },
+      "normal": {
+        "positions": {
+          "faro": "B1",
+          "carta": "B4",
+          "s2": "C2",
+          "s3": "B3"
+        },
+        "hints": [
+          "El sello del manifiesto y el croquis completan la guía.",
+          "Si la boya tapa la vía C, llévala temporalmente a B.",
+          "Faro cruza por A. Carta recorre C4 → C3 → C2 → C1 y luego B1; baja las boyas después."
+        ]
+      },
+      "expert": {
+        "positions": {
+          "faro": "B1",
+          "carta": "B4",
+          "s2": "C2",
+          "s3": "C3"
+        },
+        "hints": [
+          "Compara los dos avisos: uno pertenece a la marea anterior.",
+          "B2–B3 es un paso cerrado para Carta; la vía C ofrece un rodeo si levantas las boyas.",
+          "Faro recorre la vía A. Sube ambas boyas solo a B; cuando la Carta llegue a B1 bájalas a C."
+        ]
+      }
+    },
+    "boardRequires": {
+      "casual": [
+        "hoja-guia"
+      ],
+      "normal": [
+        "hoja-guia"
+      ],
+      "expert": [
+        "hoja-guia"
+      ]
+    },
+    "messages": {
+      "blockedBoard": "Combina el croquis y el sello antes de mover las valijas.",
+      "unresolved": "Manda cada valija a su muelle y devuelve las boyas al carril de reposo."
+    }
+  },
+  "modes": {
+    "casual": {
+      "required": [
+        "parte",
+        "croquis",
+        "manifiesto"
+      ],
+      "dialogue": [],
+      "objectives": [],
+      "requiredObjects": [
+        "guia-marea"
+      ]
+    },
+    "normal": {
+      "required": [
+        "parte",
+        "croquis",
+        "manifiesto"
+      ],
+      "dialogue": [],
+      "objectives": [],
+      "requiredObjects": [
+        "guia-marea"
+      ]
+    },
+    "expert": {
+      "required": [
+        "parte",
+        "croquis",
+        "manifiesto"
+      ],
+      "dialogue": [],
+      "objectives": [],
+      "requiredObjects": [
+        "guia-marea"
+      ],
+      "requiredInterpretations": [
+        "marea-vigente"
+      ]
+    }
+  },
+  "presentation": {
+    "label": "Cruce de marea",
+    "mechanisms": [
+      "Ensamblar la guía",
+      "Planificar un cruce con piezas que no pueden ocupar el mismo espacio"
+    ],
+    "goal": "Envía ambas valijas a sus muelles. Devuelve las boyas a su carril de reposo.",
+    "description": "Faro usa A/B. Carta usa B/C, pero no cruza entre B2 y B3. Las boyas nunca cambian de columna.",
+    "durationMinutes": [
+      3,
+      5
+    ],
+    "players": [
+      1,
+      6
+    ],
+    "eyebrow": "PUERTO · MECANISMO INTERACTIVO",
+    "boardComplete": "Las valijas llegaron y las boyas están en reposo.",
+    "modeDescriptions": {
+      "casual": "Valijas cruzadas y boyas en tránsito",
+      "normal": "Una boya debe ceder el paso",
+      "expert": "Coteja avisos de marea contradictorios"
+    },
+    "solveLabel": "Comprobar salida",
+    "winTitle": "El embarque está listo"
+  },
+  "conclusion": {
+    "text": "Dos chasquidos en los muelles. Las valijas llegan secas, y las boyas descansan en sus nichos. La marea hizo su trabajo; tú hiciste el resto."
+  }
+}

@@ -1,0 +1,23 @@
+.board-goals{display:flex;gap:.3rem 1rem;flex-wrap:wrap;padding-left:1.2rem;margin:.5rem 0}
+.board-grid[data-cols="1"]{grid-template-columns:repeat(1,minmax(0,1fr))}
+.board-grid[data-cols="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.board-grid[data-cols="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+.board-grid[data-cols="5"]{grid-template-columns:repeat(5,minmax(0,1fr))}
+.board-grid[data-cols="6"]{grid-template-columns:repeat(6,minmax(0,1fr))}
+.board-grid[data-cols="5"],.board-grid[data-cols="6"]{overflow-x:auto;grid-auto-rows:minmax(55px,auto);grid-template-columns:repeat(5,minmax(44px,1fr))}
+.board-grid[data-cols="6"]{grid-template-columns:repeat(6,minmax(44px,1fr))}
+.board-cell{overflow-wrap:anywhere}
+.layer-card.layer-art-card{display:block}
+.layer-examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:.6rem 0}
+.layer-example{padding:.5rem;margin:0;background:#192e34;border:1px solid #81988e;border-radius:10px;min-width:0;text-align:center}
+.layer-example figcaption{line-height:1.25}
+.layer-example small{display:block;margin-top:.2rem;color:#ece7d8}
+.layer-sheet.layer-illustration{border:none;box-shadow:none;background:none;width:60px;height:60px;margin:.4rem auto;transform:rotate(var(--turn,0deg)) scaleX(var(--mirror,1))}
+.layer-illustration img{width:100%;height:100%;object-fit:contain}
+.scene-stage:has(.landscape-art){aspect-ratio:45/28}
+.scene-stage .pin:active{transform:translate(-50%,-50%) scale(.98)}
+/* El aviso se anuncia sin interceptar toques. El espacio inferior permite
+   desplazar la última acción por encima del aviso y de la barra fija. */
+#app>.toast{pointer-events:none}
+#app:has(>.toast){padding-bottom:calc(220px + env(safe-area-inset-bottom))}
+.header button,.bottom button{min-width:44px}

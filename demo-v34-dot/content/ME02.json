@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "id": "ME02",
+  "catalogId": "ME02",
+  "contentVersion": "1.5.0",
+  "type": "escape",
+  "family": "Microescape de transformación visual",
+  "title": "El teatro de las sombras",
+  "tagline": "Falta una función para el cierre del teatro. Repara la linterna y recupera las siluetas del telón.",
+  "characters": [],
+  "mechanics": [],
+  "claims": [],
+  "comparisons": [
+    {
+      "id": "orden-vigente",
+      "left": "ficha",
+      "right": "estreno",
+      "relations": [
+        {
+          "id": "a",
+          "label": "Cometa debe verificarse antes que Hoja en todas las funciones."
+        },
+        {
+          "id": "b",
+          "label": "El orden descrito solo aplica al ensayo."
+        }
+      ],
+      "correctRelation": "b",
+      "explanation": "La CAMPANA no es el sello del estreno. Se acepta cualquier orden de capas."
+    }
+  ],
+  "recipes": [
+    {
+      "id": "crear-difusor",
+      "inputs": [
+        "aro",
+        "calco"
+      ],
+      "output": "difusor",
+      "reveals": "luz-preparada",
+      "feedback": "El calco quedó tenso dentro del aro. Instálalo delante de la linterna."
+    }
+  ],
+  "objects": [
+    {
+      "id": "aro",
+      "title": "Aro de cartón",
+      "sceneId": "bastidores",
+      "initialState": "suelto",
+      "collectible": true,
+      "requires": [
+        "gobo"
+      ]
+    },
+    {
+      "id": "calco",
+      "title": "Papel de calco",
+      "sceneId": "cabina",
+      "initialState": "suelto",
+      "collectible": true,
+      "requires": [
+        "mesa"
+      ]
+    },
+    {
+      "id": "difusor",
+      "title": "Difusor de luz",
+      "sceneId": "cabina",
+      "initialState": "ausente"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "bastidores",
+      "title": "Detrás del telón",
+      "theme": "diorama",
+      "art": {
+        "src": "./assets/microescapes/teatro-bastidores.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          224
+        ]
+      },
+      "objects": [
+        {
+          "evidenceId": "gobo",
+          "x": 28,
+          "y": 52
+        },
+        {
+          "evidenceId": "ficha",
+          "x": 77,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "cabina",
+      "title": "Cabina de luz",
+      "theme": "diorama",
+      "art": {
+        "src": "./assets/microescapes/teatro-cabina.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          224
+        ]
+      },
+      "objects": [
+        {
+          "evidenceId": "mesa",
+          "x": 31,
+          "y": 43
+        },
+        {
+          "evidenceId": "estreno",
+          "x": 73,
+          "y": 72
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "gobo",
+      "title": "Molde de cartón",
+      "summary": "El aro negro sujeta las placas.",
+      "detail": "Es un aro de cartón firme. Tiene dos pestañas que ajustan en la cabina.",
+      "sceneId": "bastidores"
+    },
+    {
+      "id": "ficha",
+      "title": "Ficha de la función",
+      "summary": "El estreno vigente lleva un sello de luna.",
+      "detail": "El sello LUNA identifica la función de hoy. Un programa con sello campana pertenece a un ensayo.",
+      "sceneId": "bastidores"
+    },
+    {
+      "id": "mesa",
+      "title": "Papel de calco",
+      "summary": "Es traslúcido y dispersa la luz.",
+      "detail": "El calco difumina la luz directa. El molde de cartón lo mantiene lejos de la lámpara.",
+      "sceneId": "cabina"
+    },
+    {
+      "id": "estreno",
+      "title": "Programa de ensayo",
+      "summary": "El sello CAMPANA no coincide con la ficha.",
+      "detail": "En el ensayo se proyectó el Cometa antes que la Hoja. En el estreno las capas se verifican sin orden fijo.",
+      "sceneId": "cabina"
+    },
+    {
+      "id": "luz-preparada",
+      "title": "Difusor preparado",
+      "summary": "Vuelve a verse el contorno de referencia.",
+      "detail": "Ahora se podrá hacer coincidir la marca negra de cada placa con su contorno trazado. No basta con apuntar el pico: comprueba también de qué lado queda su marca.",
+      "sceneId": "cabina"
+    }
+  ],
+  "escape": {
+    "kind": "layers",
+    "installObject": "difusor",
+    "layers": [
+      {
+        "id": "hoja",
+        "title": "Hoja",
+        "mark": "Punta con una muesca",
+        "asset": "./assets/microescapes/placa-hoja.svg",
+        "target": {
+          "rotation": 1,
+          "flipped": false
+        },
+        "hintShape": "El pico apunta a la derecha y la muesca queda abajo.",
+        "appearance": {
+          "sideMark": "Muesca",
+          "initialSide": 1
+        }
+      },
+      {
+        "id": "cometa",
+        "title": "Cometa",
+        "mark": "Pico y una cola corta",
+        "asset": "./assets/microescapes/placa-cometa.svg",
+        "target": {
+          "rotation": 0,
+          "flipped": true
+        },
+        "hintShape": "El pico sigue arriba y la cola cambia de izquierda a derecha.",
+        "appearance": {
+          "sideMark": "Cola",
+          "initialSide": 3
+        }
+      },
+      {
+        "id": "ave",
+        "title": "Ave",
+        "mark": "Pico con ala desigual",
+        "asset": "./assets/microescapes/placa-ave.svg",
+        "target": {
+          "rotation": 3,
+          "flipped": true
+        },
+        "hintShape": "El pico queda a la izquierda y el ala larga, arriba.",
+        "appearance": {
+          "sideMark": "Ala larga",
+          "initialSide": 3
+        }
+      }
+    ],
+    "variants": {
+      "casual": {
+        "layers": [
+          "hoja",
+          "cometa"
+        ],
+        "hints": [
+          "Reúne el aro y el papel de calco en los dos espacios.",
+          "Compara el pico y la marca lateral con el contorno claro.",
+          "Gira Hoja una vez a la derecha y refleja Cometa sin girarlo."
+        ]
+      },
+      "normal": {
+        "layers": [
+          "hoja",
+          "cometa",
+          "ave"
+        ],
+        "hints": [
+          "Une el aro con el calco; instala el difusor.",
+          "En el Ave, orienta primero el pico; luego compara sus dos alas.",
+          "En Ave, refleja la placa y gira tres cuartos. Hoja gira un cuarto y Cometa solo se refleja."
+        ]
+      },
+      "expert": {
+        "layers": [
+          "hoja",
+          "cometa",
+          "ave"
+        ],
+        "hints": [
+          "La ficha de hoy y el programa antiguo no llevan el mismo sello. Compáralos.",
+          "Resuelve cada placa por su forma asimétrica, no por el color.",
+          "Hoja: Gira 1. Cometa: refleja. Ave: refleja y gira 3. El orden de verificación es libre."
+        ]
+      }
+    },
+    "messages": {
+      "installNeeded": "Combina el aro con el papel de calco e instala el difusor.",
+      "installed": "Difusor instalado. Compara las siluetas y las marcas.",
+      "blockedLayer": "Primero instala el difusor para habilitar la linterna.",
+      "unresolved": "Ajusta y registra todas las placas activas."
+    }
+  },
+  "modes": {
+    "casual": {
+      "required": [
+        "gobo",
+        "mesa"
+      ],
+      "dialogue": [],
+      "objectives": [],
+      "requiredObjects": [
+        "difusor"
+      ]
+    },
+    "normal": {
+      "required": [
+        "gobo",
+        "mesa"
+      ],
+      "dialogue": [],
+      "objectives": [],
+      "requiredObjects": [
+        "difusor"
+      ]
+    },
+    "expert": {
+      "required": [
+        "gobo",
+        "mesa"
+      ],
+      "dialogue": [],
+      "objectives": [],
+      "requiredObjects": [
+        "difusor"
+      ],
+      "requiredInterpretations": [
+        "orden-vigente"
+      ]
+    }
+  },
+  "presentation": {
+    "label": "Linterna de proyección",
+    "mechanisms": [
+      "Construir el difusor",
+      "Alinear contornos mediante rotación y reflejo"
+    ],
+    "goal": "Registra las placas, alineando su sombra con el contorno y las marcas.",
+    "description": "Puedes ajustar las capas en cualquier orden. No necesitas distinguir colores.",
+    "durationMinutes": [
+      3,
+      5
+    ],
+    "players": [
+      1,
+      6
+    ],
+    "eyebrow": "TEATRO · MECANISMO INTERACTIVO",
+    "boardComplete": null,
+    "modeDescriptions": {
+      "casual": "Dos placas y sus siluetas",
+      "normal": "Tres placas y un giro compuesto",
+      "expert": "Tres placas y dos fuentes por contrastar"
+    },
+    "solveLabel": "Proyectar función",
+    "winTitle": "Comienza la función",
+    "installLabel": "Instalar difusor",
+    "installedLabel": "Difusor instalado ✓"
+  },
+  "conclusion": {
+    "text": "La última silueta encaja. Sobre el telón aparece un jardín que nadie había visto a plena luz. Se abre la función."
+  }
+}

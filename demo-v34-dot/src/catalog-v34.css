@@ -1,0 +1,38 @@
+/* Standalone catalogue, no styles for the protected Business catalogue. */
+.catalog-v34{display:grid;gap:1rem;min-width:0}
+.catalog-v34 h1,.catalog-v34 h2,.catalog-v34 h3,.catalog-v34 p{margin:0}
+.catalog-intro{border:1px solid #6a6254;background:linear-gradient(145deg,#4a3b32,#243f3d 70%);padding:1.25rem;border-radius:1.25rem;display:grid;gap:.5rem}
+.catalog-intro h1{font-family:Georgia,serif;font-size:clamp(2rem,8vw,3.35rem);line-height:1.06;color:#fff0cf}
+.catalog-intro p,.catalog-help,.catalog-family>p{color:#e0dbce;font-size:.95rem;line-height:1.55}
+.catalog-options,.catalog-roulette{margin:0;min-width:0}
+.catalog-field-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10.2rem),1fr));gap:.65rem;margin:1rem 0 .6rem}
+.catalog-field{display:flex;flex-direction:column;justify-content:space-between;gap:.25rem;font-size:.94rem;min-width:0}
+.catalog-field select{width:100%;font:inherit;min-height:46px;border:1px solid #77877d;border-radius:.7rem;background:#1f3834;color:#fff1d7;padding:.35rem .45rem}
+.catalog-categories{padding:.65rem;border:1px solid #647b71;border-radius:.75rem;margin:1rem 0 0;min-inline-size:0}
+.catalog-categories legend{padding:0 .4rem;font-weight:700;color:#fff0cf}
+.catalog-chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.5rem),1fr));gap:.4rem;margin:.6rem 0 0}
+.catalog-chips label{min-width:0;display:flex;align-items:center;gap:.4rem;min-height:44px;border:1px solid #748378;border-radius:.6rem;padding:.3rem .45rem;cursor:pointer;background:#233d38}
+.catalog-chips input{width:19px;height:19px;accent-color:#f1cb88;margin:0;flex:none}
+.catalog-roulette{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.75rem;align-items:center}
+.catalog-roulette h2{margin:.2rem 0;font-size:clamp(1.2rem,5.5vw,1.65rem)}
+.catalog-roulette button{margin:.6rem 0 0;min-height:46px;min-width:44px}
+.catalog-proposal{grid-column:1/-1;border:1px solid #938365;border-radius:.75rem;padding:.8rem 1rem;background:#1b302d}
+.catalog-proposal small,.catalog-count{color:#f1cf96}
+.catalog-proposal h3{margin:.3rem 0 .1rem}
+.catalog-actions{display:flex;flex-wrap:wrap;gap:.35rem}
+.catalog-wheel-figure{width:clamp(3.5rem,17vw,6.5rem);aspect-ratio:1;position:relative;margin:0}
+.catalog-wheel{display:grid;place-items:center;font-size:1.25rem;color:#ffdc9d;border:3px solid #dbad73;aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 3px #31302a;background:conic-gradient(from -30deg,#9a553e 0 60deg,#a77746 60deg 120deg,#536f62 120deg 180deg,#806449 180deg 240deg,#6e4f64 240deg 300deg,#3f696c 300deg 360deg)}
+.catalog-wheel b{display:grid;place-items:center;min-width:52%;aspect-ratio:1;background:#203732;border:2px solid #bd9465;border-radius:50%}
+.catalog-wheel-pointer{position:absolute;z-index:1;right:0;top:0;width:0;height:0;border:7px solid transparent;border-top:15px solid #f4ce92;transform:rotate(32deg)}
+.catalog-wheel-spins{animation:catalog-turn 700ms cubic-bezier(.15,.65,.22,1) both}
+@keyframes catalog-turn{from{transform:rotate(0)}to{transform:rotate(1080deg)}}
+.catalog-family{display:grid;gap:.5rem}
+.catalog-deck{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13.5rem),1fr));gap:.65rem}
+.catalog-tile{display:flex;align-items:flex-start;flex-direction:column;gap:.4rem;min-width:0;min-height:44px;width:100%;text-align:left;background:#273e3a;color:#ffefd9;border:1px solid #748378;border-radius:.9rem;padding:.8rem;text-wrap:pretty;overflow-wrap:anywhere}
+.catalog-tile strong{display:block;font-family:Georgia,serif;font-size:1.22rem;line-height:1.2;color:#fff0cf}
+.catalog-tile>span{font-size:.88rem;line-height:1.4;color:#e0dbce}
+.catalog-tile .catalog-meta{color:#e1d7bf;margin-top:auto}
+.catalog-pill{padding:.15rem .45rem;border-radius:8px;background:#182d2a;color:#f1cf96;font-size:.76rem;line-height:1.3}
+.catalog-tile:hover,.catalog-selected{background:#34514b;border-color:#e2be86}
+.catalog-v34 :focus-visible{outline:3px solid #ffdf9b;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.catalog-wheel-spins{animation:none}}
