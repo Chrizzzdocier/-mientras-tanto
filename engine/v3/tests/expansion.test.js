@@ -56,17 +56,17 @@ test('C07 alternative evidence sets need interpretation and reject indiscriminat
  assert.equal(evaluate(c07,alt).ok,true);
 });
 test('DOM A06 touch actions, undo and resumed board preserve exact cell and selection',async()=>{
- let dom=await mount('A06'),d=dom.window.document;click(d,'mode','expert');click(d,'go','board');
+ let dom=await mount('A06'),d=dom.window.document;click(d,'mode','expert');click(d,'go','biblioteca');click(d,'object-state','plano:abierto');click(d,'take','tarjeta');click(d,'go','hub');click(d,'go','deposito');click(d,'inspect','salida-segura');click(d,'take','marcador');click(d,'go','inventory');click(d,'inventory-select','tarjeta');click(d,'inventory-select','marcador');click(d,'combine');click(d,'go','board');
  click(d,'select-piece','caja');click(d,'move-selected','C1');click(d,'select-piece','carro');
  let data=saved(dom);dom.window.close();dom=await mount('A06',data);d=dom.window.document;
  assert.equal(d.querySelector('.board-cell.selected').dataset.value,'carro');assert.equal(d.querySelector('[data-action="select-piece"][data-value="caja"]').textContent.includes('C1'),true);
  click(d,'undo');assert.ok(d.querySelector('[data-action="select-piece"][data-value="caja"]').textContent.includes('C2'));
- click(d,'restart-board');assert.match(d.querySelector('.toast').textContent,/reiniciado/);dom.window.close();
+ click(d,'restart-board');assert.match(d.querySelector('.toast').textContent,/confirmar/);click(d,'restart-board');assert.match(d.querySelector('.toast').textContent,/reiniciado/);dom.window.close();
 });
 test('DOM C07 document selections and inventory survive reload',async()=>{
  let dom=await mount('C07'),d=dom.window.document;click(d,'mode','normal');click(d,'go','mesa');click(d,'object-state','fotografia:abierta');click(d,'take','trozo-foto');click(d,'go','hub');click(d,'go','imprenta');click(d,'inspect','layout_proof');click(d,'take','tira-imprenta');click(d,'go','inventory');
  click(d,'inventory-select','trozo-foto');click(d,'inventory-select','tira-imprenta');click(d,'combine');assert.match(d.querySelector('.object-grid').textContent,/Cabecera ensamblada/);
- click(d,'go','hub');click(d,'go','mesa');click(d,'inspect','archive_manifest');click(d,'go','hub');click(d,'go','comedor');click(d,'inspect','dispatch_ledger');click(d,'go','hub');click(d,'go','imprenta');click(d,'inspect','source-sorter');
+ click(d,'go','hub');click(d,'go','archivo');click(d,'inspect','archive_manifest');click(d,'go','hub');click(d,'go','imprenta');click(d,'inspect','dispatch_ledger');click(d,'go','hub');click(d,'go','imprenta');click(d,'inspect','source-sorter');
  click(d,'assembly-choice','clasificar:0:archivo');let data=saved(dom);dom.window.close();dom=await mount('C07',data);d=dom.window.document;
  assert.ok(d.querySelector('[data-value="clasificar:0:archivo"].selected'));click(d,'assembly-choice','clasificar:1:servicio');click(d,'attempt','clasificar');assert.match(d.querySelector('[role="status"]').textContent,/Prueba guardada/);dom.window.close();
 });

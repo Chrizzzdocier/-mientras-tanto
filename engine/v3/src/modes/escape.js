@@ -3,6 +3,10 @@ export function startBoard(config, mode) {
   const variant=config.variants[mode];
   return { positions: { ...variant.positions }, selected: null, moves: [], completed: false };
 }
+export function canOperateBoard(config,session){
+ const missing=(config.boardRequires?.[session.mode]||[]).filter(id=>!session.seen.includes(id));
+ return missing.length?{ok:false,reason:'Prepara y consulta la guía de rieles antes de mover los muebles.'}:{ok:true};
+}
 const coord=cell=>({row:cell.charCodeAt(0)-65,col:Number(cell.slice(1))});
 export function legalMoves(config, board, pieceId) {
   const piece=config.pieces.find(p=>p.id===pieceId), from=board.positions[pieceId];
@@ -13,6 +17,7 @@ export function legalMoves(config, board, pieceId) {
     return Math.abs(a.row-b.row)+Math.abs(a.col-b.col)===1 && !occupied.has(cell) &&
       (!piece.allowedRows || piece.allowedRows.includes(cell[0])) &&
       (!piece.allowedCols || piece.allowedCols.includes(b.col)) &&
+      (!piece.forbidEdges || !piece.forbidEdges.some(([one,two])=>one===from&&two===cell||one===cell&&two===from)) &&
       (!piece.edges || piece.edges.some(([one,two])=>one===from&&two===cell||one===cell&&two===from));
   });
 }

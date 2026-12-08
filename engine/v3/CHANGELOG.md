@@ -1,5 +1,13 @@
 # Cambios
 
+## 3.2.0 — 2026-12-08 (rama experimental, no comercial)
+
+- Integra escenas y retratos originales Dot V1.2 con mapeo de IDs/estados a C07; conserva comedor y añade ticket independiente.
+- Amplía A06 con guía combinada, cuatro posiciones finales, arista de entrada C3→C4 y confirmación de reinicio; migra partidas V3.1.
+- Añade ER05 declarativo: exploración, persiana, mesa de luz, capas y comparación experta, con tres escenas originales.
+- Mantiene cabecera y navegación montadas entre acciones en la misma vista; evita recolección duplicada de objetos consumidos.
+- Amplía 28→37 pruebas Node/DOM. Playwright móvil real pendiente por falta de Chromium; prepara ruta experimental sin publicar.
+
 ## 3.1.0 — 2026-12-08 (rama experimental)
 
 - Añade C07 y A06 declarativos con catálogo por modalidad; conserva C01 y piloto.

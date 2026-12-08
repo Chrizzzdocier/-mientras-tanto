@@ -3,6 +3,9 @@ const require=createRequire(import.meta.url);
 const { chromium }=require('playwright');
 import { spawn } from 'node:child_process';
 import assert from 'node:assert/strict';
+import {mkdirSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+const artifacts=fileURLToPath(new URL('../artifacts/',import.meta.url));mkdirSync(artifacts,{recursive:true});
 const server=spawn('python3',['-m','http.server','8765','--directory','../..'],{cwd:new URL('../',import.meta.url).pathname,stdio:'ignore'});
 let browser;
 try{
@@ -29,14 +32,22 @@ try{
   await page.close();
   const escapePage=await browser.newPage({viewport:{width,height:760},hasTouch:width<600,isMobile:width<600});
   const escapeErrors=[];escapePage.on('pageerror',e=>escapeErrors.push(e.message));
-  await escapePage.goto(base+'?case=A06');await escapePage.getByRole('button',{name:/Experto/}).click();
+  await escapePage.goto(base+'?case=A06');await escapePage.getByRole('button',{name:/Casual/}).click();
   await escapePage.getByRole('button',{name:/Tablero espacial/}).click();
-  await escapePage.locator('[data-action="select-piece"][data-value="caja"]').click();
-  await escapePage.locator('[data-action="move-selected"][data-value="C1"]').click();
+  await escapePage.locator('[data-action="select-piece"][data-value="S2"]').click();
+  await escapePage.locator('[data-action="move-selected"][data-value="B2"]').click();
   await escapePage.reload();
-  assert.ok((await escapePage.locator('[data-action="select-piece"][data-value="caja"]').innerText()).includes('C1'));
+  assert.ok((await escapePage.locator('[data-action="select-piece"][data-value="S2"]').innerText()).includes('B2'));
   assert.ok(await escapePage.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await escapePage.screenshot({path:`${artifacts}/a06-${width}.png`,fullPage:true});
   assert.deepEqual(escapeErrors,[]);console.log(`PASS A06 ${width}px: board movement, reload, no overflow`);await escapePage.close();
+  const light=await browser.newPage({viewport:{width,height:760},hasTouch:width<600,isMobile:width<600});
+  const lightErrors=[];light.on('pageerror',e=>lightErrors.push(e.message));await light.goto(base+'?case=ER05');
+  await light.getByRole('button',{name:/Casual/}).click();await light.getByRole('button',{name:/Mesa de luz/}).click();
+  assert.equal(await light.locator('.layer-card').count(),2);
+  assert.ok(await light.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await light.screenshot({path:`${artifacts}/er05-${width}.png`,fullPage:true});
+  assert.deepEqual(lightErrors,[]);console.log(`PASS ER05 ${width}px: light table, no overflow`);await light.close();
  }
  const page=await browser.newPage({viewport:{width:390,height:844},hasTouch:true,isMobile:true});
  await page.goto(base);await page.getByRole('button',{name:'Explorar otras aventuras'}).click();

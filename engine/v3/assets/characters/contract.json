@@ -1,0 +1,289 @@
+{
+  "viewBox": [
+    0,
+    0,
+    210,
+    260
+  ],
+  "assets": {
+    "ari": {
+      "nombre": "Ari",
+      "rol": "Diseñadora, curiosidad de costado",
+      "anclas": {
+        "cabeza": [
+          105,
+          103
+        ],
+        "cuello": [
+          107,
+          154
+        ],
+        "mirada": [
+          106,
+          106
+        ],
+        "torso": [
+          107,
+          194
+        ],
+        "base": [
+          107,
+          236
+        ]
+      },
+      "expresiones": [
+        "neutra",
+        "alegria",
+        "sorpresa",
+        "concentracion",
+        "curiosidad",
+        "inquietud",
+        "alivio",
+        "duda"
+      ],
+      "capas": [
+        "01-posterior.svg",
+        "02-torso.svg",
+        "03-rostro.svg",
+        "04-cara-{expresion}.svg"
+      ]
+    },
+    "juli": {
+      "nombre": "Juli",
+      "rol": "Cajera, presencia tranquila",
+      "anclas": {
+        "cabeza": [
+          105,
+          103
+        ],
+        "cuello": [
+          107,
+          154
+        ],
+        "mirada": [
+          106,
+          106
+        ],
+        "torso": [
+          107,
+          194
+        ],
+        "base": [
+          107,
+          236
+        ]
+      },
+      "expresiones": [
+        "neutra",
+        "alegria",
+        "sorpresa",
+        "concentracion",
+        "curiosidad",
+        "inquietud",
+        "alivio",
+        "duda"
+      ],
+      "capas": [
+        "01-posterior.svg",
+        "02-torso.svg",
+        "03-rostro.svg",
+        "04-cara-{expresion}.svg"
+      ]
+    },
+    "yunes": {
+      "nombre": "Yunes",
+      "rol": "Repartidor, impulso hacia delante",
+      "anclas": {
+        "cabeza": [
+          105,
+          103
+        ],
+        "cuello": [
+          107,
+          154
+        ],
+        "mirada": [
+          106,
+          106
+        ],
+        "torso": [
+          107,
+          194
+        ],
+        "base": [
+          107,
+          236
+        ]
+      },
+      "expresiones": [
+        "neutra",
+        "alegria",
+        "sorpresa",
+        "concentracion",
+        "curiosidad",
+        "inquietud",
+        "alivio",
+        "duda"
+      ],
+      "capas": [
+        "01-posterior.svg",
+        "02-torso.svg",
+        "03-rostro.svg",
+        "04-cara-{expresion}.svg"
+      ]
+    },
+    "santi": {
+      "nombre": "Santi",
+      "rol": "Vecino, humor seco",
+      "anclas": {
+        "cabeza": [
+          105,
+          103
+        ],
+        "cuello": [
+          107,
+          154
+        ],
+        "mirada": [
+          106,
+          106
+        ],
+        "torso": [
+          107,
+          194
+        ],
+        "base": [
+          107,
+          236
+        ]
+      },
+      "expresiones": [
+        "neutra",
+        "alegria",
+        "sorpresa",
+        "concentracion",
+        "curiosidad",
+        "inquietud",
+        "alivio",
+        "duda"
+      ],
+      "capas": [
+        "01-posterior.svg",
+        "02-torso.svg",
+        "03-rostro.svg",
+        "04-cara-{expresion}.svg"
+      ]
+    }
+  },
+  "animaciones": [
+    {
+      "id": "reposo",
+      "ms": 2200,
+      "pivot": "torso",
+      "curva": "0:y0;50:y-1.8;100:y0",
+      "exp": "neutra",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación"
+    },
+    {
+      "id": "parpadeo",
+      "ms": 180,
+      "pivot": "mirada",
+      "curva": "0:sy1;45:sy0.12;100:sy1",
+      "exp": "neutra",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación"
+    },
+    {
+      "id": "curiosear",
+      "ms": 540,
+      "pivot": "cabeza",
+      "curva": "0:r0;55:r-5/y-1;100:r-3",
+      "exp": "curiosidad",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación"
+    },
+    {
+      "id": "dudar",
+      "ms": 640,
+      "pivot": "cabeza",
+      "curva": "0:r0;40:r4;100:r-2",
+      "exp": "duda",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación"
+    },
+    {
+      "id": "asentir",
+      "ms": 460,
+      "pivot": "cabeza",
+      "curva": "0:r0;36:r6;66:r-2;100:r0",
+      "exp": "alivio",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación"
+    },
+    {
+      "id": "negar",
+      "ms": 550,
+      "pivot": "cabeza",
+      "curva": "0:x0;30:x-3;60:x3;100:x0",
+      "exp": "duda",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación"
+    },
+    {
+      "id": "ver-caida",
+      "ms": 430,
+      "pivot": "mirada",
+      "curva": "0:y0;30:y6;52:y8;100:y7",
+      "exp": "sorpresa",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación"
+    },
+    {
+      "id": "sorpresa",
+      "ms": 510,
+      "pivot": "torso",
+      "curva": "0:y0;25:y-4;60:y-1;100:y0",
+      "exp": "sorpresa",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación"
+    },
+    {
+      "id": "celebrar",
+      "ms": 620,
+      "pivot": "torso",
+      "curva": "0:y0;30:y-5;60:y-2;100:y0",
+      "exp": "alegria",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación"
+    },
+    {
+      "id": "leer",
+      "ms": 760,
+      "pivot": "cabeza",
+      "curva": "0:r0;40:r4/y2;100:r3/y1",
+      "exp": "concentracion",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación"
+    },
+    {
+      "id": "inquietarse",
+      "ms": 730,
+      "pivot": "torso",
+      "curva": "0:x0;30:x-2;65:x2;100:x0",
+      "exp": "inquietud",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación"
+    },
+    {
+      "id": "aliviarse",
+      "ms": 850,
+      "pivot": "torso",
+      "curva": "0:y0;60:y3;100:y1",
+      "exp": "alivio",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación"
+    }
+  ],
+  "nota": "Porcentaje, píxeles, grados. Vistas de busto. No incluye rig de manos ni locomoción. La emoción no indica verdad."
+}

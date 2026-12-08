@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "A06",
   "catalogId": "A06",
-  "contentVersion": "3.1.0",
+  "contentVersion": "3.2.0",
   "type": "escape",
   "family": "escape room espacial",
   "mechanicIds": [
@@ -28,7 +28,16 @@
           "x": 72,
           "y": 70
         }
-      ]
+      ],
+      "art": {
+        "src": "./assets/a06/sala.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ]
+      }
     },
     {
       "id": "deposito",
@@ -65,6 +74,13 @@
       "summary": "Dos destinos, una sola sala.",
       "detail": "Comprueba que la persona y el carro terminan en sus destinos. El movimiento de un estante no sustituye ninguno de los recorridos.",
       "sceneId": "deposito"
+    },
+    {
+      "id": "ruta-coordinada",
+      "title": "Guía superpuesta",
+      "summary": "Las dos rutas comparten espacio con los estantes.",
+      "detail": "El marcador señala el destino del carro y la tarjeta revela dónde deben quedar los dos estantes al terminar. Estantes en C2 y C3, persona en A4 y carro en C4. El carro entra a C4 por C3.",
+      "sceneId": null
     }
   ],
   "mechanics": [],
@@ -123,7 +139,8 @@
         "tarjeta"
       ],
       "output": "guia",
-      "feedback": "La guía marca las dos metas sin mover ninguna pieza."
+      "feedback": "La tarjeta y el marcador forman una guía de cuatro destinos. Ahora puedes mover las estanterías.",
+      "reveals": "ruta-coordinada"
     }
   ],
   "escape": {
@@ -148,7 +165,8 @@
         "symbol": "●",
         "allowedRows": [
           "A"
-        ]
+        ],
+        "asset": "./assets/a06/persona.svg"
       },
       {
         "id": "carro",
@@ -157,7 +175,14 @@
         "allowedRows": [
           "B",
           "C"
-        ]
+        ],
+        "forbidEdges": [
+          [
+            "B4",
+            "C4"
+          ]
+        ],
+        "asset": "./assets/a06/carro.svg"
       },
       {
         "id": "S2",
@@ -165,7 +190,8 @@
         "symbol": "▥",
         "allowedCols": [
           2
-        ]
+        ],
+        "asset": "./assets/a06/estante-azul.svg"
       },
       {
         "id": "S3",
@@ -173,7 +199,8 @@
         "symbol": "▥",
         "allowedCols": [
           3
-        ]
+        ],
+        "asset": "./assets/a06/estante-ocre.svg"
       },
       {
         "id": "caja",
@@ -182,12 +209,15 @@
         "allowedRows": [
           "B",
           "C"
-        ]
+        ],
+        "asset": "./assets/a06/caja.svg"
       }
     ],
     "goals": {
       "persona": "A4",
-      "carro": "C4"
+      "carro": "C4",
+      "S2": "C2",
+      "S3": "C3"
     },
     "variants": {
       "casual": {
@@ -199,9 +229,9 @@
         },
         "hint": "Mueve los dos estantes fuera de A antes de avanzar por esa fila.",
         "hints": [
-          "Piensa en dos rutas: visitante por A y carro por B/C.",
-          "Para A2 y A3, los estantes deben bajar a un cuadro libre.",
-          "Mueve los dos estantes fuera de A antes de avanzar por esa fila."
+          "El carro entra al depósito desde C3.",
+          "Mueve los estantes fuera de la fila A antes de avanzar.",
+          "Después de pasar el carro, deja cada estante en su extremo del riel."
         ]
       },
       "normal": {
@@ -213,9 +243,9 @@
         },
         "hint": "El carro ocupa B2. Primero necesita llegar a un cuadro libre.",
         "hints": [
-          "Piensa en dos rutas: visitante por A y carro por B/C.",
-          "Para A2 y A3, los estantes deben bajar a un cuadro libre.",
-          "El carro ocupa B2. Primero necesita llegar a un cuadro libre."
+          "La tarjeta y el marcador forman una guía de destinos.",
+          "B2 debe quedar libre antes de bajar S2.",
+          "Primero pasa el carro por C3; después asegura los estantes."
         ]
       },
       "expert": {
@@ -228,11 +258,19 @@
         },
         "hint": "La caja necesita pasos ortogonales intermedios para liberar C2.",
         "hints": [
-          "Piensa en dos rutas: visitante por A y carro por B/C.",
-          "Para A2 y A3, los estantes deben bajar a un cuadro libre.",
-          "Libera C2 con movimientos ortogonales; combina la tarjeta y el marcador antes de presentar la salida."
+          "La caja impide bajar el carro a C2; hay una ruta ortogonal por C1.",
+          "El carro solo entra a C4 por C3.",
+          "Después de llevar ambos destinos, asegura S2 y S3 en C2/C3."
         ]
       }
+    },
+    "boardRequires": {
+      "normal": [
+        "ruta-coordinada"
+      ],
+      "expert": [
+        "ruta-coordinada"
+      ]
     }
   },
   "modes": {
@@ -250,13 +288,17 @@
         "registro-carro"
       ],
       "dialogue": [],
-      "objectives": []
+      "objectives": [],
+      "requiredObjects": [
+        "guia"
+      ]
     },
     "expert": {
       "required": [
         "plan-riel",
         "registro-carro",
-        "salida-segura"
+        "salida-segura",
+        "ruta-coordinada"
       ],
       "dialogue": [],
       "objectives": [],
@@ -266,7 +308,7 @@
     }
   },
   "conclusion": {
-    "text": "La persona llegó a la salida A4 y el carro entró al depósito C4. Los estantes dejaron libres ambos trayectos."
+    "text": "La persona salió por A4, el carro llegó al depósito C4, y ambos estantes quedaron asegurados en C2 y C3."
   },
   "hints": [
     "plan-riel",

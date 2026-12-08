@@ -28,6 +28,13 @@
       "title": "Biblioteca sin pasillos",
       "status": "Escape room experimental",
       "category": "escape"
+    },
+    {
+      "id": "ER05",
+      "file": "ER05.json",
+      "title": "Cámara de niebla de papel",
+      "status": "escape experimental · V3.2",
+      "category": "escape"
     }
   ]
 }

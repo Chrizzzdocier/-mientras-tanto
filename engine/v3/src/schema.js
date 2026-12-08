@@ -54,6 +54,7 @@ export function validateAdventure(a) {
     for (const id of rule.dialogue || []) add(dialogue.has(id), `${name}: diálogo desconocido ${id}`);
     for (const id of rule.objectives || []) add(claims.has(id), `${name}: afirmación desconocida ${id}`);
     for (const id of rule.requiredObjects || []) add(objectIds.has(id), `${name}: objeto desconocido ${id}`);
+    for (const id of rule.requiredInterpretations || []) add(comparisons.has(id), `${name}: comparación desconocida ${id}`);
   }
   add(!!a.conclusion && (!a.conclusion.culprit || characters.has(a.conclusion.culprit)), 'culpable desconocido');
   const prompts = a.resolution?.prompts || [];
@@ -61,6 +62,14 @@ export function validateAdventure(a) {
   for (const p of prompts) add(p.options?.some(o => o.id === p.correct), `opción final desconocida: ${p.id}`);
   if(a.type==='escape'){
     const b=a.escape;
+    if(b?.kind==='layers'){
+      const layers=ids(b.layers||[],'capas');
+      add(objectIds.has(b.installObject),'objeto de instalación desconocido');
+      for(const [mode,variant] of Object.entries(b.variants||{})){
+        add(Array.isArray(variant.layers)&&variant.layers.length>0&&variant.layers.every(id=>layers.has(id)),`capas inválidas: ${mode}`);
+      }
+      for(const layer of b.layers||[])add([0,1,2,3].includes(layer.target?.rotation)&&typeof layer.target?.flipped==='boolean',`transformación inválida: ${layer.id}`);
+    }else{
     add(!!b&&Array.isArray(b.cells)&&Array.isArray(b.pieces),'tablero inválido');
     if(b?.cells&&b?.pieces){
       const pieceIds=ids(b.pieces,'piezas');
@@ -69,6 +78,7 @@ export function validateAdventure(a) {
         add(Object.values(variant.positions).every(cell=>b.cells.includes(cell))&&new Set(Object.values(variant.positions)).size===Object.keys(variant.positions).length,`inicio de tablero inválido: ${mode}`);
         if(!errors.length)add(analyzeBoard(b,mode).solvable,`tablero sin solución: ${mode}`);
       }
+    }
     }
   }
   add(mechanics.size === a.mechanics.length, 'mecánicas duplicadas');
