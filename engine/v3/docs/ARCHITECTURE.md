@@ -1,21 +1,21 @@
-# Arquitectura y contrato declarativo
+# Arquitectura y esquema declarativo V3
 
-## Flujo
+`catalog.json → JSON validado → sesión aislada → acciones → reglas → vista → guardado`. El navegador carga únicamente archivos estáticos del mismo origen. Textos editoriales pasan por escape HTML; SVG y botones HTML accesibles representan escenarios y controles. No se recopilan identidades de jugadores.
 
-`JSON de aventura → validación → sesión/restauración → reglas → interfaz → guardado local`. El motor se sirve como archivos estáticos; no identifica al visitante ni realiza peticiones a terceros. Los textos del JSON se escapan antes de convertirse en HTML. Las escenas y personajes se dibujan con SVG; los controles son botones HTML para teclado y pantalla táctil.
+## Contrato de contenido
 
-## Esquema 1
+Cada caso declara `schemaVersion`, `id`, `contentVersion`, `scenes`, `characters`, `evidence`, `mechanics`, `comparisons`, `claims`, `modes` y `conclusion`. `catalog.json` limita qué archivo puede elegirse. Las posiciones de objetos son porcentajes normalizados. El validador comprueba IDs, fuentes, dependencias, relaciones y rutas de demostración.
 
-`schemaVersion: 1`, `id` y `contentVersion` son obligatorios. `scenes[]` contiene `id`, `title`, `theme`, `objects[]` con `evidenceId,x,y` (porcentajes 0–100). `characters[]` contiene `id,name,role,appearance,dialogue[]` con ID global único y texto. `evidence[]` contiene ID, título, resumen, detalle y `sceneId` opcional. `mechanics[]` contiene ID, tipo `combination|sequence`, objeto activador `evidenceId`, `requires[]`, solución, evidencia `reveals` y pista. `modes` vincula dificultad a listas de evidencias y diálogos obligatorios. `conclusion` exige `culprit` y texto. IDs referenciados se validan antes de iniciar.
+`evidence` identifica la **fuente observada**. `comparisons` define dos fuentes, relaciones candidatas, relación coherente y explicación. El jugador las selecciona y **interpreta** su relación. `claims` define afirmaciones y `acceptedSets` de evidencia; `proofRoutes` vincula un conjunto concreto con las interpretaciones que lo sostienen. El jugador elige fuentes para **demostrar** una afirmación. Una selección extra no coincide con ningún conjunto exacto. Una afirmación ya demostrada vuelve a validarse al cerrar, por lo que alterar el checkpoint no transforma un conjunto inválido en victoria por accidente.
 
-Las soluciones son cadenas exactas dentro del JSON público. Este diseño valida coherencia narrativa, pero un jugador con herramientas de desarrollo puede leer la respuesta; no es un sistema antitrampas. Los objetos `manual` y `recipe` se entregan solo al resolver sus mecanismos, la verificación se realiza en `rules.js`. La contradicción principal requiere registro biométrico, receta y declaración de Vera; en normal y experto se exigen además grabación y entrega externa para descartar a otros. Las dificultades modifican dependencias lógicas, no velocidad ni memorización.
+`modes` define objetivos lógicos distintos. C01 casual une precinto y ventana crítica; normal también explica por qué el recibo de Ada no atribuye una apertura; experto separa una presencia anterior del evento de 11:07. El cuaderno se mantiene en todos los modos. La receta original conserva sus mecánicas y añade cruces de registros para evitar mostrar el nombre del responsable en una sola fuente.
 
-## Checkpoint
+El cierre puede definir `conclusion.culprit`, una acción final o `resolution.prompts` generales. Las afirmaciones no están ligadas a sospechosos ni a intersecciones de candidatos: pueden describir una ruta, secuencia, reparto o cambio de estado. Un test construye una resolución de distribución sin personajes. Los tipos interactivos actuales del mecanismo físico son `combination` y `sequence`; módulos de línea temporal, manipulación física y distribución interactiva son ampliaciones pendientes. Sus decisiones finales genéricas pueden declararse hoy, pero aún no equivalen a un minijuego completo.
 
-Clave `mt:v3:<id>` en `localStorage`: `saveVersion`, `adventureId`, `contentVersion`, página, historial, evidencia y diálogo seleccionados, pistas encontradas, conversaciones, progreso parcial de mecanismos, sospechoso, pruebas elegidas y estado de victoria. Cada acción guarda antes de renderizar. Una versión incompatible o dañada inicia una partida nueva; queda pendiente migración entre versiones. Si el navegador prohíbe almacenamiento, se continúa en memoria y se informa en pantalla. El guardado es exclusivo de ese navegador y puede desaparecer al borrar datos del sitio o usar modo privado.
+Las respuestas y la solución están en JSON público. Esto es aceptable para prototipo narrativo sin premios, no constituye protección contra herramientas de desarrollo. Las ilustraciones SVG son provisionales.
 
-El botón Atrás usa el historial propio de la sesión; el botón de navegador dispara la misma operación `popstate`. Recargar conserva página, panel seleccionado y mecanismo parcial. No se sincronizan sesiones entre dispositivos.
+## Checkpoints y navegación
 
-## Extensión
+Clave `mt:v3:<id>`; guarda vista, pila, selección de objeto y diálogo, foco, desplazamiento por página, fuentes descubiertas, relaciones interpretadas, conjuntos demostrados, mecanismos parciales, hipótesis y cierre. Se guarda tras cada acción; recargar conserva el foco identificado cuando el control existe. Navegación propia y `history.pushState` manejan cambios de vista y caso; `popstate` restaura la página o carga el otro caso. Se muestra aviso si el navegador bloquea `localStorage`. Datos de navegación del navegador no sincronizan con otro dispositivo ni sobreviven a limpieza de datos.
 
-Añadir nuevos tipos de mecánica implica incorporar un renderer en `puzzle()` y una función de validación de respuesta; el validador debe reconocer el tipo. La estructura desacopla datos y reglas, aunque `app.js` aún concentra el render y la delegación de eventos; separarlo por vistas es V3.1. La arquitectura permite cargar múltiples JSON; catálogo y carga dinámica todavía no están implementados.
+La migración explícita para el piloto 3.0.0→3.0.1 conserva descubrimientos y vista. Otras versiones incompatibles vuelven a inicio. La migración completa de casos futuros sigue pendiente.

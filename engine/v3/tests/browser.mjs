@@ -6,54 +6,32 @@ import assert from 'node:assert/strict';
 const server=spawn('python3',['-m','http.server','8765','--directory','../..'],{cwd:new URL('../',import.meta.url).pathname,stdio:'ignore'});
 let browser;
 try{
-  await new Promise(resolve=>setTimeout(resolve,350));
-  browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),args:['--no-sandbox']});
-  const path='http://127.0.0.1:8765/engine/v3/';
-  for(const viewport of [{width:360,height:740},{width:390,height:844},{width:1280,height:800}]){
-    const page=await browser.newPage({viewport});
-    const errors=[];page.on('pageerror',e=>errors.push(e.message));
-    await page.goto(path);await page.getByRole('heading',{name:'El robo de la receta secreta'}).waitFor();
-    await page.getByRole('button',{name:/Normal/}).click();
-    await page.getByRole('button',{name:/Personas/}).last().click();
-    await page.getByRole('button',{name:/Nico/}).click();
-    await page.getByRole('button',{name:/Coartada/}).click();
-    assert.match(await page.locator('.speech').innerText(),/checador/);
-    await page.reload();assert.match(await page.locator('.speech').innerText(),/checador/);
-    await page.getByRole('button',{name:/Mapa/}).click();
-    await page.getByRole('button',{name:/Cocina/}).click();
-    await page.getByRole('button',{name:/Armario/}).click();
-    await page.getByRole('button',{name:/Aumentar cifra 1/}).click();
-    await page.reload();assert.equal(await page.locator('.digit b').first().innerText(),'1');
-    const dimensions=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,inner:innerWidth}));
-    assert.ok(dimensions.scroll<=dimensions.inner,`horizontal overflow: ${JSON.stringify(dimensions)}`);
-    assert.deepEqual(errors,[]);
-    console.log(`PASS ${viewport.width}x${viewport.height}: start, navigation, dialogue reload, puzzle reload, no overflow`);
-    await page.close();
-  }
-  const page=await browser.newPage({viewport:{width:375,height:812}});await page.goto(path);
+ await new Promise(resolve=>setTimeout(resolve,500));
+ browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),args:['--no-sandbox']});
+ const base='http://127.0.0.1:8765/engine/v3/';
+ for(const width of [320,375,390,1280]){
+  const page=await browser.newPage({viewport:{width,height:760},hasTouch:width<600,isMobile:width<600});
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto(base+'?case=C01');await page.getByRole('heading',{name:'El mural que cambió de acera'}).waitFor();
   await page.getByRole('button',{name:/Casual/}).click();
-  await page.getByRole('button',{name:/Cocina/}).click();
-  await page.getByRole('button',{name:/Registro de apertura/}).click();
-  await page.getByRole('button',{name:/Armario/}).click();
-  for(const [i,count] of [3,7,2].entries())for(let j=0;j<count;j++)await page.getByRole('button',{name:`Aumentar cifra ${i+1}`}).click();
-  await page.getByRole('button',{name:'Probar combinación'}).click();
-  await page.getByRole('button',{name:/Mapa/}).click();
-  await page.getByRole('button',{name:/Oficina/}).click();
-  await page.getByRole('button',{name:/Registro de acceso/}).click();
-  await page.getByRole('button',{name:/Carpeta azul/}).click();
-  for(const symbol of ['○','△','□'])await page.getByRole('button',{name:symbol,exact:true}).click();
-  await page.reload();assert.match(await page.locator('.slots').innerText(),/○/);
-  await page.getByRole('button',{name:'Abrir sello'}).click();
-  await page.getByRole('button',{name:/Personas/}).last().click();
-  await page.getByRole('button',{name:/Vera/}).click();
-  await page.getByRole('button',{name:/Coartada/}).click();
-  await page.getByRole('button',{name:/Mapa/}).click();
-  await page.getByRole('button',{name:/Construir hipótesis/}).click();
-  await page.getByRole('button',{name:'Vera',exact:true}).click();
-  for(const name of ['Registro de apertura','Registro de acceso','Receta recuperada'])await page.getByRole('button',{name,exact:true}).click();
-  await page.getByRole('button',{name:'Presentar conclusión'}).click();
-  await page.getByRole('heading',{name:'La verdad estaba en el registro'}).waitFor();
-  await page.reload();await page.getByRole('heading',{name:'La verdad estaba en el registro'}).waitFor();
-  console.log('PASS casual complete path, three evidence dependencies, win recovery');
+  await page.getByRole('button',{name:/Mural/}).click();
+  for(const id of ['E1','E5']){
+   await page.locator(`[data-action="inspect"][data-value="${id}"]`).click();
+   assert.equal(await page.evaluate(()=>document.activeElement?.dataset.value),id);
+  }
+  await page.reload();assert.match(await page.locator('.focus-card').innerText(),/Plano/);
+  const dims=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,viewport:innerWidth}));
+  assert.ok(dims.scroll<=dims.viewport,`overflow at ${width}: ${JSON.stringify(dims)}`);
+  await page.getByRole('button',{name:/Cuaderno/}).click();await page.getByRole('button',{name:/Comparar dos/}).click();
+  assert.equal(await page.locator('.compare-card').count(),0);
+  assert.deepEqual(errors,[]);
+  console.log(`PASS ${width}px: launch, touch navigation, focus, reload, notes, no horizontal overflow`);
   await page.close();
+ }
+ const page=await browser.newPage({viewport:{width:390,height:844},hasTouch:true,isMobile:true});
+ await page.goto(base);await page.getByRole('button',{name:'Explorar otras aventuras'}).click();
+ await page.locator('[data-action="case"][data-value="C01"]').click();
+ await page.getByRole('heading',{name:'El mural que cambió de acera'}).waitFor();
+ console.log('PASS catalog switches adventure without changing core');
+ await page.close();
 } finally {if(browser)await browser.close();server.kill();}

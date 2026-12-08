@@ -2,22 +2,30 @@ export const SAVE_VERSION = 1;
 export function fresh(adventure, mode = 'normal') {
   return { saveVersion: SAVE_VERSION, adventureId: adventure.id, contentVersion: adventure.contentVersion,
     mode, page: 'home', history: [], selectedEvidence: null, selectedDialogue: null,
-    seen: [], talked: [], puzzles: {}, suspect: null, proof: [], hints: 0, completed: false };
+    seen: [], talked: [], puzzles: {}, suspect: null, proof: [], hints: 0, completed: false,
+    interpreted: [], demonstrated: {}, claimSelections: {}, compareSelection: [], selectedClaim: null,
+    actionChoice: null, answers: {}, focusKey: null, scrollByPage: {}, viewSnapshots: [] };
 }
 export function restore(raw, adventure) {
   let s; try { s = JSON.parse(raw); } catch { return fresh(adventure); }
-  if (!s || s.saveVersion !== SAVE_VERSION || s.adventureId !== adventure.id || s.contentVersion !== adventure.contentVersion ||
+  const compatiblePilot = s?.adventureId === 'receta-secreta' && s?.contentVersion === '3.0.0' && adventure.contentVersion === '3.0.1';
+  if (!s || s.saveVersion !== SAVE_VERSION || s.adventureId !== adventure.id || (!compatiblePilot && s.contentVersion !== adventure.contentVersion) ||
       !adventure.modes[s.mode] || !Array.isArray(s.history) || !Array.isArray(s.seen) || !Array.isArray(s.talked) ||
       !Array.isArray(s.proof) || typeof s.puzzles !== 'object' || s.puzzles === null) return fresh(adventure);
-  const pages = new Set(['home', 'hub', 'notes', 'suspects', 'accuse', 'win',
+  const pages = new Set(['home', 'hub', 'notes', 'suspects', 'accuse', 'compare', 'catalog', 'win',
     ...adventure.scenes.map(r => r.id), ...adventure.characters.map(c => `person:${c.id}`), ...adventure.mechanics.map(m => `puzzle:${m.id}`)]);
   const evid = new Set(adventure.evidence.map(e => e.id));
   const dialogue = new Set(adventure.characters.flatMap(c => c.dialogue.map(d => d.id)));
+  const comparisons = new Set((adventure.comparisons || []).map(c => c.id));
+  const claims = new Set((adventure.claims || []).map(c => c.id));
   if (!pages.has(s.page) || !s.history.every(x => pages.has(x)) || !s.seen.every(x => evid.has(x)) ||
       !s.talked.every(x => dialogue.has(x)) || !s.proof.every(x => evid.has(x)) ||
+      (s.interpreted && (!Array.isArray(s.interpreted) || !s.interpreted.every(x => comparisons.has(x)))) ||
+      (s.demonstrated && (typeof s.demonstrated !== 'object' || Object.keys(s.demonstrated).some(x => !claims.has(x)))) ||
       (s.selectedEvidence !== null && !evid.has(s.selectedEvidence)) ||
       (s.selectedDialogue !== null && !dialogue.has(s.selectedDialogue))) return fresh(adventure);
-  return { ...fresh(adventure, s.mode), ...s, seen: [...new Set(s.seen)], talked: [...new Set(s.talked)], proof: [...new Set(s.proof)] };
+  return { ...fresh(adventure, s.mode), ...s, contentVersion: adventure.contentVersion,
+    seen: [...new Set(s.seen)], talked: [...new Set(s.talked)], proof: [...new Set(s.proof)], interpreted: [...new Set(s.interpreted || [])] };
 }
 export function createStore(storage, adventure) {
   const key = `mt:v3:${adventure.id}`;

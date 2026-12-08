@@ -1,11 +1,11 @@
-# Verificación V3.0 — 2026-12-08
+# Verificación del complemento — 2026-12-08
 
-| Prueba | Resultado | Alcance |
+| Comprobación | Resultado | Límite |
 |---|---|---|
-| `npm test` | 9/9 pasan | Esquema, referencias, restauración, guardado bloqueado, dependencias, dificultades e integración de interfaz en DOM simulado. |
-| HTTP local | 7/7 recursos HTTP 200; 32 937 bytes sin compresión | Arranque desde servidor estático. |
-| Solicitudes repetidas | 100/100 JSON; 253 ms en host local | Estabilidad de respuesta local; no mide rendimiento móvil ni carga pública. |
-| Playwright Chromium | Bloqueada | Chromium de sistema es un lanzador sin binario; la descarga obtuvo HTTP 403. Script disponible en `tests/browser.mjs`. |
-| Android Chrome, Safari iOS, QR/cámara, interrupciones reales | Pendiente | Requieren navegadores y dispositivos reales. |
+| `npm test` | 21/21 pruebas | Reglas, referencias, rutas alternativas, distractores, migración, cambio de caso, foco y recorrido C01 en DOM simulado. |
+| Dossier Dot `sha256sum -c SHA256SUMS` | 11/11 archivos OK | Integridad de la copia adjunta; el bundle Git no se integró. |
+| HTTP V3.0.1 local | 11/11 recursos HTTP 200, 62 550 bytes sin comprimir; 100/100 solicitudes C01 en 157 ms en host local | No mide carga ni render en móvil. |
+| Playwright Chromium | No ejecutado | Binario ausente y descarga HTTP 403 en este entorno. El guion E2E se actualizó para 320, 375, 390 y 1280 px. |
+| Android/iPhone físicos, escaneo QR, lector de pantalla, tiempos de uso | Pendiente | No se declaran aprobados por pruebas matemáticas o DOM simulado. |
 
-La prueba de integración recorre selección de diálogo, recarga, mecanismos, solución y victoria. Las comprobaciones visuales y táctiles siguen pendientes.
+La prueba DOM confirma interacción, no mide disposición visual, rendimiento gráfico, toque real ni comprensión humana. Las soluciones editoriales C01–C05 tienen comprobación de unicidad en el dossier, que tampoco valida su jugabilidad.

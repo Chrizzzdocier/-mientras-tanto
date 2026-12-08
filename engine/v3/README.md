@@ -1,21 +1,23 @@
-# Mientras Tanto Engine V3.0 — desarrollo
+# Mientras Tanto Engine V3.0 — rama de desarrollo
 
-Ruta aislada `engine/v3/`; `main`, `index.html` y todas las rutas `preview/` siguen intactas. QR de producción aún no debe apuntar aquí. El jugador abre la URL, elige dificultad y puede volver sin cuenta ni instalación.
+Ruta `engine/v3/`. Las rutas `preview/`, `index.html` y `main` permanecen intactas. El QR público aún no debe dirigirse a esta versión. No hay cuentas, instalaciones ni dependencias de ejecución externas.
 
-## Ejecutar
+## Ejecutar y probar
 
-Desde `engine/v3`: `npm run serve`; abrir `http://localhost:8000/engine/v3/`. Requiere Python 3 y navegador moderno con módulos ES. No hay dependencias de ejecución, servicios de pago ni CDN. Abrir el HTML con `file://` falla porque `fetch` requiere servidor local.
+Desde `engine/v3`: `npm run serve`; abrir `http://localhost:8000/engine/v3/`. Abrir `file://` no sirve porque las aventuras se cargan con `fetch`. Para seleccionar un caso: `?case=receta-secreta` o `?case=C01`. También hay un catálogo en la pantalla inicial. Cada partida se guarda por separado.
 
-`npm test` ejecuta las pruebas unitarias e integración de reglas y sesiones. Para E2E: `npm install`, `npx playwright install chromium`, `npm run test:e2e`. El ejecutable Chromium se puede indicar con `CHROMIUM_PATH`; por defecto Playwright usa el que instala. El paquete ZIP omite `node_modules`, que se puede regenerar con `npm install`.
+`npm ci && npm test` ejecuta pruebas de reglas e integración con DOM simulado. Para E2E real: `npx playwright install chromium && npm run test:e2e`. Puede configurarse `CHROMIUM_PATH` con un ejecutable disponible. El ZIP incluye código, datos, pruebas, documentación y `package-lock.json`, pero omite `node_modules`.
 
 ## Estructura
 
-- `content/receta-secreta.json`: aventura versionada, habitaciones, personajes, pistas, diálogos, mecánicas, reglas por dificultad y conclusión.
-- `src/schema.js`: validación de referencias e IDs del contenido al iniciar.
-- `src/session.js`: sesión local aislada por aventura, validación y restauración de checkpoint.
-- `src/rules.js`: dependencias de mecanismos y conclusión.
-- `src/app.js` y `src/style.css`: render, navegación, escenas vectoriales, selección y feedback.
-- `tests/`: reglas, restauración y recorrido de navegador.
-- `docs/`: auditoría, esquema, comparativa técnica, resultados y pendientes.
+- `content/catalog.json`: lista permitida de casos y rutas JSON.
+- `content/receta-secreta.json` y `C01.json`: dos casos separados del motor, el segundo basado en el guion Dot C01.
+- `src/schema.js`: integridad de referencias y contratos.
+- `src/session.js`: checkpoints aislados por ID y migración del piloto de 3.0.0 a 3.0.1.
+- `src/inference.js`: comparación interpretada y afirmación demostrada mediante conjuntos exactos, incluidas rutas equivalentes.
+- `src/rules.js`: dependencias de mecanismos y objetivos finales.
+- `src/comparison.js`: mesa de comparación reutilizable.
+- `src/app.js` y `src/style.css`: pantallas, SVG, foco, navegación y controles.
+- `docs/`: auditoría, matriz QA, catálogo de identificadores, arquitectura, pruebas y pendientes.
 
-El QR permanente debe dirigir a una ruta estable controlada por el restaurante cuando se apruebe una versión. Para cada aventura futura se puede duplicar el JSON y seleccionar su ID en el cargador; una pantalla de catálogo y selección dinámica son tareas V3.1. Las escenas son ilustraciones vectoriales reutilizables con paletas por habitación; las posiciones de objetos vienen del JSON.
+C01 es un prototipo jugable de la deducción del guion. Conserva IDs C01 y M02/M03/M08/M27 como referencia; el tratamiento editorial, la calidad visual y las pruebas humanas siguen pendientes. No se importó el bundle Git de Dot.
