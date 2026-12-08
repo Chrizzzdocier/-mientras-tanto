@@ -1,0 +1,53 @@
+[
+  {
+    "restaurants": 50,
+    "mixedStates": {
+      "active": 11,
+      "grace": 5,
+      "expired": 5,
+      "pending": 24,
+      "suspended": 5,
+      "cancelled": 0
+    },
+    "requests": 100,
+    "parallelWorkers": 16,
+    "errors": [],
+    "p95Ms": 43.9,
+    "p99Ms": 1024.2,
+    "throughputRps": 81.1
+  },
+  {
+    "restaurants": 200,
+    "mixedStates": {
+      "active": 40,
+      "grace": 20,
+      "expired": 20,
+      "pending": 100,
+      "suspended": 20,
+      "cancelled": 0
+    },
+    "requests": 100,
+    "parallelWorkers": 16,
+    "errors": [],
+    "p95Ms": 50.0,
+    "p99Ms": 1038.6,
+    "throughputRps": 92.1
+  },
+  {
+    "restaurants": 1000,
+    "mixedStates": {
+      "active": 200,
+      "grace": 100,
+      "expired": 100,
+      "pending": 500,
+      "suspended": 100,
+      "cancelled": 0
+    },
+    "requests": 100,
+    "parallelWorkers": 16,
+    "errors": [],
+    "p95Ms": 73.1,
+    "p99Ms": 80.9,
+    "throughputRps": 97.3
+  }
+]

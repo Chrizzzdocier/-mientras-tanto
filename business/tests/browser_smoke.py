@@ -11,6 +11,7 @@ with tempfile.TemporaryDirectory() as root:
  game={'id':'ER05','title':'Cámara de niebla de papel','category':'escape','minPlayers':1,'maxPlayers':4,'minMinutes':10,'maxMinutes':25}
  catalog.create_game(path,game,admin,now);catalog.release(path,'ER05','1.0','/engine/v3/?case=ER05',now-10,admin,now)
  app=BusinessServer(('127.0.0.1',0),str(path),f'http://127.0.0.1:8008')
+ app.public_base=f'http://127.0.0.1:{app.server_port}';app.public_origin=app.public_base
  app.start_scheduler();thread=threading.Thread(target=app.serve_forever,daemon=True);thread.start()
  try:
   with sync_playwright() as p:

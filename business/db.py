@@ -3,7 +3,7 @@ import sqlite3
 from contextlib import contextmanager
 from pathlib import Path
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 class ClosingConnection(sqlite3.Connection):
     def __exit__(self,kind,value,traceback):
         try:return super().__exit__(kind,value,traceback)
@@ -74,6 +74,31 @@ CREATE INDEX IF NOT EXISTS idx_outbox_status ON outbox(status,scheduled_at);
 CREATE INDEX IF NOT EXISTS idx_event_restaurant ON events(restaurant_id,at);
 CREATE INDEX IF NOT EXISTS idx_release_schedule ON releases(game_id,starts_at);
 '''
+MIGRATION_2 = '''
+ALTER TABLE restaurants ADD COLUMN suspended_at REAL;
+ALTER TABLE restaurants ADD COLUMN security_revoked_at REAL;
+ALTER TABLE play_sessions ADD COLUMN last_seen_at REAL;
+ALTER TABLE outbox ADD COLUMN lease_until REAL;
+ALTER TABLE outbox ADD COLUMN lease_token TEXT;
+CREATE TABLE IF NOT EXISTS content_packages (
+ hash TEXT PRIMARY KEY, relative_path TEXT NOT NULL UNIQUE, imported_at REAL NOT NULL,
+ bytes INTEGER NOT NULL CHECK(bytes>0)
+);
+ALTER TABLE releases ADD COLUMN content_hash TEXT REFERENCES content_packages(hash);
+CREATE TABLE IF NOT EXISTS scheduler_errors (
+ id INTEGER PRIMARY KEY AUTOINCREMENT, job TEXT NOT NULL, message TEXT NOT NULL, at REAL NOT NULL
+);
+CREATE TABLE IF NOT EXISTS roulette_events (
+ id TEXT PRIMARY KEY, restaurant_id TEXT NOT NULL REFERENCES restaurants(id),
+ game_id TEXT NOT NULL REFERENCES games(id), at REAL NOT NULL
+);
+CREATE TABLE IF NOT EXISTS payment_reversals (
+ payment_id TEXT PRIMARY KEY REFERENCES payments(id), restaurant_id TEXT NOT NULL REFERENCES restaurants(id),
+ actor_id TEXT NOT NULL REFERENCES users(id), reason TEXT NOT NULL, at REAL NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_session_event_type ON events(session_id,type);
+CREATE INDEX IF NOT EXISTS idx_outbox_lease ON outbox(status,lease_until);
+'''
 
 def connect(path):
     db=sqlite3.connect(str(path),timeout=5,isolation_level=None,factory=ClosingConnection)
@@ -88,8 +113,14 @@ def migrate(path):
         current=db.execute('PRAGMA user_version').fetchone()[0]
         if current>SCHEMA_VERSION:raise RuntimeError('Database schema is newer than this application')
         if current==0:
-            db.executescript(SCHEMA)
-            db.execute(f'PRAGMA user_version={SCHEMA_VERSION}')
+            try:db.executescript('BEGIN IMMEDIATE;'+SCHEMA+'PRAGMA user_version=1;COMMIT;')
+            except Exception:
+                db.execute('ROLLBACK');raise
+            current=1
+        if current==1:
+            try:db.executescript('BEGIN IMMEDIATE;'+MIGRATION_2+'PRAGMA user_version=2;COMMIT;')
+            except Exception:
+                db.execute('ROLLBACK');raise
         db.execute('PRAGMA journal_mode=WAL')
 
 @contextmanager

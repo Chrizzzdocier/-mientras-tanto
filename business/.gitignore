@@ -2,3 +2,7 @@
 *.db-*
 __pycache__/
 *.pyc
+content/
+backups/
+*.before-restore*.zip
+*.restoring

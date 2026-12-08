@@ -55,7 +55,7 @@ class BusinessTests(unittest.TestCase):
   self.assertEqual(access.resume(self.path,session['sessionId'],session['token'],self.now+3)['version'],'1.0')
   service.action(self.path,r['id'],'suspend',self.admin,self.now+4)
   with self.assertRaises(PermissionError):access.start(self.path,r['slug'],'ER05',self.now+5)
-  with self.assertRaises(PermissionError):access.resume(self.path,session['sessionId'],session['token'],self.now+5)
+  self.assertEqual(access.resume(self.path,session['sessionId'],session['token'],self.now+5)['accessMode'],'completion_only')
  def test_events_minimal_deduplicated_and_isolated(self):
   r=self.paid();other=self.paid('Other');self.game();s=access.start(self.path,r['slug'],'ER05',self.now)
   event={'id':'unique-event-1','type':'game_completed','difficulty':'normal','activeSeconds':120,'at':self.now}
