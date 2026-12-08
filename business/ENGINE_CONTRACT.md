@@ -1,15 +1,17 @@
-# Contrato Business ↔ Engine V0.1.1
+# Contrato Business ↔ Engine V0.2
 
-Business conserva establecimientos, estado, catálogo y partidas. Engine conserva contenido, mecánicas, estado narrativo y recuperación exacta. La ruta de un release (`/engine/v3/?case=ER05`) es un identificador de integración, no contenido alojado por Business.
+Engine V3.2 adjunto es referencia histórica. Cuando el build **oficial** más reciente esté disponible, importa su ZIP aprobado y valida sus rutas y almacenamiento. Business no cambia ni duplica el motor de aventuras.
 
-| Operación | Solicitud | Respuesta / regla |
+| Acción | Contrato | Garantía |
 | --- | --- | --- |
-| catálogo | `GET /api/public/{slug}` | nombre, estado, juegos elegibles versionados; se omite contacto |
-| ruleta | `POST /api/public/{slug}/roulette` `{players,max_minutes,category?}` | ID elegido entre juegos elegibles; recuento agregado |
-| iniciar | `POST /api/public/{slug}/sessions` `{gameId}` | ID, token, versión, ruta, vencimiento; el servidor verifica vigencia |
-| recuperar | `GET /api/sessions/{id}` `Authorization: Bearer {token}` | versión/ruta fija mientras esté vigente y autorizado |
-| eventos | `POST /api/sessions/{id}/events` `{events:[{id,type,at,difficulty?,activeSeconds?}]}` | conteo aceptado; lote idempotente; sin respuestas del jugador |
+| Catálogo | `GET /api/public/{slug}` | Todos los juegos elegibles, `featuredIds` rotativos, categorías y versión. En HTTPS sólo paquetes importados. |
+| Ruleta | `POST /api/public/{slug}/roulette` con categoría opcional, personas y minutos | Mismo universo elegible que el catálogo; registra uso agregado. |
+| Inicio | `POST /api/public/{slug}/sessions` con `gameId` | Valida pago/estado, fija versión, devuelve ID/token y ruta protegida; emite cookie de partida. |
+| Continuidad | `GET /api/sessions/{id}` con `Authorization: Bearer` | Renueva autorización acotada, devuelve `accessMode` (`normal` o `completion_only`). |
+| Contenido | `GET /play/{id}/index.html` y recursos relativos | Cookie HttpOnly y hash del paquete; se exige autorización en cada lectura. |
+| Contexto Engine | `GET /play/{id}/context` | ID de juego, versión, modo y vencimiento, usando cookie. |
+| Telemetría Engine | `POST /play/{id}/events` con `{events:[{id,type,at,difficulty?,activeSeconds?}]}` | Idempotente por ID, confirma `acknowledgedIds`; sin respuestas ni texto libre. |
 
-El Engine debe conservar su propio estado jugable por aventura y dificultad, asociado a su identificador local de sesión, sin guardar secretos en URL. El token del cliente queda en su dispositivo. Tras desconexión, reintenta los eventos con el mismo ID y recupera la versión fija. Business no conoce la solución de un acertijo. Una suspensión o cancelación inmediata revoca el acceso al reanudar. El adaptador de muestra `static/engine-adapter.js` reporta únicamente eventos permitidos; requiere integración posterior con Engine en una misma origen HTTPS o un contrato de red revisado.
+`static/engine-adapter.js` ofrece `connectBusinessSession()` para que el Engine autorizado registre inicio, pausa, reanudación, pistas y finalización; mantiene una cola local por sesión. La integración efectiva del build oficial requiere conectar sus hooks de ciclo de vida a esta interfaz y probar recuperación exacta de su estado narrativo. Business sólo conserva autorización y telemetría mínima.
 
-Los release IDs y versiones permanecen en SQLite para partidas y reversión; `rollback` desactiva nuevos inicios de esa versión. La rotación semanal limita a tres juegos visibles y considera preferencias por restaurante. La selección por categoría, jugadores y minutos no altera el motor narrativo.
+El token de Business nunca debe aparecer en una URL ni dentro del paquete importado. El contenido ya descargado no puede borrarse retroactivamente del dispositivo; una revocación impide nuevas solicitudes, reanudación y envío de eventos. Los paquetes se identifican por SHA-256, se sirven sin mutación y permanecen disponibles para sesiones ya iniciadas incluso tras rollback. Las rutas históricas sin paquete existen sólo para el laboratorio local.

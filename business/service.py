@@ -36,7 +36,7 @@ def create_restaurant(path,name,actor,now=None,contact_email=None,base='http://1
     if not 0<=grace_days<=30 or not 0<=reminder_days<=30:raise ValueError('Invalid schedule')
     uid,slug=ident(),secrets.token_urlsafe(12).lower().replace('_','-')
     with atomic(path) as db:
-        db.execute('INSERT INTO restaurants VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',(uid,slug,name.strip(),contact_email,None,0,None,None,grace_days,reminder_days,now,now))
+        db.execute('INSERT INTO restaurants(id,slug,name,contact_email,paid_until,manual_suspended,cancel_at,cancelled_at,grace_days,reminder_days,created_at,updated_at) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',(uid,slug,name.strip(),contact_email,None,0,None,None,grace_days,reminder_days,now,now))
         audit(db,uid,actor,'restaurant.created',{'name':name.strip()},now)
     return {'id':uid,'slug':slug,'qrUrl':public_url(base,slug)}
 
@@ -64,12 +64,15 @@ def action(path,id,kind,actor,now=None):
     now=time.time() if now is None else now
     with atomic(path) as db:
         r=row(db,'SELECT * FROM restaurants WHERE id=?',(id,))
-        if kind=='suspend':fields={'manual_suspended':1}
-        elif kind=='reactivate':fields={'manual_suspended':0,'cancel_at':None,'cancelled_at':None}
+        if kind=='suspend':fields={'manual_suspended':1,'suspended_at':now}
+        elif kind=='reactivate':fields={'manual_suspended':0,'suspended_at':None,'cancel_at':None,'cancelled_at':None}
+        elif kind=='revoke':fields={'manual_suspended':1,'suspended_at':now,'security_revoked_at':now}
         elif kind=='cancel_now':fields={'cancel_at':None,'cancelled_at':now}
         elif kind=='cancel_end':fields={'cancel_at':max(now,r['paid_until'] or now)}
         else:raise ValueError('Invalid action')
         db.execute('UPDATE restaurants SET '+','.join(f'{key}=?' for key in fields)+',updated_at=? WHERE id=?',(*fields.values(),now,id))
+        if kind in {'suspend','revoke','cancel_now'}:
+            db.execute("UPDATE outbox SET status='superseded',lease_token=NULL,lease_until=NULL WHERE restaurant_id=? AND status IN ('pending','retry','leased')",(id,))
         audit(db,id,actor,'restaurant.'+kind,fields,now)
     return get_restaurant(path,id)
 
@@ -79,7 +82,8 @@ def bulk_action(path,ids,kind,actor,now=None):
     with atomic(path) as db:
         for id in ids:row(db,'SELECT id FROM restaurants WHERE id=?',(id,))
         for id in ids:
-            db.execute('UPDATE restaurants SET manual_suspended=?,updated_at=? WHERE id=?',(kind=='suspend',now,id))
+            db.execute('UPDATE restaurants SET manual_suspended=?,suspended_at=?,updated_at=? WHERE id=?',(kind=='suspend',now if kind=='suspend' else None,now,id))
+            if kind=='suspend':db.execute("UPDATE outbox SET status='superseded',lease_token=NULL,lease_until=NULL WHERE restaurant_id=? AND status IN ('pending','retry','leased')",(id,))
             audit(db,id,actor,'restaurant.'+kind+'.bulk',{'batch':len(ids)},now)
     return len(ids)
 
@@ -90,15 +94,34 @@ def record_payment(path,id,reference,method,actor,now=None,amount=PRICE_CENTS,cu
         r=row(db,'SELECT * FROM restaurants WHERE id=?',(id,))
         existing=db.execute('SELECT * FROM payments WHERE restaurant_id=? AND reference=?',(id,reference.strip())).fetchone()
         if existing:
+            if db.execute('SELECT 1 FROM payment_reversals WHERE payment_id=?',(existing['id'],)).fetchone():raise ValueError('Reference already reversed; use a new reference')
             if existing['amount']!=amount or existing['method']!=method:raise ValueError('Conflicting duplicate reference')
             return dict(existing)
         if r['cancelled_at'] is not None or r['cancel_at'] is not None:raise ValueError('Reactivate before renewing')
         start=max(now,r['paid_until'] or now);end=add_month(start);payment_id=ident()
         db.execute('INSERT INTO payments VALUES (?,?,?,?,?,?,?,?,?,?)',(payment_id,id,reference.strip(),method,amount,currency,now,actor,start,end))
         db.execute('UPDATE restaurants SET paid_until=?,updated_at=? WHERE id=?',(end,now,id))
-        db.execute("UPDATE outbox SET status='superseded' WHERE restaurant_id=? AND status='pending'",(id,))
+        db.execute("UPDATE outbox SET status='superseded',lease_token=NULL,lease_until=NULL WHERE restaurant_id=? AND status IN ('pending','retry','leased')",(id,))
         audit(db,id,actor,'payment.recorded',{'paymentId':payment_id,'reference':reference.strip(),'method':method,'periodEnd':iso(end),'amount':amount,'currency':currency},now)
         return row(db,'SELECT * FROM payments WHERE id=?',(payment_id,))
+
+def reverse_latest_payment(path,restaurant_id,payment_id,reason,actor,now=None):
+    now=time.time() if now is None else now
+    if not isinstance(reason,str) or not 5<=len(reason.strip())<=200:raise ValueError('Reason required')
+    with atomic(path) as db:
+        payment=row(db,'SELECT * FROM payments WHERE id=? AND restaurant_id=?',(payment_id,restaurant_id))
+        if db.execute('SELECT 1 FROM payment_reversals WHERE payment_id=?',(payment_id,)).fetchone():raise ValueError('Already reversed')
+        latest=db.execute('''SELECT p.id FROM payments p LEFT JOIN payment_reversals v ON v.payment_id=p.id
+            WHERE p.restaurant_id=? AND v.payment_id IS NULL ORDER BY p.period_end DESC,p.recorded_at DESC LIMIT 1''',(restaurant_id,)).fetchone()
+        if not latest or latest['id']!=payment_id:raise ValueError('Only latest payment can be reversed automatically')
+        restaurant=row(db,'SELECT * FROM restaurants WHERE id=?',(restaurant_id,))
+        if restaurant['paid_until']!=payment['period_end']:raise ValueError('Period changed; manual review required')
+        earlier=db.execute('''SELECT MAX(p.period_end) FROM payments p LEFT JOIN payment_reversals v ON v.payment_id=p.id
+            WHERE p.restaurant_id=? AND p.id!=? AND v.payment_id IS NULL''',(restaurant_id,payment_id)).fetchone()[0]
+        db.execute('INSERT INTO payment_reversals VALUES (?,?,?,?,?)',(payment_id,restaurant_id,actor,reason.strip(),now))
+        db.execute('UPDATE restaurants SET paid_until=?,updated_at=? WHERE id=?',(earlier,now,restaurant_id))
+        audit(db,restaurant_id,actor,'payment.reversed',{'paymentId':payment_id,'reason':reason.strip(),'restoredUntil':iso(earlier)},now)
+        return {'paymentId':payment_id,'paidUntil':earlier}
 
 def due_notice(r,now):
     end=r['paid_until']
@@ -119,28 +142,49 @@ def tick(path,now=None):
     return count
 
 def deliver_pending(path,send,now=None):
-    """Opt-in adapter. The local server never calls this with an external transport."""
-    now=time.time() if now is None else now;results=[]
-    with connect(path) as db:items=[dict(x) for x in db.execute("SELECT * FROM outbox WHERE status IN ('pending','retry') AND scheduled_at<=? ORDER BY scheduled_at LIMIT 100",(now,))]
+    """Lease a batch atomically; transport must deduplicate by item['dedupe_key']."""
+    now=time.time() if now is None else now;results=[];lease=secrets.token_urlsafe(20)
+    with atomic(path) as db:
+        db.execute("UPDATE outbox SET status='retry',lease_token=NULL,lease_until=NULL WHERE status='leased' AND lease_until<=?",(now,))
+        ids=[r['id'] for r in db.execute("SELECT id FROM outbox WHERE status IN ('pending','retry') AND scheduled_at<=? ORDER BY scheduled_at LIMIT 100",(now,))]
+        for id in ids:db.execute("UPDATE outbox SET status='leased',lease_token=?,lease_until=? WHERE id=?",(lease,now+120,id))
+        items=[dict(r) for r in db.execute('SELECT * FROM outbox WHERE lease_token=?',(lease,))]
     for item in items:
+        with connect(path) as db:
+            current=db.execute('SELECT status,lease_token FROM outbox WHERE id=?',(item['id'],)).fetchone()
+        if not current or current['status']!='leased' or current['lease_token']!=lease:continue
         try:send(item);outcome='delivered';error=None
         except Exception as ex:outcome='retry';error=str(ex)[:200]
         with atomic(path) as db:
-            db.execute('UPDATE outbox SET status=?,attempts=attempts+1,last_error=?,scheduled_at=? WHERE id=? AND status IN (\'pending\',\'retry\')',(outcome,error,now+min(3600,60*2**min(item['attempts'],6)) if error else now,item['id']))
+            db.execute("UPDATE outbox SET status=?,attempts=attempts+1,last_error=?,scheduled_at=?,lease_token=NULL,lease_until=NULL WHERE id=? AND status='leased' AND lease_token=?",(outcome,error,now+min(3600,60*2**min(item['attempts'],6)) if error else now,item['id'],lease))
         results.append(outcome)
     return results
 
-def overview(path,now=None,query='',state_filter='',limit=100,offset=0):
-    now=time.time() if now is None else now
+def overview_snapshot(path,now):
     with connect(path) as db:
-        rows=[dict(r) for r in db.execute('SELECT * FROM restaurants WHERE name LIKE ? OR slug LIKE ? ORDER BY name LIMIT ? OFFSET ?',('%'+query+'%','%'+query+'%',min(limit,200),offset))]
-        totals={'active':0,'grace':0,'expired':0,'pending':0,'suspended':0,'cancelled':0}
-        for r in db.execute('SELECT * FROM restaurants'):totals[status(r,now)]+=1
-        alerts=[dict(r) for r in db.execute("SELECT o.*,r.name restaurant_name FROM outbox o JOIN restaurants r ON r.id=o.restaurant_id WHERE o.status IN ('pending','retry') ORDER BY o.created_at DESC LIMIT 100")]
-    rows=[{**r,'status':status(r,now),'paidUntilISO':iso(r['paid_until'])} for r in rows if not state_filter or status(r,now)==state_filter]
-    return {'restaurants':rows,'totals':totals,'alerts':alerts,'exceptions':len(alerts)+totals['grace']+totals['expired']+totals['suspended']}
+        rows=[dict(r) for r in db.execute('SELECT * FROM restaurants ORDER BY name,id')]
+        alert_count=db.execute("SELECT COUNT(*) FROM outbox WHERE status IN ('pending','retry')").fetchone()[0]
+        alerts=[dict(r) for r in db.execute("SELECT o.*,r.name restaurant_name FROM outbox o JOIN restaurants r ON r.id=o.restaurant_id WHERE o.status IN ('pending','retry') ORDER BY o.created_at DESC LIMIT 30")]
+        errors=[dict(r) for r in db.execute('SELECT * FROM scheduler_errors ORDER BY at DESC LIMIT 5')]
+    totals={'active':0,'grace':0,'expired':0,'pending':0,'suspended':0,'cancelled':0}
+    rows=[{**r,'status':status(r,now),'paidUntilISO':iso(r['paid_until'])} for r in rows]
+    for r in rows:totals[r['status']]+=1
+    return {'rows':rows,'totals':totals,'alerts':alerts,'alert_count':alert_count,'errors':errors}
 
-def history(path,id):
+def overview(path,now=None,query='',state_filter='',limit=100,offset=0,snapshot=None):
+    now=time.time() if now is None else now
+    if state_filter not in {'','active','grace','expired','pending','suspended','cancelled'} or not isinstance(query,str) or len(query)>100 or not isinstance(limit,int) or not 1<=limit<=200 or not isinstance(offset,int) or offset<0:raise ValueError('Invalid listing filters')
+    snapshot=snapshot or overview_snapshot(path,now)
+    query=query.casefold()
+    rows=[r for r in snapshot['rows'] if (query in r['name'].casefold() or query in r['slug'].casefold()) and (not state_filter or r['status']==state_filter)]
+    filtered=len(rows)
+    totals=snapshot['totals'];alert_count=snapshot['alert_count'];errors=snapshot['errors']
+    return {'restaurants':rows[offset:offset+limit],'filteredCount':filtered,'nextOffset':offset+limit if offset+limit<filtered else None,'totals':totals,'alerts':snapshot['alerts'],'alertCount':alert_count,'schedulerErrors':errors,'exceptions':alert_count+totals['grace']+totals['expired']+totals['suspended']+len(errors)}
+
+def history(path,id,limit=50,offset=0):
+    if not isinstance(limit,int) or not 1<=limit<=100 or not isinstance(offset,int) or offset<0:raise ValueError('Invalid page')
     with connect(path) as db:
-        return {'payments':[dict(x) for x in db.execute('SELECT * FROM payments WHERE restaurant_id=? ORDER BY recorded_at DESC',(id,))],
-                'actions':[dict(x) for x in db.execute('SELECT * FROM audit WHERE restaurant_id=? ORDER BY at DESC',(id,))]}
+        return {'payments':[dict(x) for x in db.execute('SELECT p.*,v.reason reversal_reason,v.at reversed_at FROM payments p LEFT JOIN payment_reversals v ON v.payment_id=p.id WHERE p.restaurant_id=? ORDER BY p.recorded_at DESC LIMIT ? OFFSET ?',(id,limit,offset))],
+                'actions':[dict(x) for x in db.execute('SELECT * FROM audit WHERE restaurant_id=? ORDER BY at DESC LIMIT ? OFFSET ?',(id,limit,offset))],
+                'paymentCount':db.execute('SELECT COUNT(*) FROM payments WHERE restaurant_id=?',(id,)).fetchone()[0],
+                'actionCount':db.execute('SELECT COUNT(*) FROM audit WHERE restaurant_id=?',(id,)).fetchone()[0]}
