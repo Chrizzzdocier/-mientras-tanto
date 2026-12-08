@@ -1,0 +1,15 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {access,applyPayment,qrUrl,validateEvent} from './business.mjs';
+const r={id:'a',paidUntil:100,payments:[],suspended:false};const p={id:'p1',verified:true,currency:'MXN',amount:30000,restaurantId:'a',periodEnd:200};
+test('active before end',()=>assert.equal(access(r,99),'active'));
+test('grace at end',()=>assert.equal(access(r,100),'grace'));
+test('expiry exact boundary',()=>assert.equal(access(r,100+3*86400000),'expired'));
+test('manual suspension overrides payment',()=>assert.equal(access({...applyPayment(r,p),suspended:true},99),'blocked'));
+test('verified payment extends',()=>assert.equal(applyPayment(r,p).paidUntil,200));
+test('duplicate payment idempotent',()=>{let n=applyPayment(r,p);assert.equal(applyPayment(n,p),n)});
+test('wrong restaurant rejected',()=>assert.throws(()=>applyPayment(r,{...p,restaurantId:'b'})));
+test('unverified rejected',()=>assert.throws(()=>applyPayment(r,{...p,verified:false})));
+test('permanent QR route',()=>assert.equal(qrUrl('https://example.com','mesa-1234'),'https://example.com/r/mesa-1234'));
+test('invalid slug rejected',()=>assert.throws(()=>qrUrl('https://example.com','../admin')));
+const e={id:'1',sessionId:'2',restaurantId:'a',type:'game_started',at:1};
+test('event accepted',()=>assert.equal(validateEvent(e),true));
+test('personal answers rejected',()=>assert.equal(validateEvent({...e,answer:'private'}),false));

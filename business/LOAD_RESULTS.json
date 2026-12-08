@@ -1,0 +1,23 @@
+[
+  {
+    "restaurants": 50,
+    "setupSeconds": 0.018,
+    "tickMilliseconds": 0.4,
+    "overviewP95Milliseconds": 3.6,
+    "requests": 20
+  },
+  {
+    "restaurants": 200,
+    "setupSeconds": 0.061,
+    "tickMilliseconds": 0.4,
+    "overviewP95Milliseconds": 5.6,
+    "requests": 20
+  },
+  {
+    "restaurants": 1000,
+    "setupSeconds": 0.293,
+    "tickMilliseconds": 1.4,
+    "overviewP95Milliseconds": 7.2,
+    "requests": 20
+  }
+]
