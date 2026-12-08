@@ -5,7 +5,9 @@ import { JSDOM } from 'jsdom';
 const content={
  'catalog.json':JSON.parse(readFileSync(new URL('../content/catalog.json',import.meta.url))),
  'receta-secreta.json':JSON.parse(readFileSync(new URL('../content/receta-secreta.json',import.meta.url))),
- 'C01.json':JSON.parse(readFileSync(new URL('../content/C01.json',import.meta.url)))
+ 'C01.json':JSON.parse(readFileSync(new URL('../content/C01.json',import.meta.url))),
+ 'A06.json':JSON.parse(readFileSync(new URL('../content/A06.json',import.meta.url))),
+ 'C07.json':JSON.parse(readFileSync(new URL('../content/C07.json',import.meta.url)))
 };
 let count=0;
 async function mount(saved={},caseId='receta-secreta'){
