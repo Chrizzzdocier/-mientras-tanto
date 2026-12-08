@@ -1,15 +1,17 @@
-# Mientras Tanto Engine V3.1 · desarrollo experimental
+# Mientras Tanto Engine V3.2 · laboratorio de desarrollo
 
-Rama `dev/engine-v3.1`. `main`, `index.html` y `preview/` se conservan. No se cambió el QR de producción.
+Rama independiente `dev/engine-v3.2` a partir de V3.1. `main`, `preview/` y el QR público no se modifican. La entrada preparada `experimental/v3.2/` solo funciona si se sirve esta rama; no está publicada.
 
 ## Ejecutar
 
-Desde `engine/v3`: `npm ci && npm run serve`. Abrir `http://localhost:8000/engine/v3/`. Las aventuras también se abren por `?case=A06`, `?case=C07`, `?case=C01` y `?case=receta-secreta`. Se requiere servidor HTTP; `file://` no puede cargar JSON mediante `fetch`. Ejecución sin cuentas ni instalación del jugador; npm es solo para pruebas de desarrollo.
+Desde `engine/v3`: `npm ci && npm run serve`, abrir `http://localhost:8000/experimental/v3.2/` o `http://localhost:8000/engine/v3/?case=A06` (`ER05`, `C07`, `C01`, `receta-secreta`). El jugador no necesita cuenta, instalación ni dependencias de pago. Se necesita HTTP para cargar JSON; `file://` no funciona.
 
-`npm test`: pruebas de Node y DOM simulado. `npx playwright install chromium && npm run test:e2e`: pruebas de navegador con 320/375/390/1280 px. Se necesita acceso a la descarga de Chromium. Para un ejecutable local usar `CHROMIUM_PATH=/ruta/chromium npm run test:e2e`.
+`npm test` ejecuta reglas y DOM simulado. `npx playwright install chromium && npm run test:e2e` intenta navegador real (requiere descarga habilitada); `CHROMIUM_PATH=/ruta/binario npm run test:e2e` usa navegador local. El script guarda capturas en `engine/v3/artifacts/` al ejecutarse exitosamente. Las capturas no vienen en el ZIP porque aquí no hubo binario ejecutable. El guardado usa localStorage por aventura y migra partidas A06/C07 de V3.1.
 
-Para publicación experimental, servir la carpeta completa bajo una ruta nueva, verificar el enlace en teléfonos reales y compartirlo solo con probadores. El despliegue o modificación del QR de producción requiere autorización posterior. El ZIP reproducible se genera desde el commit con `git archive --format=zip -o Mientras_Tanto_Engine_V3.1.zip HEAD` y no incluye `node_modules`.
+## Publicación experimental preparada
 
-## Organización
+Servir la rama en una ruta separada y abrir `/experimental/v3.2/` en teléfonos de prueba. Verificar base URL, los JSON/SVG, los cuatro anchos, pausa/recarga, almacenamiento denegado y navegador atrás. La configuración de GitHub Pages o cualquier URL pública exige autorización expresa; no apuntar el QR permanente ni fusionar a `main`. El ZIP se reproduce desde el commit con `git archive --format=zip -o Mientras_Tanto_Engine_V3.2.zip HEAD`, seguido de `unzip -t` y `npm ci && npm test` desde `engine/v3`.
 
-`content/`: aventuras declarativas versionadas y catálogo. `src/modes/escape.js`: reglas espaciales. `src/inventory.js`: estados y recetas. `src/inference.js` y `comparison.js`: misterio. `src/session.js`: autoguardado local por caso. `src/schema.js`: referencias y alcanzabilidad. `src/app.js`, `style.css` y `assets/`: interfaz. `tests/`: reglas, DOM y navegador. `docs/ARCHITECTURE_V31.md` y `docs/V31_RESULTS.md`: contrato, evidencia, limitaciones y propuesta posterior. Los documentos de V3.0.1 permanecen versionados.
+## Archivos
+
+`content/` conserva casos declarativos. `src/modes/escape.js` resuelve rutas y colisiones; `src/modes/layers.js` manipula capas; `src/inventory.js` gestiona estados y combinaciones; `src/inference.js` valida interpretaciones. `src/views/layers.js` dibuja la mesa de luz. `src/app.js` gestiona navegación y vistas existentes, con cabecera/navegación estables en una misma página. `assets/` contiene escenas, retratos y fichas. `docs/V32_RESULTS.md` distingue resultados y pendientes; `docs/ASSET_MAP_V32.md` especifica correspondencias; la documentación V2.3–V3.1 permanece versionada.

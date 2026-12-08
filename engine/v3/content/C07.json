@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "C07",
   "catalogId": "C07",
-  "contentVersion": "3.1.0",
+  "contentVersion": "3.2.0",
   "type": "mystery",
   "family": "procedencia y alcance",
   "mechanicIds": [
@@ -21,15 +21,31 @@
       "objects": [
         {
           "evidenceId": "viral_crop",
-          "x": 30,
-          "y": 65
-        },
-        {
-          "evidenceId": "archive_manifest",
-          "x": 65,
-          "y": 57
+          "x": 66.39,
+          "y": 69.45,
+          "artId": "shared_crop",
+          "states": [
+            "reposo",
+            "inspeccion"
+          ]
         }
-      ]
+      ],
+      "art": {
+        "src": "./assets/c07/c07-terraza.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "viral_crop"
+        ],
+        "variants": {
+          "0": "./assets/c07/c07-terraza-0.svg",
+          "1": "./assets/c07/c07-terraza-1.svg"
+        }
+      }
     },
     {
       "id": "archivo",
@@ -38,15 +54,49 @@
       "objects": [
         {
           "evidenceId": "original_crop",
-          "x": 38,
-          "y": 42
+          "x": 69.17,
+          "y": 69.14,
+          "artId": "original_crop",
+          "states": [
+            "reposo",
+            "inspeccion"
+          ]
         },
         {
           "evidenceId": "cabecera-rota",
           "x": 69,
           "y": 73
+        },
+        {
+          "evidenceId": "archive_manifest",
+          "x": 25.28,
+          "y": 68.67,
+          "artId": "archive_manifest",
+          "states": [
+            "reposo",
+            "inspeccion"
+          ]
         }
-      ]
+      ],
+      "art": {
+        "src": "./assets/c07/c07-archivo.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "original_crop",
+          "archive_manifest"
+        ],
+        "variants": {
+          "00": "./assets/c07/c07-archivo-00.svg",
+          "01": "./assets/c07/c07-archivo-01.svg",
+          "10": "./assets/c07/c07-archivo-10.svg",
+          "11": "./assets/c07/c07-archivo-11.svg"
+        }
+      }
     },
     {
       "id": "imprenta",
@@ -55,15 +105,49 @@
       "objects": [
         {
           "evidenceId": "layout_proof",
-          "x": 48,
-          "y": 57
+          "x": 26.25,
+          "y": 67.19,
+          "artId": "layout_proof",
+          "states": [
+            "reposo",
+            "inspeccion"
+          ]
         },
         {
           "evidenceId": "source-sorter",
           "x": 75,
           "y": 30
+        },
+        {
+          "evidenceId": "dispatch_ledger",
+          "x": 72.92,
+          "y": 73.52,
+          "artId": "dispatch_ledger",
+          "states": [
+            "reposo",
+            "inspeccion"
+          ]
         }
-      ]
+      ],
+      "art": {
+        "src": "./assets/c07/c07-taller.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "layout_proof",
+          "dispatch_ledger"
+        ],
+        "variants": {
+          "00": "./assets/c07/c07-taller-00.svg",
+          "01": "./assets/c07/c07-taller-01.svg",
+          "10": "./assets/c07/c07-taller-10.svg",
+          "11": "./assets/c07/c07-taller-11.svg"
+        }
+      }
     },
     {
       "id": "comedor",
@@ -71,9 +155,9 @@
       "theme": "dining",
       "objects": [
         {
-          "evidenceId": "dispatch_ledger",
-          "x": 44,
-          "y": 54
+          "evidenceId": "comedor_ticket",
+          "x": 58,
+          "y": 58
         }
       ]
     }
@@ -93,9 +177,11 @@
         {
           "id": "ari-1",
           "topic": "Lo que vio",
-          "text": "Reconozco la tipografía, pero falta algo arriba de la foto."
+          "text": "Reconozco la tipografía, pero falta algo arriba de la foto.",
+          "expression": "concentracion"
         }
-      ]
+      ],
+      "portrait": "./assets/characters/ari/"
     },
     {
       "id": "juli",
@@ -111,9 +197,11 @@
         {
           "id": "juli-1",
           "topic": "Lo que vio",
-          "text": "La mancha coincide. Una parte de la foto es auténtica."
+          "text": "La mancha coincide. Una parte de la foto es auténtica.",
+          "expression": "alivio"
         }
-      ]
+      ],
+      "portrait": "./assets/characters/juli/"
     },
     {
       "id": "yunes",
@@ -129,9 +217,11 @@
         {
           "id": "yunes-1",
           "topic": "Lo que vio",
-          "text": "Una notificación no demuestra que el pedido saliera. Mira el registro final."
+          "text": "Una notificación no demuestra que el pedido saliera. Mira el registro final.",
+          "expression": "inquietud"
         }
-      ]
+      ],
+      "portrait": "./assets/characters/yunes/"
     },
     {
       "id": "santi",
@@ -147,9 +237,11 @@
         {
           "id": "santi-1",
           "topic": "Lo que vio",
-          "text": "Reenvié solo lo que se veía. Quiero saber si cerró todo el café."
+          "text": "Reenvié solo lo que se veía. Quiero saber si cerró todo el café.",
+          "expression": "curiosidad"
         }
-      ]
+      ],
+      "portrait": "./assets/characters/santi/"
     }
   ],
   "evidence": [
@@ -166,7 +258,7 @@
       "title": "Ficha de archivo",
       "summary": "Tablero MT-11 · revisión 4 · 14:10.",
       "detail": "La captura de las 14:12 coincide con las filas 32–34 de la revisión 4; las filas 21–25 estaban arriba. Una mancha prueba procedencia, no integridad.",
-      "sceneId": "mesa",
+      "sceneId": "archivo",
       "source": "archivo"
     },
     {
@@ -206,7 +298,7 @@
       "title": "Libro de salidas",
       "summary": "Un pedido salió y fue recibido después de la foto.",
       "detail": "Salida real 14:24 y recepción confirmada 14:38. Ticket del comedor a las 14:25. No es solo una notificación.",
-      "sceneId": "comedor",
+      "sceneId": "imprenta",
       "source": "servicio"
     },
     {
@@ -224,6 +316,13 @@
       "detail": "TERRAZA antecede a CERRADO HOY en la revisión 4. La imagen reenviada conservó solo una parte auténtica.",
       "sceneId": "archivo",
       "source": "reconstrucción"
+    },
+    {
+      "id": "comedor_ticket",
+      "title": "Ticket del comedor",
+      "summary": "Mesa atendida a las 14:25.",
+      "detail": "El ticket de la mesa 6 confirma servicio en el comedor a las 14:25, después de la foto de las 14:12. Es un registro independiente del reparto.",
+      "sceneId": "comedor"
     }
   ],
   "mechanics": [
@@ -467,6 +566,23 @@
       ],
       "correctRelation": "filas",
       "explanation": "Las coordenadas de revisión 4 corresponden a las dos líneas."
+    },
+    {
+      "id": "servicio-ticket",
+      "left": "dispatch_ledger",
+      "right": "comedor_ticket",
+      "relations": [
+        {
+          "id": "continuidad",
+          "label": "Reparto y comedor siguieron operando"
+        },
+        {
+          "id": "cierre",
+          "label": "Ambos servicios cerraron"
+        }
+      ],
+      "correctRelation": "continuidad",
+      "explanation": "El pedido salió y fue recibido; el comedor registró una mesa atendida después de la foto."
     }
   ],
   "claims": [
@@ -515,6 +631,10 @@
         [
           "dispatch_ledger",
           "layout_proof"
+        ],
+        [
+          "dispatch_ledger",
+          "comedor_ticket"
         ]
       ],
       "proofRoutes": [
@@ -534,6 +654,15 @@
           ],
           "interpretations": [
             "servicio-imprenta"
+          ]
+        },
+        {
+          "evidence": [
+            "dispatch_ledger",
+            "comedor_ticket"
+          ],
+          "interpretations": [
+            "servicio-ticket"
           ]
         }
       ]
@@ -588,7 +717,8 @@
     "expert": {
       "required": [
         "clasifica_fuente",
-        "rearmar_cabecera"
+        "rearmar_cabecera",
+        "comedor_ticket"
       ],
       "objectives": [
         "alcance",

@@ -1,11 +1,13 @@
 // Generic local object states. Facts are unlocked only by declarative actions.
-export function startInventory(adventure){return { held:[],states:Object.fromEntries((adventure.objects||[]).map(o=>[o.id,o.initialState])),used:[] };}
+export function startInventory(adventure){return { held:[],acquired:[],states:Object.fromEntries((adventure.objects||[]).map(o=>[o.id,o.initialState])),used:[] };}
 export function takeObject(adventure,session,id){
  const object=adventure.objects?.find(o=>o.id===id);
  if(!object)return {ok:false,reason:'Objeto desconocido.'};
  if(!object.collectible)return {ok:false,reason:'Este objeto permanece en la escena.'};
  if((object.requires||[]).some(e=>!session.seen.includes(e)))return {ok:false,reason:'Examínalo antes de recogerlo.'};
+ if(session.inventory.acquired?.includes(id))return {ok:false,reason:'Este objeto ya se recogió o se utilizó.'};
  if(!session.inventory.held.includes(id))session.inventory.held.push(id);
+ session.inventory.acquired??=[];session.inventory.acquired.push(id);
  session.inventory.states[id]=object.collectedState||'recogido';
  return {ok:true,reason:`${object.title} guardado en inventario.`};
 }

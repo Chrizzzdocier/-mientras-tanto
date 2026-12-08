@@ -1,9 +1,12 @@
 import { isDemonstrated } from './inference.js';
+import { layersComplete } from './modes/layers.js';
 export function evaluate(adventure, session) {
   const rule = adventure.modes[session.mode];
   if(adventure.type==='escape'){
     if((rule.required||[]).some(id=>!session.seen.includes(id)))return {ok:false,reason:'Consulta el plano y los destinos para comprobar ambos trayectos.'};
+    if((rule.requiredInterpretations||[]).some(id=>!session.interpreted.includes(id)))return {ok:false,reason:'Contrasta la guía con la fecha de la matriz antes de imprimir.'};
     if((rule.requiredObjects||[]).some(id=>!session.inventory?.held.includes(id)))return {ok:false,reason:'Prepara la guía de la ruta con los objetos encontrados.'};
+    if(adventure.escape.kind==='layers')return layersComplete(adventure.escape,session)?{ok:true}:{ok:false,reason:'Protege la ventana y registra todas las capas vigentes.'};
     if(!session.escape || !Object.entries(adventure.escape.goals).every(([id,cell])=>session.escape.positions[id]===cell))
       return {ok:false,reason:'La persona y el carro deben llegar a sus dos destinos.'};
     return {ok:true};
