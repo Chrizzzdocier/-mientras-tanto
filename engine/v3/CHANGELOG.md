@@ -1,5 +1,13 @@
 # Cambios
 
+## 3.1.0 — 2026-12-08 (rama experimental)
+
+- Añade C07 y A06 declarativos con catálogo por modalidad; conserva C01 y piloto.
+- Implementa tablero espacial, estados e inventario, recetas, reconstrucción de documentos y ayudas graduadas.
+- Añade 7 pruebas de expansión a la suite heredada (28 en total) y amplía el guion de navegador móvil.
+- Documenta contratos de Hub, Mystery, Escape, Classic y Social, resultados y pendientes.
+- Sin publicación en producción.
+
 ## 3.0.1 — 2026-12-08 (complemento en rama de desarrollo)
 
 - Integra como referencia editorial el dossier Dot v1.0 verificado, su catálogo de IDs y matriz de defectos QA.

@@ -1,6 +1,13 @@
 import { isDemonstrated } from './inference.js';
 export function evaluate(adventure, session) {
   const rule = adventure.modes[session.mode];
+  if(adventure.type==='escape'){
+    if((rule.required||[]).some(id=>!session.seen.includes(id)))return {ok:false,reason:'Consulta el plano y los destinos para comprobar ambos trayectos.'};
+    if((rule.requiredObjects||[]).some(id=>!session.inventory?.held.includes(id)))return {ok:false,reason:'Prepara la guía de la ruta con los objetos encontrados.'};
+    if(!session.escape || !Object.entries(adventure.escape.goals).every(([id,cell])=>session.escape.positions[id]===cell))
+      return {ok:false,reason:'La persona y el carro deben llegar a sus dos destinos.'};
+    return {ok:true};
+  }
   if (adventure.claims?.length) {
     if ((rule.required || []).some(id => !session.seen.includes(id)))
       return { ok: false, reason: 'Falta examinar un lugar necesario para cerrar el caso.' };

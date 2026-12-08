@@ -27,6 +27,16 @@ try{
   assert.deepEqual(errors,[]);
   console.log(`PASS ${width}px: launch, touch navigation, focus, reload, notes, no horizontal overflow`);
   await page.close();
+  const escapePage=await browser.newPage({viewport:{width,height:760},hasTouch:width<600,isMobile:width<600});
+  const escapeErrors=[];escapePage.on('pageerror',e=>escapeErrors.push(e.message));
+  await escapePage.goto(base+'?case=A06');await escapePage.getByRole('button',{name:/Experto/}).click();
+  await escapePage.getByRole('button',{name:/Tablero espacial/}).click();
+  await escapePage.locator('[data-action="select-piece"][data-value="caja"]').click();
+  await escapePage.locator('[data-action="move-selected"][data-value="C1"]').click();
+  await escapePage.reload();
+  assert.ok((await escapePage.locator('[data-action="select-piece"][data-value="caja"]').innerText()).includes('C1'));
+  assert.ok(await escapePage.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  assert.deepEqual(escapeErrors,[]);console.log(`PASS A06 ${width}px: board movement, reload, no overflow`);await escapePage.close();
  }
  const page=await browser.newPage({viewport:{width:390,height:844},hasTouch:true,isMobile:true});
  await page.goto(base);await page.getByRole('button',{name:'Explorar otras aventuras'}).click();

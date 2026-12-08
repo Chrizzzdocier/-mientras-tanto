@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "id": "A06",
+  "catalogId": "A06",
+  "contentVersion": "3.1.0",
+  "type": "escape",
+  "family": "escape room espacial",
+  "mechanicIds": [
+    "M04",
+    "M06",
+    "M21"
+  ],
+  "title": "Biblioteca sin pasillos",
+  "tagline": "Lleva al visitante hasta la salida y el carro de libros hasta el depósito. Los estantes se deslizan por rieles.",
+  "scenes": [
+    {
+      "id": "biblioteca",
+      "title": "Biblioteca",
+      "theme": "library",
+      "objects": [
+        {
+          "evidenceId": "plan-riel",
+          "x": 20,
+          "y": 44
+        },
+        {
+          "evidenceId": "registro-carro",
+          "x": 72,
+          "y": 70
+        }
+      ]
+    },
+    {
+      "id": "deposito",
+      "title": "Depósito",
+      "theme": "office",
+      "objects": [
+        {
+          "evidenceId": "salida-segura",
+          "x": 54,
+          "y": 54
+        }
+      ]
+    }
+  ],
+  "characters": [],
+  "evidence": [
+    {
+      "id": "plan-riel",
+      "title": "Plano de los rieles",
+      "summary": "Dos estantes se mueven en vertical.",
+      "detail": "S2 sigue la columna 2; S3, la columna 3. La persona avanza por A y el carro usa B y C. Ninguna ficha puede atravesar otra.",
+      "sceneId": "biblioteca"
+    },
+    {
+      "id": "registro-carro",
+      "title": "Registro del carro",
+      "summary": "El carro debe llegar a C4.",
+      "detail": "La salida del visitante está en A4; el depósito recibe el carro únicamente en C4. Abrir un pasillo no completa ambos trayectos.",
+      "sceneId": "biblioteca"
+    },
+    {
+      "id": "salida-segura",
+      "title": "Puerta y depósito",
+      "summary": "Dos destinos, una sola sala.",
+      "detail": "Comprueba que la persona y el carro terminan en sus destinos. El movimiento de un estante no sustituye ninguno de los recorridos.",
+      "sceneId": "deposito"
+    }
+  ],
+  "mechanics": [],
+  "comparisons": [],
+  "claims": [],
+  "objects": [
+    {
+      "id": "plano",
+      "title": "Plano plegado",
+      "sceneId": "biblioteca",
+      "initialState": "cerrado",
+      "transitions": [
+        {
+          "from": "cerrado",
+          "to": "abierto",
+          "reveals": "plan-riel",
+          "feedback": "Los rieles aparecen dibujados en el reverso."
+        }
+      ]
+    },
+    {
+      "id": "marcador",
+      "title": "Marcador de salida",
+      "sceneId": "deposito",
+      "initialState": "suelto",
+      "collectible": true,
+      "collectedState": "guardado",
+      "requires": [
+        "salida-segura"
+      ]
+    },
+    {
+      "id": "tarjeta",
+      "title": "Tarjeta de rieles",
+      "sceneId": "biblioteca",
+      "initialState": "suelta",
+      "collectible": true,
+      "collectedState": "guardada",
+      "requires": [
+        "plan-riel"
+      ]
+    },
+    {
+      "id": "guia",
+      "title": "Guía plegable",
+      "sceneId": "biblioteca",
+      "initialState": "ausente",
+      "collectible": false
+    }
+  ],
+  "recipes": [
+    {
+      "id": "guia-ruta",
+      "inputs": [
+        "marcador",
+        "tarjeta"
+      ],
+      "output": "guia",
+      "feedback": "La guía marca las dos metas sin mover ninguna pieza."
+    }
+  ],
+  "escape": {
+    "cells": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "pieces": [
+      {
+        "id": "persona",
+        "title": "Visitante",
+        "symbol": "●",
+        "allowedRows": [
+          "A"
+        ]
+      },
+      {
+        "id": "carro",
+        "title": "Carro",
+        "symbol": "▣",
+        "allowedRows": [
+          "B",
+          "C"
+        ]
+      },
+      {
+        "id": "S2",
+        "title": "Estante 2",
+        "symbol": "▥",
+        "allowedCols": [
+          2
+        ]
+      },
+      {
+        "id": "S3",
+        "title": "Estante 3",
+        "symbol": "▥",
+        "allowedCols": [
+          3
+        ]
+      },
+      {
+        "id": "caja",
+        "title": "Caja de archivo",
+        "symbol": "◈",
+        "allowedRows": [
+          "B",
+          "C"
+        ]
+      }
+    ],
+    "goals": {
+      "persona": "A4",
+      "carro": "C4"
+    },
+    "variants": {
+      "casual": {
+        "positions": {
+          "persona": "A1",
+          "carro": "C2",
+          "S2": "A2",
+          "S3": "A3"
+        },
+        "hint": "Mueve los dos estantes fuera de A antes de avanzar por esa fila.",
+        "hints": [
+          "Piensa en dos rutas: visitante por A y carro por B/C.",
+          "Para A2 y A3, los estantes deben bajar a un cuadro libre.",
+          "Mueve los dos estantes fuera de A antes de avanzar por esa fila."
+        ]
+      },
+      "normal": {
+        "positions": {
+          "persona": "A1",
+          "carro": "B2",
+          "S2": "A2",
+          "S3": "A3"
+        },
+        "hint": "El carro ocupa B2. Primero necesita llegar a un cuadro libre.",
+        "hints": [
+          "Piensa en dos rutas: visitante por A y carro por B/C.",
+          "Para A2 y A3, los estantes deben bajar a un cuadro libre.",
+          "El carro ocupa B2. Primero necesita llegar a un cuadro libre."
+        ]
+      },
+      "expert": {
+        "positions": {
+          "persona": "A1",
+          "carro": "B2",
+          "S2": "A2",
+          "S3": "A3",
+          "caja": "C2"
+        },
+        "hint": "La caja necesita pasos ortogonales intermedios para liberar C2.",
+        "hints": [
+          "Piensa en dos rutas: visitante por A y carro por B/C.",
+          "Para A2 y A3, los estantes deben bajar a un cuadro libre.",
+          "Libera C2 con movimientos ortogonales; combina la tarjeta y el marcador antes de presentar la salida."
+        ]
+      }
+    }
+  },
+  "modes": {
+    "casual": {
+      "required": [
+        "plan-riel",
+        "registro-carro"
+      ],
+      "dialogue": [],
+      "objectives": []
+    },
+    "normal": {
+      "required": [
+        "plan-riel",
+        "registro-carro"
+      ],
+      "dialogue": [],
+      "objectives": []
+    },
+    "expert": {
+      "required": [
+        "plan-riel",
+        "registro-carro",
+        "salida-segura"
+      ],
+      "dialogue": [],
+      "objectives": [],
+      "requiredObjects": [
+        "guia"
+      ]
+    }
+  },
+  "conclusion": {
+    "text": "La persona llegó a la salida A4 y el carro entró al depósito C4. Los estantes dejaron libres ambos trayectos."
+  },
+  "hints": [
+    "plan-riel",
+    "registro-carro",
+    "salida-segura"
+  ]
+}

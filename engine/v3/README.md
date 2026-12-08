@@ -1,23 +1,15 @@
-# Mientras Tanto Engine V3.0 — rama de desarrollo
+# Mientras Tanto Engine V3.1 · desarrollo experimental
 
-Ruta `engine/v3/`. Las rutas `preview/`, `index.html` y `main` permanecen intactas. El QR público aún no debe dirigirse a esta versión. No hay cuentas, instalaciones ni dependencias de ejecución externas.
+Rama `dev/engine-v3.1`. `main`, `index.html` y `preview/` se conservan. No se cambió el QR de producción.
 
-## Ejecutar y probar
+## Ejecutar
 
-Desde `engine/v3`: `npm run serve`; abrir `http://localhost:8000/engine/v3/`. Abrir `file://` no sirve porque las aventuras se cargan con `fetch`. Para seleccionar un caso: `?case=receta-secreta` o `?case=C01`. También hay un catálogo en la pantalla inicial. Cada partida se guarda por separado.
+Desde `engine/v3`: `npm ci && npm run serve`. Abrir `http://localhost:8000/engine/v3/`. Las aventuras también se abren por `?case=A06`, `?case=C07`, `?case=C01` y `?case=receta-secreta`. Se requiere servidor HTTP; `file://` no puede cargar JSON mediante `fetch`. Ejecución sin cuentas ni instalación del jugador; npm es solo para pruebas de desarrollo.
 
-`npm ci && npm test` ejecuta pruebas de reglas e integración con DOM simulado. Para E2E real: `npx playwright install chromium && npm run test:e2e`. Puede configurarse `CHROMIUM_PATH` con un ejecutable disponible. El ZIP incluye código, datos, pruebas, documentación y `package-lock.json`, pero omite `node_modules`.
+`npm test`: pruebas de Node y DOM simulado. `npx playwright install chromium && npm run test:e2e`: pruebas de navegador con 320/375/390/1280 px. Se necesita acceso a la descarga de Chromium. Para un ejecutable local usar `CHROMIUM_PATH=/ruta/chromium npm run test:e2e`.
 
-## Estructura
+Para publicación experimental, servir la carpeta completa bajo una ruta nueva, verificar el enlace en teléfonos reales y compartirlo solo con probadores. El despliegue o modificación del QR de producción requiere autorización posterior. El ZIP reproducible se genera desde el commit con `git archive --format=zip -o Mientras_Tanto_Engine_V3.1.zip HEAD` y no incluye `node_modules`.
 
-- `content/catalog.json`: lista permitida de casos y rutas JSON.
-- `content/receta-secreta.json` y `C01.json`: dos casos separados del motor, el segundo basado en el guion Dot C01.
-- `src/schema.js`: integridad de referencias y contratos.
-- `src/session.js`: checkpoints aislados por ID y migración del piloto de 3.0.0 a 3.0.1.
-- `src/inference.js`: comparación interpretada y afirmación demostrada mediante conjuntos exactos, incluidas rutas equivalentes.
-- `src/rules.js`: dependencias de mecanismos y objetivos finales.
-- `src/comparison.js`: mesa de comparación reutilizable.
-- `src/app.js` y `src/style.css`: pantallas, SVG, foco, navegación y controles.
-- `docs/`: auditoría, matriz QA, catálogo de identificadores, arquitectura, pruebas y pendientes.
+## Organización
 
-C01 es un prototipo jugable de la deducción del guion. Conserva IDs C01 y M02/M03/M08/M27 como referencia; el tratamiento editorial, la calidad visual y las pruebas humanas siguen pendientes. No se importó el bundle Git de Dot.
+`content/`: aventuras declarativas versionadas y catálogo. `src/modes/escape.js`: reglas espaciales. `src/inventory.js`: estados y recetas. `src/inference.js` y `comparison.js`: misterio. `src/session.js`: autoguardado local por caso. `src/schema.js`: referencias y alcanzabilidad. `src/app.js`, `style.css` y `assets/`: interfaz. `tests/`: reglas, DOM y navegador. `docs/ARCHITECTURE_V31.md` y `docs/V31_RESULTS.md`: contrato, evidencia, limitaciones y propuesta posterior. Los documentos de V3.0.1 permanecen versionados.

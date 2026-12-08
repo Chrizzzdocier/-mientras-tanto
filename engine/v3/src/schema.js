@@ -1,3 +1,4 @@
+import { analyzeBoard } from './modes/escape.js';
 export function validateAdventure(a) {
   const errors = [];
   const add = (ok, message) => { if (!ok) errors.push(message); };
@@ -14,7 +15,22 @@ export function validateAdventure(a) {
     add(evidence.has(m.evidenceId) && evidence.has(m.reveals), `evidencia de mecánica desconocida: ${m.id}`);
     for (const dep of m.requires || []) add(evidence.has(dep), `dependencia desconocida: ${dep}`);
     add(typeof m.solution === 'string' && m.solution.length > 0, `solución ausente: ${m.id}`);
+    if(m.type==='assembly')add(Array.isArray(m.slots)&&m.slots.length===m.solution.split('|').length&&m.slots.every((s,i)=>s.options.some(o=>o.value===m.solution.split('|')[i])), `casillas inválidas: ${m.id}`);
   }
+  const objectIds=ids(a.objects||[],'objects');
+  for(const o of a.objects||[]){
+    add(scenes.has(o.sceneId),`escena de objeto desconocida: ${o.id}`);
+    for(const id of o.requires||[])add(evidence.has(id),`pista de objeto desconocida: ${o.id}`);
+    for(const t of o.transitions||[])for(const id of [t.reveals,...(t.requires||[])].filter(Boolean))add(evidence.has(id),`transición inválida: ${o.id}`);
+  }
+  for(const r of a.recipes||[]){add(r.inputs.every(id=>objectIds.has(id))&&objectIds.has(r.output),`receta de objetos inválida: ${r.id}`);if(r.reveals)add(evidence.has(r.reveals),`revelación de receta inválida: ${r.id}`);}
+  const reveals=new Set([...a.mechanics.map(m=>m.reveals),...(a.recipes||[]).map(r=>r.reveals),...(a.objects||[]).flatMap(o=>(o.transitions||[]).map(t=>t.reveals))]);
+  const placed=new Set(a.scenes.flatMap(scene=>scene.objects.map(o=>o.evidenceId)));
+  for(const id of evidence)add(placed.has(id)||reveals.has(id),`evidencia inalcanzable: ${id}`);
+  const edges=Object.fromEntries(a.mechanics.map(m=>[m.reveals,m.requires||[]]));
+  const visiting=new Set(),visited=new Set();
+  function walk(id){if(visiting.has(id)){add(false,`dependencia circular: ${id}`);return;}if(visited.has(id))return;visiting.add(id);for(const dep of edges[id]||[])walk(dep);visiting.delete(id);visited.add(id);}
+  for(const id of Object.keys(edges))walk(id);
   const allDialogue = a.characters.flatMap(c => c.dialogue.map(d => d.id));
   const dialogue = new Set(allDialogue);
   add(dialogue.size === allDialogue.length, 'diálogos duplicados');
@@ -37,11 +53,24 @@ export function validateAdventure(a) {
     for (const id of rule.required || []) add(evidence.has(id), `${name}: evidencia desconocida ${id}`);
     for (const id of rule.dialogue || []) add(dialogue.has(id), `${name}: diálogo desconocido ${id}`);
     for (const id of rule.objectives || []) add(claims.has(id), `${name}: afirmación desconocida ${id}`);
+    for (const id of rule.requiredObjects || []) add(objectIds.has(id), `${name}: objeto desconocido ${id}`);
   }
   add(!!a.conclusion && (!a.conclusion.culprit || characters.has(a.conclusion.culprit)), 'culpable desconocido');
   const prompts = a.resolution?.prompts || [];
   add(new Set(prompts.map(x => x.id)).size === prompts.length, 'prompts duplicados');
   for (const p of prompts) add(p.options?.some(o => o.id === p.correct), `opción final desconocida: ${p.id}`);
+  if(a.type==='escape'){
+    const b=a.escape;
+    add(!!b&&Array.isArray(b.cells)&&Array.isArray(b.pieces),'tablero inválido');
+    if(b?.cells&&b?.pieces){
+      const pieceIds=ids(b.pieces,'piezas');
+      for(const [id,cell] of Object.entries(b.goals||{}))add(pieceIds.has(id)&&b.cells.includes(cell),`meta inválida: ${id}`);
+      for(const [mode,variant] of Object.entries(b.variants||{})){
+        add(Object.values(variant.positions).every(cell=>b.cells.includes(cell))&&new Set(Object.values(variant.positions)).size===Object.keys(variant.positions).length,`inicio de tablero inválido: ${mode}`);
+        if(!errors.length)add(analyzeBoard(b,mode).solvable,`tablero sin solución: ${mode}`);
+      }
+    }
+  }
   add(mechanics.size === a.mechanics.length, 'mecánicas duplicadas');
   return errors;
 }

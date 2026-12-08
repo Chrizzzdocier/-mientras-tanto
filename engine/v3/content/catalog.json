@@ -5,13 +5,29 @@
       "id": "receta-secreta",
       "file": "receta-secreta.json",
       "title": "El robo de la receta secreta",
-      "status": "piloto conservado"
+      "status": "piloto conservado",
+      "category": "misterios"
     },
     {
       "id": "C01",
       "file": "C01.json",
       "title": "El mural que cambió de acera",
-      "status": "prototipo sin validar"
+      "status": "prototipo sin validar",
+      "category": "misterios"
+    },
+    {
+      "id": "C07",
+      "file": "C07.json",
+      "title": "El menú del lunes imposible",
+      "status": "Misterio experimental",
+      "category": "misterios"
+    },
+    {
+      "id": "A06",
+      "file": "A06.json",
+      "title": "Biblioteca sin pasillos",
+      "status": "Escape room experimental",
+      "category": "escape"
     }
   ]
 }
