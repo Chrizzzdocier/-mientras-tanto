@@ -14,3 +14,12 @@
 ## 0.1.1 · 2026-12-08
 
 Base local aceptada: panel, pagos manuales, QR, catálogo, sesiones, auditoría y 22 pruebas de referencia.
+
+## 0.3 — 2026-12-08 (rama de desarrollo)
+
+- Migración transaccional V2→V3: consentimiento de avisos desactivado por defecto, índice de cola y registro de barridos de integridad.
+- Descargas de contenido con validación de acceso de lectura, sin `UPDATE` por recurso; ZIP verificado al importar, ante cambios y periódicamente. ETag privado con revalidación, sin cachear respuestas personales.
+- Límites separados por IP, login, slug e identidad de sesión; máximo de 128 conexiones y tiempo de espera por socket en el servidor local.
+- Cola de eventos por claves separadas con migración V2, recuperación entre pestañas e idempotencia de IDs y continuidad en memoria si el navegador bloquea localStorage.
+- Avisos agrupados y paginados, edición de consentimiento, confirmación explícita de pago y adaptador de recibos locales sin envío.
+- Pruebas de regresión y sonda mixta HTTP 50/200/1000; plan de piloto HTTPS y restauración fuera del host. Sin integración de Engine oficial ni despliegue.

@@ -6,6 +6,7 @@ from business import auth,db,service,catalog
 from business.server import BusinessServer
 
 with tempfile.TemporaryDirectory() as root:
+ evidence=Path('business/evidence/v03');evidence.mkdir(parents=True,exist_ok=True)
  path=Path(root)/'browser.db';db.migrate(path);now=time.time()
  admin=auth.create_user(path,'admin@example.test','browser-test-password')
  game={'id':'ER05','title':'Cámara de niebla de papel','category':'escape','minPlayers':1,'maxPlayers':4,'minMinutes':10,'maxMinutes':25}
@@ -25,11 +26,11 @@ with tempfile.TemporaryDirectory() as root:
     if width==375:
      page.get_by_label('Nombre',exact=True).first.fill('Café de prueba');page.get_by_role('button',name='Crear establecimiento').click();page.get_by_text('Café de prueba').wait_for()
      page.get_by_role('button',name='Abrir').first.click();page.get_by_text('QR permanente:').wait_for()
-     page.get_by_placeholder('Referencia única o recibo').fill('EFECTIVO-001');page.get_by_role('button',name='Registrar $300 MXN').click();page.get_by_text('Pago registrado').wait_for()
+     page.get_by_placeholder('Referencia única o recibo').fill('EFECTIVO-001');page.once('dialog',lambda dialog:dialog.accept());page.get_by_role('button',name='Registrar $300 MXN').click();page.get_by_text('Pago registrado').wait_for()
      r=service.overview(path)['restaurants'][0]
      client=browser.new_page(viewport={'width':width,'height':720},is_mobile=True,has_touch=True)
      client.goto(f'http://127.0.0.1:{app.server_port}/r/{r["slug"]}');client.get_by_text('Cámara de niebla de papel').wait_for();client.get_by_role('button',name='Empezar').click();client.get_by_text('Partida guardada').wait_for();client.reload();client.get_by_role('button',name='Continuar').wait_for();client.close()
-    page.screenshot(path=str(Path(root)/f'admin-{width}.png'),full_page=True)
+    page.screenshot(path=str(evidence/f'admin-{width}.png'),full_page=True)
     results.append({'width':width,'horizontalOverflow':page.evaluate('document.documentElement.scrollWidth > innerWidth'),'pageErrors':errors})
     page.close()
    browser.close()

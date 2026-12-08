@@ -48,15 +48,18 @@ def by_slug(path,slug):
 
 def update_restaurant(path,id,fields,actor,now=None):
     now=time.time() if now is None else now
-    allowed={'name','contact_email','grace_days','reminder_days'}
+    allowed={'name','contact_email','grace_days','reminder_days','notice_consent'}
     if not fields or set(fields)-allowed:raise ValueError('Invalid edit')
     if 'name' in fields and (not isinstance(fields['name'],str) or not 2<=len(fields['name'].strip())<=100):raise ValueError('Invalid name')
     if 'contact_email' in fields and fields['contact_email'] and ('@' not in fields['contact_email'] or len(fields['contact_email'])>254):raise ValueError('Invalid email')
     for key in ['grace_days','reminder_days']:
         if key in fields and (not isinstance(fields[key],int) or not 0<=fields[key]<=30):raise ValueError('Invalid schedule')
+    if 'notice_consent' in fields and type(fields['notice_consent']) is not bool:raise ValueError('Explicit notice consent required')
     with atomic(path) as db:
         row(db,'SELECT id FROM restaurants WHERE id=?',(id,))
         db.execute('UPDATE restaurants SET '+','.join(f'{key}=?' for key in fields)+',updated_at=? WHERE id=?',(*fields.values(),now,id))
+        if fields.get('notice_consent') is False:
+            db.execute("UPDATE outbox SET status='superseded',lease_token=NULL,lease_until=NULL WHERE restaurant_id=? AND status IN ('pending','retry','leased')",(id,))
         audit(db,id,actor,'restaurant.updated',fields,now)
     return get_restaurant(path,id)
 
@@ -146,13 +149,13 @@ def deliver_pending(path,send,now=None):
     now=time.time() if now is None else now;results=[];lease=secrets.token_urlsafe(20)
     with atomic(path) as db:
         db.execute("UPDATE outbox SET status='retry',lease_token=NULL,lease_until=NULL WHERE status='leased' AND lease_until<=?",(now,))
-        ids=[r['id'] for r in db.execute("SELECT id FROM outbox WHERE status IN ('pending','retry') AND scheduled_at<=? ORDER BY scheduled_at LIMIT 100",(now,))]
+        ids=[r['id'] for r in db.execute("SELECT o.id FROM outbox o JOIN restaurants r ON r.id=o.restaurant_id WHERE r.notice_consent=1 AND o.status IN ('pending','retry') AND o.scheduled_at<=? ORDER BY o.scheduled_at LIMIT 100",(now,))]
         for id in ids:db.execute("UPDATE outbox SET status='leased',lease_token=?,lease_until=? WHERE id=?",(lease,now+120,id))
         items=[dict(r) for r in db.execute('SELECT * FROM outbox WHERE lease_token=?',(lease,))]
     for item in items:
         with connect(path) as db:
-            current=db.execute('SELECT status,lease_token FROM outbox WHERE id=?',(item['id'],)).fetchone()
-        if not current or current['status']!='leased' or current['lease_token']!=lease:continue
+            current=db.execute('SELECT o.status,o.lease_token,r.notice_consent FROM outbox o JOIN restaurants r ON r.id=o.restaurant_id WHERE o.id=?',(item['id'],)).fetchone()
+        if not current or current['status']!='leased' or current['lease_token']!=lease or not current['notice_consent']:continue
         try:send(item);outcome='delivered';error=None
         except Exception as ex:outcome='retry';error=str(ex)[:200]
         with atomic(path) as db:
@@ -170,6 +173,15 @@ def overview_snapshot(path,now):
     rows=[{**r,'status':status(r,now),'paidUntilISO':iso(r['paid_until'])} for r in rows]
     for r in rows:totals[r['status']]+=1
     return {'rows':rows,'totals':totals,'alerts':alerts,'alert_count':alert_count,'errors':errors}
+
+def alerts(path,limit=25,offset=0):
+    if not 1<=limit<=100 or not 0<=offset<=1000000:raise ValueError('Invalid page')
+    with connect(path) as db:
+        where="WHERE o.status IN ('pending','retry')"
+        items=[dict(r) for r in db.execute('SELECT o.id,o.restaurant_id,o.kind,o.status,o.attempts,o.last_error,o.created_at,r.name restaurant_name FROM outbox o JOIN restaurants r ON r.id=o.restaurant_id '+where+' ORDER BY o.created_at DESC,o.id LIMIT ? OFFSET ?',(limit,offset))]
+        total=db.execute('SELECT COUNT(*) FROM outbox o '+where).fetchone()[0]
+        groups=[dict(r) for r in db.execute('SELECT o.kind,o.status,COUNT(*) count FROM outbox o '+where+' GROUP BY o.kind,o.status ORDER BY count DESC')]
+    return {'items':items,'total':total,'nextOffset':offset+limit if offset+limit<total else None,'groups':groups}
 
 def overview(path,now=None,query='',state_filter='',limit=100,offset=0,snapshot=None):
     now=time.time() if now is None else now

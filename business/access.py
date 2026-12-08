@@ -23,10 +23,13 @@ def start(path,slug,game_id,now=None,require_package=False):
         db.execute('INSERT INTO play_sessions(id,restaurant_id,game_id,release_id,token_hash,started_at,expires_at,last_seen_at) VALUES (?,?,?,?,?,?,?,?)',(session_id,current['id'],game_id,chosen['release_id'],hashlib.sha256(token.encode()).hexdigest(),now,now+SESSION_SECONDS,now))
     return {'sessionId':session_id,'token':token,'expiresAt':now+SESSION_SECONDS,'gameId':game_id,'version':chosen['version'],'contentUrl':f'/play/{session_id}/index.html' if chosen['content_hash'] else chosen['content_url']}
 
-def resume(path,session_id,token,now=None):
+def resume(path,session_id,token,now=None,renew=True):
     now=time.time() if now is None else now
     if not isinstance(token,str) or len(token)>200:raise PermissionError('Invalid session token')
-    with atomic(path) as db:
+    # Assets authenticate against the current subscription on every request, but
+    # only context/event requests renew inactivity. A page with many resources
+    # must not serialize the whole database through BEGIN IMMEDIATE.
+    with (atomic(path) if renew else connect(path)) as db:
         item=db.execute('SELECT p.*,r.version,r.content_url,r.content_hash FROM play_sessions p JOIN releases r ON r.id=p.release_id WHERE p.id=? AND p.token_hash=?',(session_id,hashlib.sha256(token.encode()).hexdigest())).fetchone()
         if not item or now>=item['expires_at'] or now>=item['started_at']+7200:raise PermissionError('Session expired')
         restaurant=row(db,'SELECT * FROM restaurants WHERE id=?',(item['restaurant_id'],))
@@ -41,5 +44,5 @@ def resume(path,session_id,token,now=None):
         else:raise PermissionError('Restaurant unavailable')
         if now>=limit:raise PermissionError('Completion window expired')
         expiry=min(now+SESSION_SECONDS,limit)
-        db.execute('UPDATE play_sessions SET expires_at=?,last_seen_at=? WHERE id=?',(expiry,now,session_id))
+        if renew:db.execute('UPDATE play_sessions SET expires_at=?,last_seen_at=? WHERE id=?',(expiry,now,session_id))
         return {'gameId':item['game_id'],'version':item['version'],'contentUrl':f'/play/{session_id}/index.html' if item['content_hash'] else item['content_url'],'expiresAt':expiry,'restaurantId':item['restaurant_id'],'accessMode':mode,'contentHash':item['content_hash']}

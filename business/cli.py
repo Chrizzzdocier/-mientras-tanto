@@ -1,7 +1,7 @@
 """Local operator commands. Keep the database and backups out of the web root."""
 import argparse,getpass,os,sqlite3,tempfile,time
 from pathlib import Path
-from . import auth,db,service,content,backup,analytics
+from . import auth,db,service,content,backup,analytics,notices
 from .server import BusinessServer
 
 def main():
@@ -11,6 +11,8 @@ def main():
     sub.add_parser('init')
     user=sub.add_parser('user');user.add_argument('--email',required=True);user.add_argument('--role',choices=['admin','owner'],default='admin');user.add_argument('--restaurant')
     serve=sub.add_parser('serve');serve.add_argument('--port',type=int,default=8008);serve.add_argument('--base',default='http://127.0.0.1:8008');serve.add_argument('--trusted-proxy',action='store_true');serve.add_argument('--backup-dir')
+    verify=sub.add_parser('verify-content')
+    simulation=sub.add_parser('simulate-notices');simulation.add_argument('--ledger',required=True)
     imported=sub.add_parser('import-content');imported.add_argument('--zip',required=True)
     purge=sub.add_parser('purge-events');purge.add_argument('--days',type=int,required=True)
     back=sub.add_parser('backup');back.add_argument('--output',required=True)
@@ -27,6 +29,10 @@ def main():
         app.start_scheduler();print('Panel local: http://127.0.0.1:'+str(args.port)+'/admin/',flush=True)
         try:app.serve_forever()
         finally:app.server_close()
+    elif args.command=='verify-content':
+        db.migrate(path);print('Paquetes verificados:',content.verify_packages(path))
+    elif args.command=='simulate-notices':
+        db.migrate(path);print('Recibos locales:',notices.simulate(path,args.ledger))
     elif args.command=='import-content':
         db.migrate(path);print('SHA-256:',content.import_package(path,args.zip))
     elif args.command=='purge-events':

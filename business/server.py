@@ -13,17 +13,21 @@ ROOT=Path(__file__).resolve().parent
 class RateLimitError(Exception):pass
 
 class Handler(BaseHTTPRequestHandler):
-    server_version='MientrasTantoBusiness/0.2'
-    def _headers(self,status=200,kind='application/json; charset=utf-8',length=0,cookie=None):
+    server_version='MientrasTantoBusiness/0.3'
+    def _headers(self,status=200,kind='application/json; charset=utf-8',length=0,cookie=None,cache=None,etag=None):
         self.send_response(status);self.send_header('Content-Type',kind);self.send_header('Content-Length',str(length))
-        self.send_header('Cache-Control','no-store');self.send_header('X-Content-Type-Options','nosniff')
+        self.send_header('Cache-Control',cache or 'no-store');self.send_header('X-Content-Type-Options','nosniff')
+        if etag:self.send_header('ETag',etag)
         self.send_header('Referrer-Policy','no-referrer');self.send_header('X-Frame-Options','DENY')
         self.send_header('Content-Security-Policy',"default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'")
         if cookie:self.send_header('Set-Cookie',cookie)
         self.end_headers()
     def send_data(self,value,status=200,cookie=None):
         data=json.dumps(value,ensure_ascii=False,default=str).encode();self._headers(status,length=len(data),cookie=cookie);self.wfile.write(data)
-    def send_bytes(self,data,kind,status=200):self._headers(status,kind,len(data));self.wfile.write(data)
+    def send_bytes(self,data,kind,status=200,cache=None,etag=None):
+        if etag and self.headers.get('If-None-Match')==etag:
+            self._headers(304,kind,0,cache=cache,etag=etag);return
+        self._headers(status,kind,len(data),cache=cache,etag=etag);self.wfile.write(data)
     def read_json(self):
         if self.headers.get('Content-Type','').split(';')[0].strip().lower()!='application/json':raise ValueError('JSON content type required')
         size=int(self.headers.get('Content-Length','0'))
@@ -63,7 +67,7 @@ class Handler(BaseHTTPRequestHandler):
         qs=parse_qs(parsed.query);now=self.server.clock()
         if len(parts)>=3 and parts[0]=='play':
             sid=parts[1];token=self.play_token(sid)
-            session=access.resume(self.server.db_path,sid,token,now)
+            session=access.resume(self.server.db_path,sid,token,now,renew=(len(parts)==3 and parts[2] in {'context','events'}))
             if not session['contentHash']:raise PermissionError('No protected content')
             if len(parts)==3 and parts[2]=='context' and method=='GET':return self.send_data(session)
             if len(parts)==3 and parts[2]=='events' and method=='POST':
@@ -72,7 +76,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send_data({'accepted':count,'acknowledgedIds':[e['id'] for e in events]})
             if method!='GET':raise ValueError('Invalid content route')
             data,kind=content.asset(self.server.db_path,session['contentHash'],'/'.join(parts[2:]))
-            return self.send_bytes(data,kind)
+            etag='"'+session['contentHash']+'-'+hashlib.sha256('/'.join(parts[2:]).encode()).hexdigest()[:16]+'"'
+            return self.send_bytes(data,kind,cache='private, max-age=0, must-revalidate',etag=etag)
         if method=='GET' and path in {'/admin','/admin/','/'}:return self.file('static/admin.html')
         if method=='GET' and path.startswith('/static/'):
             if path not in {'/static/admin.js','/static/client.js','/static/session-store.mjs','/static/style.css','/static/engine-adapter.js'}:raise ValueError('Unknown asset')
@@ -115,6 +120,8 @@ class Handler(BaseHTTPRequestHandler):
                 count=analytics.record(self.server.db_path,session['restaurantId'],sid,hashlib.sha256(token.encode()).hexdigest(),events,now)
                 return self.send_data({'accepted':count,'acknowledgedIds':[e['id'] for e in events]})
         if len(parts)>=2 and parts[:2]==['api','admin']:
+            if path=='/api/admin/alerts' and method=='GET':
+                self.user(admin=True);limit,offset=self.page(qs,25);return self.send_data(service.alerts(self.server.db_path,min(limit,100),offset))
             if path=='/api/admin/overview' and method=='GET':
                 self.user();filter=qs.get('status',[''])[0];query=qs.get('q',[''])[0];limit,offset=self.page(qs)
                 if self.user()['role']=='owner':
@@ -167,7 +174,15 @@ class Handler(BaseHTTPRequestHandler):
     def handle_request(self,method):
         try:
             self.server.validate_transport(self)
-            self.server.limit('request:'+self.server.client_ip(self),600,60,self.server.clock(),record=True)
+            ip=self.server.client_ip(self);now=self.server.clock();path=urlsplit(self.path).path;parts=[p for p in path.split('/') if p]
+            self.server.limit('ip:'+ip,5000,60,now,record=True)
+            if path=='/api/login':self.server.limit('login-ip:'+ip,60,60,now,record=True)
+            elif len(parts)==4 and parts[:2]==['api','public'] and parts[3]=='sessions' and method=='POST':
+                self.server.limit('start:'+ip+':'+parts[2],120,60,now,record=True)
+            elif len(parts)>=3 and parts[0]=='play':
+                self.server.limit('session:'+ip+':'+parts[1],600,60,now,record=True)
+            elif len(parts)>=3 and parts[:2]==['api','sessions']:
+                self.server.limit('session:'+ip+':'+parts[2],600,60,now,record=True)
             if method!='GET':self.origin_check()
             self.route(method)
             if method!='GET' and self.path.startswith('/api/admin/'):self.server.clear_overview_snapshot()
@@ -182,6 +197,7 @@ class Handler(BaseHTTPRequestHandler):
 
 class BusinessServer(ThreadingHTTPServer):
     daemon_threads=True
+    request_queue_size=128
     def __init__(self,address,db_path,public_base,clock=time.time,trusted_proxy=False,backup_dir=None):
         if address[0] not in {'127.0.0.1','localhost'}:raise ValueError('Local server binds loopback only')
         parsed=urlsplit(public_base)
@@ -190,8 +206,21 @@ class BusinessServer(ThreadingHTTPServer):
         if parsed.scheme=='http' and parsed.hostname not in {'localhost','127.0.0.1'}:raise ValueError('Public access requires HTTPS')
         self.secure_mode=parsed.scheme=='https';self.trusted_proxy=trusted_proxy;self.public_origin=parsed.scheme+'://'+parsed.netloc
         self.rate_lock=threading.Lock();self.rate_buckets={};self.overview_lock=threading.Lock();self.overview_cached=None
+        self.connection_slots=threading.BoundedSemaphore(128)
         self.db_path=db_path;self.public_base=public_base;self.clock=clock;self.backup_dir=Path(backup_dir) if backup_dir else None;self.scheduler_stop=threading.Event();migrate(db_path)
         super().__init__(address,Handler)
+    def process_request(self,request,client_address):
+        if not self.connection_slots.acquire(blocking=False):
+            try:request.sendall(b'HTTP/1.1 503 Service Unavailable\r\nConnection: close\r\nContent-Length: 0\r\nRetry-After: 1\r\n\r\n')
+            finally:self.shutdown_request(request)
+            return
+        try:super().process_request(request,client_address)
+        except BaseException:self.connection_slots.release();raise
+    def process_request_thread(self,request,client_address):
+        try:
+            request.settimeout(15)
+            super().process_request_thread(request,client_address)
+        finally:self.connection_slots.release()
     def validate_transport(self,request):
         if self.secure_mode:
             if request.headers.get('X-Forwarded-Proto')!='https' or request.headers.get('Host')!=urlsplit(self.public_base).netloc:raise PermissionError('HTTPS proxy required')

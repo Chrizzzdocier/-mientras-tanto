@@ -25,7 +25,7 @@ class V02(unittest.TestCase):
   with sqlite3.connect(old) as conn:conn.executescript(db.SCHEMA);conn.execute('PRAGMA user_version=1');conn.execute("INSERT INTO games VALUES ('A06','Original','escape',1,4,5,20,1)")
   db.migrate(old)
   with db.connect(old) as conn:
-   self.assertEqual(conn.execute('PRAGMA user_version').fetchone()[0],2)
+   self.assertEqual(conn.execute('PRAGMA user_version').fetchone()[0],3)
    self.assertEqual(conn.execute("SELECT title FROM games WHERE id='A06'").fetchone()[0],'Original')
   db.migrate(old)
  def test_suspension_completion_and_security_revocation(self):
@@ -82,6 +82,7 @@ class V02(unittest.TestCase):
   self.assertEqual(analytics.stats(self.path,self.r['id'])['netMXNCents'],30000)
   with self.assertRaises(ValueError):service.record_payment(self.path,self.r['id'],'REC-02','transfer',self.actor,NOW+12)
  def test_outbox_concurrent_lease_and_retry(self):
+  service.update_restaurant(self.path,self.r['id'],{'notice_consent':True},self.actor,NOW)
   end=service.get_restaurant(self.path,self.r['id'])['paid_until'];service.tick(self.path,end)
   delivered=[];lock=threading.Lock()
   def send(item):
@@ -91,6 +92,7 @@ class V02(unittest.TestCase):
   self.assertEqual(len(delivered),1)
   with db.connect(self.path) as conn:self.assertEqual(conn.execute("SELECT status FROM outbox").fetchone()[0],'delivered')
  def test_outbox_retry_and_obsolete_notice(self):
+  service.update_restaurant(self.path,self.r['id'],{'notice_consent':True},self.actor,NOW)
   end=service.get_restaurant(self.path,self.r['id'])['paid_until'];service.tick(self.path,end)
   self.assertEqual(service.deliver_pending(self.path,lambda item:(_ for _ in ()).throw(RuntimeError('offline')),end+1),['retry'])
   self.assertEqual(service.deliver_pending(self.path,lambda item:None,end+20),[])

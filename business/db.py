@@ -3,7 +3,7 @@ import sqlite3
 from contextlib import contextmanager
 from pathlib import Path
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 class ClosingConnection(sqlite3.Connection):
     def __exit__(self,kind,value,traceback):
         try:return super().__exit__(kind,value,traceback)
@@ -99,6 +99,13 @@ CREATE TABLE IF NOT EXISTS payment_reversals (
 CREATE INDEX IF NOT EXISTS idx_session_event_type ON events(session_id,type);
 CREATE INDEX IF NOT EXISTS idx_outbox_lease ON outbox(status,lease_until);
 '''
+MIGRATION_3 = '''
+ALTER TABLE restaurants ADD COLUMN notice_consent INTEGER NOT NULL DEFAULT 0 CHECK(notice_consent IN (0,1));
+CREATE TABLE IF NOT EXISTS content_integrity_checks (
+ hash TEXT PRIMARY KEY REFERENCES content_packages(hash), checked_at REAL NOT NULL, result TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_outbox_restaurant_status ON outbox(restaurant_id,status,scheduled_at);
+'''
 
 def connect(path):
     db=sqlite3.connect(str(path),timeout=5,isolation_level=None,factory=ClosingConnection)
@@ -119,6 +126,11 @@ def migrate(path):
             current=1
         if current==1:
             try:db.executescript('BEGIN IMMEDIATE;'+MIGRATION_2+'PRAGMA user_version=2;COMMIT;')
+            except Exception:
+                db.execute('ROLLBACK');raise
+            current=2
+        if current==2:
+            try:db.executescript('BEGIN IMMEDIATE;'+MIGRATION_3+'PRAGMA user_version=3;COMMIT;')
             except Exception:
                 db.execute('ROLLBACK');raise
         db.execute('PRAGMA journal_mode=WAL')
