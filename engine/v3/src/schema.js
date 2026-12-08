@@ -2,7 +2,7 @@ export function validateAdventure(a) {
   const errors = [];
   const add = (ok, message) => { if (!ok) errors.push(message); };
   add(a?.schemaVersion === 1, 'schemaVersion debe ser 1');
-  add(typeof a?.id === 'string' && /^[a-z0-9-]+$/.test(a.id), 'id inválido');
+  add(typeof a?.id === 'string' && /^[A-Za-z0-9-]+$/.test(a.id), 'id inválido');
   add(typeof a?.contentVersion === 'string', 'contentVersion obligatorio');
   for (const key of ['scenes', 'characters', 'evidence', 'mechanics']) add(Array.isArray(a?.[key]), `${key} debe ser una lista`);
   if (errors.length) return errors;
@@ -18,11 +18,30 @@ export function validateAdventure(a) {
   const allDialogue = a.characters.flatMap(c => c.dialogue.map(d => d.id));
   const dialogue = new Set(allDialogue);
   add(dialogue.size === allDialogue.length, 'diálogos duplicados');
+  const comparisons = ids(a.comparisons || [], 'comparisons');
+  const claims = ids(a.claims || [], 'claims');
+  for (const c of a.comparisons || []) {
+    add(evidence.has(c.left) && evidence.has(c.right) && c.left !== c.right, `fuentes de comparación inválidas: ${c.id}`);
+    add(Array.isArray(c.relations) && c.relations.some(r => r.id === c.correctRelation), `relación inválida: ${c.id}`);
+  }
+  for (const c of a.claims || []) {
+    add(Array.isArray(c.acceptedSets) && c.acceptedSets.length > 0, `sin conjuntos: ${c.id}`);
+    for (const set of c.acceptedSets || []) add(set.length && new Set(set).size === set.length && set.every(id => evidence.has(id)), `conjunto inválido: ${c.id}`);
+    for (const id of c.requiresInterpretations || []) add(comparisons.has(id), `interpretación desconocida: ${id}`);
+    for (const route of c.proofRoutes || []) {
+      add(Array.isArray(route.evidence) && route.evidence.length && route.evidence.every(id => evidence.has(id)), `ruta inválida: ${c.id}`);
+      add(Array.isArray(route.interpretations) && route.interpretations.every(id => comparisons.has(id)), `comparación de ruta inválida: ${c.id}`);
+    }
+  }
   for (const [name, rule] of Object.entries(a.modes || {})) {
     for (const id of rule.required || []) add(evidence.has(id), `${name}: evidencia desconocida ${id}`);
     for (const id of rule.dialogue || []) add(dialogue.has(id), `${name}: diálogo desconocido ${id}`);
+    for (const id of rule.objectives || []) add(claims.has(id), `${name}: afirmación desconocida ${id}`);
   }
-  add(characters.has(a.conclusion?.culprit), 'culpable desconocido');
+  add(!!a.conclusion && (!a.conclusion.culprit || characters.has(a.conclusion.culprit)), 'culpable desconocido');
+  const prompts = a.resolution?.prompts || [];
+  add(new Set(prompts.map(x => x.id)).size === prompts.length, 'prompts duplicados');
+  for (const p of prompts) add(p.options?.some(o => o.id === p.correct), `opción final desconocida: ${p.id}`);
   add(mechanics.size === a.mechanics.length, 'mecánicas duplicadas');
   return errors;
 }

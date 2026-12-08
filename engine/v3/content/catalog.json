@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "adventures": [
+    {
+      "id": "receta-secreta",
+      "file": "receta-secreta.json",
+      "title": "El robo de la receta secreta",
+      "status": "piloto conservado"
+    },
+    {
+      "id": "C01",
+      "file": "C01.json",
+      "title": "El mural que cambió de acera",
+      "status": "prototipo sin validar"
+    }
+  ]
+}

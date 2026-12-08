@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "C01",
+  "catalogId": "C01",
+  "contentVersion": "1.0.0-prototype",
+  "family": "deducción y custodia",
+  "mechanicIds": [
+    "M02",
+    "M03",
+    "M08",
+    "M27"
+  ],
+  "title": "El mural que cambió de acera",
+  "tagline": "Falta la placa original del mural. Descubre quién la movió y dónde recuperarla.",
+  "scenes": [
+    {
+      "id": "mural",
+      "title": "Mural",
+      "theme": "entry",
+      "objects": [
+        {
+          "evidenceId": "E1",
+          "x": 22,
+          "y": 55
+        },
+        {
+          "evidenceId": "E4",
+          "x": 62,
+          "y": 32
+        },
+        {
+          "evidenceId": "E5",
+          "x": 78,
+          "y": 76
+        },
+        {
+          "evidenceId": "E7",
+          "x": 45,
+          "y": 72
+        },
+        {
+          "evidenceId": "E8",
+          "x": 32,
+          "y": 23
+        }
+      ]
+    },
+    {
+      "id": "taller",
+      "title": "Taller",
+      "theme": "office",
+      "objects": [
+        {
+          "evidenceId": "E2",
+          "x": 25,
+          "y": 30
+        },
+        {
+          "evidenceId": "E3",
+          "x": 70,
+          "y": 44
+        },
+        {
+          "evidenceId": "E6",
+          "x": 52,
+          "y": 76
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "ada",
+      "name": "Ada",
+      "role": "Rotulista",
+      "icon": "",
+      "appearance": {
+        "skin": "#d7aa86",
+        "hair": "#3e3935",
+        "coat": "#947b66",
+        "accent": "#dfbd86"
+      },
+      "dialogue": [
+        {
+          "id": "ada-declaracion",
+          "topic": "Declaración",
+          "text": "Mi carro es el A. Pedí pintura para las letras."
+        }
+      ]
+    },
+    {
+      "id": "beto",
+      "name": "Beto",
+      "role": "Coordinador",
+      "icon": "",
+      "appearance": {
+        "skin": "#d7aa86",
+        "hair": "#3e3935",
+        "coat": "#947b66",
+        "accent": "#dfbd86"
+      },
+      "dialogue": [
+        {
+          "id": "beto-declaracion",
+          "topic": "Declaración",
+          "text": "Usé el B para los micrófonos. Quería despejar el pasillo."
+        }
+      ]
+    },
+    {
+      "id": "irma",
+      "name": "Irma",
+      "role": "Fotógrafa",
+      "icon": "",
+      "appearance": {
+        "skin": "#d7aa86",
+        "hair": "#3e3935",
+        "coat": "#947b66",
+        "accent": "#dfbd86"
+      },
+      "dialogue": [
+        {
+          "id": "irma-declaracion",
+          "topic": "Declaración",
+          "text": "Mi carro es el C; me instalé en el toldo por la luz."
+        }
+      ]
+    },
+    {
+      "id": "saul",
+      "name": "Saúl",
+      "role": "Carpintero",
+      "icon": "",
+      "appearance": {
+        "skin": "#d7aa86",
+        "hair": "#3e3935",
+        "coat": "#947b66",
+        "accent": "#dfbd86"
+      },
+      "dialogue": [
+        {
+          "id": "saul-declaracion",
+          "topic": "Declaración",
+          "text": "Mi panel iba en el D. Si me retraso no cobro el montaje."
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "title": "Foto automática",
+      "summary": "Una placa entra en un carro con precinto triangular a las 11:07.",
+      "detail": "El fotograma posterior muestra el mural vacío. El precinto identifica una forma, todavía no a una persona.",
+      "source": "foto",
+      "sceneId": "mural"
+    },
+    {
+      "id": "E2",
+      "title": "Fichas del taller",
+      "summary": "A círculo · B triángulo · C triángulo · D cuadrado.",
+      "detail": "Ada usa A; Beto usa B; Irma usa C; Saúl usa D. La forma triangular corresponde a dos carros.",
+      "source": "taller",
+      "sceneId": "taller"
+    },
+    {
+      "id": "E3",
+      "title": "Planilla de acceso",
+      "summary": "Entre 11:06 y 11:08 podían llegar Ada, Beto y Saúl.",
+      "detail": "Irma estuvo en el toldo durante todo el intervalo. Un acceso anterior no demuestra presencia en 11:07.",
+      "source": "control",
+      "sceneId": "taller"
+    },
+    {
+      "id": "E4",
+      "title": "Recibo de pintura",
+      "summary": "11:07 · ADA · apertura.",
+      "detail": "El encabezado del recibo no está visible en esta cara. Pide revisar el procedimiento.",
+      "source": "recibo",
+      "sceneId": "mural"
+    },
+    {
+      "id": "E5",
+      "title": "Plano de los carros",
+      "summary": "Los destinos están marcados con letras.",
+      "detail": "A jardín · B panel Norte · C toldo · D taller. El plano sirve para recuperar la placa después de justificar el carro.",
+      "source": "plano",
+      "sceneId": "mural"
+    },
+    {
+      "id": "E6",
+      "title": "Revisión de precintos",
+      "summary": "Dos carros tienen triángulo.",
+      "detail": "Informe independiente de mantenimiento: B y C conservan triángulo; A círculo; D cuadrado.",
+      "source": "mantenimiento",
+      "sceneId": "taller"
+    },
+    {
+      "id": "E7",
+      "title": "Procedimiento del recibo",
+      "summary": "El nombre del recibo identifica a quien pidió pintura.",
+      "detail": "La persona que abrió fue el encargado. El recibo de Ada documenta una solicitud, no su entrada.",
+      "source": "procedimiento",
+      "sceneId": "mural"
+    },
+    {
+      "id": "E8",
+      "title": "Foto anterior",
+      "summary": "La placa seguía puesta a las 11:05.",
+      "detail": "Irma pudo estar cerca a las 11:04, pero la placa aún estaba en su sitio un minuto después.",
+      "source": "foto",
+      "sceneId": "mural"
+    }
+  ],
+  "mechanics": [],
+  "comparisons": [
+    {
+      "id": "marca-carro",
+      "left": "E1",
+      "right": "E2",
+      "relations": [
+        {
+          "id": "dos",
+          "label": "La marca acota la búsqueda a dos carros"
+        },
+        {
+          "id": "uno",
+          "label": "La marca identifica directamente a una persona"
+        }
+      ],
+      "correctRelation": "dos",
+      "explanation": "B y C tienen triángulo; la imagen sola no decide quién movió la placa."
+    },
+    {
+      "id": "marca-alternativa",
+      "left": "E1",
+      "right": "E6",
+      "relations": [
+        {
+          "id": "dos",
+          "label": "El informe acota la búsqueda a B y C"
+        },
+        {
+          "id": "uno",
+          "label": "El informe identifica un carro único"
+        }
+      ],
+      "correctRelation": "dos",
+      "explanation": "El informe independiente confirma la misma clasificación de precintos."
+    },
+    {
+      "id": "ventana",
+      "left": "E1",
+      "right": "E3",
+      "relations": [
+        {
+          "id": "critico",
+          "label": "La planilla se refiere al intervalo del fotograma"
+        },
+        {
+          "id": "general",
+          "label": "Cualquier acceso anterior basta para explicar el fotograma"
+        }
+      ],
+      "correctRelation": "critico",
+      "explanation": "Irma no pudo llegar al mural durante el traslado de la placa."
+    },
+    {
+      "id": "recibo",
+      "left": "E4",
+      "right": "E7",
+      "relations": [
+        {
+          "id": "solicitud",
+          "label": "Ada solicitó pintura; el encargado abrió"
+        },
+        {
+          "id": "autor",
+          "label": "El nombre en el recibo identifica a quien abrió"
+        }
+      ],
+      "correctRelation": "solicitud",
+      "explanation": "El recibo confunde solicitante con autor de la apertura."
+    },
+    {
+      "id": "antes",
+      "left": "E8",
+      "right": "E3",
+      "relations": [
+        {
+          "id": "limite",
+          "label": "El acceso anterior queda fuera de la ventana crítica"
+        },
+        {
+          "id": "previo",
+          "label": "El acceso anterior demuestra que Irma movió la placa"
+        }
+      ],
+      "correctRelation": "limite",
+      "explanation": "La placa seguía allí a las 11:05; la oportunidad anterior no explica lo ocurrido a las 11:07."
+    }
+  ],
+  "claims": [
+    {
+      "id": "carro-triangular",
+      "text": "La placa salió en un carro con triángulo, pero todavía hay dos posibles",
+      "acceptedSets": [
+        [
+          "E1",
+          "E2"
+        ],
+        [
+          "E1",
+          "E6"
+        ]
+      ],
+      "proofRoutes": [
+        {
+          "evidence": [
+            "E1",
+            "E2"
+          ],
+          "interpretations": [
+            "marca-carro"
+          ]
+        },
+        {
+          "evidence": [
+            "E1",
+            "E6"
+          ],
+          "interpretations": [
+            "marca-alternativa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acceso-critico",
+      "text": "El intervalo del traslado excluye a Irma",
+      "acceptedSets": [
+        [
+          "E1",
+          "E3"
+        ]
+      ],
+      "requiresInterpretations": [
+        "ventana"
+      ]
+    },
+    {
+      "id": "ada-recibo",
+      "text": "El recibo no atribuye a Ada la apertura",
+      "acceptedSets": [
+        [
+          "E4",
+          "E7"
+        ]
+      ],
+      "requiresInterpretations": [
+        "recibo"
+      ]
+    },
+    {
+      "id": "irma-previo",
+      "text": "La visita previa de Irma no explica la placa desaparecida",
+      "acceptedSets": [
+        [
+          "E8",
+          "E3"
+        ]
+      ],
+      "requiresInterpretations": [
+        "antes"
+      ]
+    }
+  ],
+  "modes": {
+    "casual": {
+      "objectives": [
+        "carro-triangular",
+        "acceso-critico"
+      ],
+      "required": [
+        "E5"
+      ],
+      "dialogue": []
+    },
+    "normal": {
+      "objectives": [
+        "carro-triangular",
+        "acceso-critico",
+        "ada-recibo"
+      ],
+      "required": [
+        "E5"
+      ],
+      "dialogue": []
+    },
+    "expert": {
+      "objectives": [
+        "carro-triangular",
+        "acceso-critico",
+        "ada-recibo",
+        "irma-previo"
+      ],
+      "required": [
+        "E5"
+      ],
+      "dialogue": []
+    }
+  },
+  "conclusion": {
+    "culprit": "beto",
+    "action": "panel-norte",
+    "actionLabel": "¿Dónde buscar la placa?",
+    "actionOptions": [
+      {
+        "id": "jardin",
+        "label": "Jardín"
+      },
+      {
+        "id": "panel-norte",
+        "label": "Panel Norte"
+      },
+      {
+        "id": "toldo",
+        "label": "Toldo"
+      },
+      {
+        "id": "taller",
+        "label": "Taller"
+      }
+    ],
+    "text": "Beto movió la placa en el carro B y la dejó junto al panel Norte para protegerla de un altavoz. El recibo de Ada registra una solicitud de pintura."
+  },
+  "hints": [
+    "E1",
+    "E2",
+    "E3",
+    "E7",
+    "E8",
+    "E5"
+  ]
+}
