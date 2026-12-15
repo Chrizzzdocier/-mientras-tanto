@@ -1,0 +1,46 @@
+{
+  "schema": "MT-SESSION-CONFIG/1",
+  "cases": [
+    {
+      "gameId": "S01",
+      "configVersion": 1,
+      "configuration": {
+        "players": 8,
+        "age": 18,
+        "trust": 1,
+        "ambience": "deep",
+        "maxMinutes": 30,
+        "difficulty": "normal"
+      },
+      "eligible": true,
+      "rounds": 8
+    },
+    {
+      "gameId": "S02",
+      "configVersion": 1,
+      "configuration": {
+        "players": 8,
+        "age": 18,
+        "trust": 1,
+        "ambience": "deep",
+        "maxMinutes": 30,
+        "difficulty": "normal"
+      },
+      "eligible": false
+    },
+    {
+      "gameId": "S01",
+      "configVersion": 1,
+      "configuration": {
+        "players": 2,
+        "age": 18,
+        "trust": 1,
+        "ambience": "deep",
+        "maxMinutes": 30,
+        "difficulty": "normal"
+      },
+      "eligible": true,
+      "rounds": 6
+    }
+  ]
+}
