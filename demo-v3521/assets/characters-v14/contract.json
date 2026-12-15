@@ -1,0 +1,674 @@
+{
+  "version": "1.4",
+  "viewBox": [
+    0,
+    0,
+    210,
+    260
+  ],
+  "assets": {
+    "ari": {
+      "nombre": "Ari",
+      "rol": "Diseñadora, curiosidad de costado",
+      "anclas": {
+        "cabeza": [
+          105,
+          103
+        ],
+        "cuello": [
+          106,
+          153
+        ],
+        "mirada": [
+          105.5,
+          106
+        ],
+        "torso": [
+          107,
+          194
+        ],
+        "base": [
+          107,
+          236
+        ]
+      },
+      "expresiones": [
+        "neutra",
+        "alegria",
+        "sorpresa",
+        "concentracion",
+        "curiosidad",
+        "inquietud",
+        "alivio",
+        "duda"
+      ],
+      "capas": [
+        "01-posterior.svg",
+        "02-torso.svg",
+        "03-rostro.svg",
+        "04-cara-{expresion}.svg"
+      ],
+      "actuacion": {
+        "delay": 0.02,
+        "energy": 0.94,
+        "look": 1.05
+      }
+    },
+    "juli": {
+      "nombre": "Juli",
+      "rol": "Cajera, presencia tranquila",
+      "anclas": {
+        "cabeza": [
+          105,
+          103
+        ],
+        "cuello": [
+          106,
+          153
+        ],
+        "mirada": [
+          106.0,
+          106
+        ],
+        "torso": [
+          107,
+          194
+        ],
+        "base": [
+          107,
+          236
+        ]
+      },
+      "expresiones": [
+        "neutra",
+        "alegria",
+        "sorpresa",
+        "concentracion",
+        "curiosidad",
+        "inquietud",
+        "alivio",
+        "duda"
+      ],
+      "capas": [
+        "01-posterior.svg",
+        "02-torso.svg",
+        "03-rostro.svg",
+        "04-cara-{expresion}.svg"
+      ],
+      "actuacion": {
+        "delay": 0.09,
+        "energy": 0.72,
+        "look": 0.85
+      }
+    },
+    "yunes": {
+      "nombre": "Yunes",
+      "rol": "Repartidor, impulso hacia delante",
+      "anclas": {
+        "cabeza": [
+          105,
+          103
+        ],
+        "cuello": [
+          106,
+          153
+        ],
+        "mirada": [
+          105.5,
+          105
+        ],
+        "torso": [
+          107,
+          194
+        ],
+        "base": [
+          107,
+          236
+        ]
+      },
+      "expresiones": [
+        "neutra",
+        "alegria",
+        "sorpresa",
+        "concentracion",
+        "curiosidad",
+        "inquietud",
+        "alivio",
+        "duda"
+      ],
+      "capas": [
+        "01-posterior.svg",
+        "02-torso.svg",
+        "03-rostro.svg",
+        "04-cara-{expresion}.svg"
+      ],
+      "actuacion": {
+        "delay": 0,
+        "energy": 1.11,
+        "look": 1.12
+      }
+    },
+    "santi": {
+      "nombre": "Santi",
+      "rol": "Vecino, humor seco",
+      "anclas": {
+        "cabeza": [
+          105,
+          103
+        ],
+        "cuello": [
+          106,
+          153
+        ],
+        "mirada": [
+          106.0,
+          105
+        ],
+        "torso": [
+          107,
+          194
+        ],
+        "base": [
+          107,
+          236
+        ]
+      },
+      "expresiones": [
+        "neutra",
+        "alegria",
+        "sorpresa",
+        "concentracion",
+        "curiosidad",
+        "inquietud",
+        "alivio",
+        "duda"
+      ],
+      "capas": [
+        "01-posterior.svg",
+        "02-torso.svg",
+        "03-rostro.svg",
+        "04-cara-{expresion}.svg"
+      ],
+      "actuacion": {
+        "delay": 0.13,
+        "energy": 0.81,
+        "look": 0.97
+      }
+    }
+  },
+  "animaciones": [
+    {
+      "id": "reposo",
+      "ms": 2200,
+      "exp": "neutra",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación",
+      "frames": [
+        {
+          "at": 0,
+          "p": {}
+        },
+        {
+          "at": 0.45,
+          "p": {
+            "rise": -1.8,
+            "headY": -0.6,
+            "lean": -0.3
+          }
+        },
+        {
+          "at": 0.7,
+          "p": {
+            "rise": -1.1
+          }
+        },
+        {
+          "at": 1,
+          "p": {}
+        }
+      ]
+    },
+    {
+      "id": "parpadeo",
+      "ms": 180,
+      "exp": "neutra",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación",
+      "frames": [
+        {
+          "at": 0,
+          "p": {}
+        },
+        {
+          "at": 0.45,
+          "p": {
+            "lid": 0.09
+          }
+        },
+        {
+          "at": 0.58,
+          "p": {
+            "lid": 0.21
+          }
+        },
+        {
+          "at": 1,
+          "p": {}
+        }
+      ]
+    },
+    {
+      "id": "curiosear",
+      "ms": 540,
+      "exp": "curiosidad",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación",
+      "frames": [
+        {
+          "at": 0,
+          "p": {}
+        },
+        {
+          "at": 0.19,
+          "p": {
+            "eyesX": 3
+          }
+        },
+        {
+          "at": 0.56,
+          "p": {
+            "eyesX": 3,
+            "headX": 2,
+            "tilt": -5,
+            "lean": -2
+          }
+        },
+        {
+          "at": 1,
+          "p": {
+            "eyesX": 1.8,
+            "tilt": -3,
+            "lean": -0.7
+          }
+        }
+      ]
+    },
+    {
+      "id": "dudar",
+      "ms": 640,
+      "exp": "duda",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación",
+      "frames": [
+        {
+          "at": 0,
+          "p": {}
+        },
+        {
+          "at": 0.23,
+          "p": {
+            "eyesX": -2,
+            "eyesY": 1
+          }
+        },
+        {
+          "at": 0.44,
+          "p": {
+            "tilt": 4,
+            "lean": 1.5,
+            "lid": 0.7
+          }
+        },
+        {
+          "at": 0.7,
+          "p": {
+            "tilt": -2,
+            "eyesY": 1
+          }
+        },
+        {
+          "at": 1,
+          "p": {
+            "tilt": -1.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "asentir",
+      "ms": 460,
+      "exp": "alivio",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación",
+      "frames": [
+        {
+          "at": 0,
+          "p": {}
+        },
+        {
+          "at": 0.24,
+          "p": {
+            "eyesY": 1
+          }
+        },
+        {
+          "at": 0.39,
+          "p": {
+            "headY": 4,
+            "tilt": 2.4,
+            "eyesY": 1
+          }
+        },
+        {
+          "at": 0.71,
+          "p": {
+            "headY": -1.3,
+            "tilt": -1
+          }
+        },
+        {
+          "at": 1,
+          "p": {}
+        }
+      ]
+    },
+    {
+      "id": "negar",
+      "ms": 550,
+      "exp": "duda",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación",
+      "frames": [
+        {
+          "at": 0,
+          "p": {}
+        },
+        {
+          "at": 0.29,
+          "p": {
+            "headX": -3,
+            "tilt": -2,
+            "eyesX": -2
+          }
+        },
+        {
+          "at": 0.59,
+          "p": {
+            "headX": 3,
+            "tilt": 2,
+            "eyesX": 2
+          }
+        },
+        {
+          "at": 1,
+          "p": {}
+        }
+      ]
+    },
+    {
+      "id": "ver-caida",
+      "ms": 430,
+      "exp": "sorpresa",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación",
+      "frames": [
+        {
+          "at": 0,
+          "p": {}
+        },
+        {
+          "at": 0.18,
+          "p": {
+            "eyesY": 2
+          }
+        },
+        {
+          "at": 0.48,
+          "p": {
+            "eyesY": 2.6,
+            "headY": 5,
+            "tilt": 3,
+            "lean": 2,
+            "rise": 1
+          }
+        },
+        {
+          "at": 1,
+          "p": {
+            "eyesY": 2,
+            "headY": 3,
+            "tilt": 2,
+            "lean": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "sorpresa",
+      "ms": 510,
+      "exp": "sorpresa",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación",
+      "frames": [
+        {
+          "at": 0,
+          "p": {}
+        },
+        {
+          "at": 0.22,
+          "p": {
+            "rise": -5,
+            "headY": -3,
+            "tilt": -4,
+            "lean": -2
+          }
+        },
+        {
+          "at": 0.54,
+          "p": {
+            "rise": 1,
+            "headY": 1,
+            "tilt": 1
+          }
+        },
+        {
+          "at": 0.8,
+          "p": {
+            "rise": -0.5
+          }
+        },
+        {
+          "at": 1,
+          "p": {}
+        }
+      ]
+    },
+    {
+      "id": "celebrar",
+      "ms": 620,
+      "exp": "alegria",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación",
+      "frames": [
+        {
+          "at": 0,
+          "p": {}
+        },
+        {
+          "at": 0.12,
+          "p": {
+            "rise": 3,
+            "headY": 1,
+            "lid": 0.72
+          }
+        },
+        {
+          "at": 0.33,
+          "p": {
+            "rise": -6,
+            "headY": -2,
+            "tilt": -5,
+            "lean": 3
+          }
+        },
+        {
+          "at": 0.63,
+          "p": {
+            "rise": -2,
+            "tilt": 2,
+            "lean": -2
+          }
+        },
+        {
+          "at": 1,
+          "p": {}
+        }
+      ]
+    },
+    {
+      "id": "leer",
+      "ms": 760,
+      "exp": "concentracion",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación",
+      "frames": [
+        {
+          "at": 0,
+          "p": {}
+        },
+        {
+          "at": 0.25,
+          "p": {
+            "headY": 3,
+            "tilt": 3,
+            "eyesY": 2,
+            "eyesX": -2
+          }
+        },
+        {
+          "at": 0.5,
+          "p": {
+            "headY": 3,
+            "tilt": 3,
+            "eyesY": 2,
+            "eyesX": 2
+          }
+        },
+        {
+          "at": 0.71,
+          "p": {
+            "headY": 3,
+            "tilt": 3,
+            "eyesY": 2,
+            "eyesX": -2
+          }
+        },
+        {
+          "at": 1,
+          "p": {
+            "headY": 2,
+            "tilt": 2,
+            "eyesY": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquietarse",
+      "ms": 730,
+      "exp": "inquietud",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación",
+      "frames": [
+        {
+          "at": 0,
+          "p": {}
+        },
+        {
+          "at": 0.21,
+          "p": {
+            "eyesX": -3,
+            "lean": -1,
+            "sway": -2
+          }
+        },
+        {
+          "at": 0.42,
+          "p": {
+            "eyesX": 2,
+            "lean": 2,
+            "sway": 2,
+            "headX": 1
+          }
+        },
+        {
+          "at": 0.6,
+          "p": {
+            "eyesX": -1,
+            "lid": 0.15,
+            "sway": 1
+          }
+        },
+        {
+          "at": 0.74,
+          "p": {
+            "eyesX": -1,
+            "lid": 1
+          }
+        },
+        {
+          "at": 1,
+          "p": {
+            "tilt": 1,
+            "eyesY": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "aliviarse",
+      "ms": 850,
+      "exp": "alivio",
+      "easing": "ease-in-out",
+      "reducedMotion": "pose final sin interpolación",
+      "frames": [
+        {
+          "at": 0,
+          "p": {}
+        },
+        {
+          "at": 0.2,
+          "p": {
+            "rise": -2,
+            "headY": -1
+          }
+        },
+        {
+          "at": 0.53,
+          "p": {
+            "rise": 3,
+            "headY": 2,
+            "lid": 0.28,
+            "tilt": -3
+          }
+        },
+        {
+          "at": 0.79,
+          "p": {
+            "rise": 1.5,
+            "lid": 0.92,
+            "tilt": -2
+          }
+        },
+        {
+          "at": 1,
+          "p": {
+            "rise": 1,
+            "tilt": -1
+          }
+        }
+      ]
+    }
+  ],
+  "nota": "Bustos ilustrados segmentados. No son rig completo ni señal de veracidad."
+}
