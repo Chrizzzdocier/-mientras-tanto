@@ -1,0 +1,430 @@
+{
+  "schema": "MT-CATALOG-DISCOVERY/2",
+  "engineVersion": "3.7.0-experimental",
+  "businessCompatibility": {
+    "configVersion": 1,
+    "authorizedGames": [
+      {
+        "id": "receta-secreta",
+        "contentVersion": "3.0.1"
+      },
+      {
+        "id": "C01",
+        "contentVersion": "1.0.0-prototype"
+      },
+      {
+        "id": "C07",
+        "contentVersion": "3.3.0"
+      },
+      {
+        "id": "A06",
+        "contentVersion": "3.3.0"
+      },
+      {
+        "id": "ER05",
+        "contentVersion": "3.3.0"
+      },
+      {
+        "id": "S01",
+        "contentVersion": "1.6.3-candidate"
+      },
+      {
+        "id": "S02",
+        "contentVersion": "1.6.1-candidate"
+      },
+      {
+        "id": "S03",
+        "contentVersion": "1.6.1-candidate"
+      },
+      {
+        "id": "S04",
+        "contentVersion": "1.6.1-candidate"
+      },
+      {
+        "id": "S05",
+        "contentVersion": "1.6.2-candidate"
+      },
+      {
+        "id": "S06",
+        "contentVersion": "1.6.1-candidate"
+      },
+      {
+        "id": "ME01",
+        "contentVersion": "1.5.0"
+      },
+      {
+        "id": "ME02",
+        "contentVersion": "1.5.0"
+      }
+    ],
+    "newGamesRequireBusinessContract": [
+      "Q01",
+      "Q02"
+    ]
+  },
+  "routes": [
+    {
+      "id": "connect",
+      "label": "Conocernos",
+      "tone": "sage",
+      "games": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "id": "laugh",
+      "label": "Reír",
+      "tone": "yellow",
+      "games": [
+        "S04",
+        "S05",
+        "S06"
+      ]
+    },
+    {
+      "id": "truth",
+      "label": "Verdad o reto",
+      "tone": "pink",
+      "games": [
+        "S03"
+      ]
+    },
+    {
+      "id": "culture",
+      "label": "Cultura general",
+      "tone": "lavender",
+      "games": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "mystery",
+      "label": "Misterios",
+      "tone": "sage",
+      "games": [
+        "receta-secreta",
+        "C01",
+        "C07"
+      ]
+    },
+    {
+      "id": "escape",
+      "label": "Escape rooms",
+      "tone": "caramel",
+      "games": [
+        "A06",
+        "ER05",
+        "ME01",
+        "ME02"
+      ]
+    }
+  ],
+  "conversationTopics": [
+    [
+      "dreams",
+      "Sueños y metas"
+    ],
+    [
+      "hobbies",
+      "Gustos y pasatiempos"
+    ],
+    [
+      "preferences",
+      "Preferencias"
+    ],
+    [
+      "memories",
+      "Recuerdos y experiencias"
+    ],
+    [
+      "art",
+      "Arte y creatividad"
+    ],
+    [
+      "values",
+      "Personalidad y valores"
+    ],
+    [
+      "life",
+      "Perspectivas de vida"
+    ],
+    [
+      "relationships",
+      "Relaciones y amistad"
+    ]
+  ],
+  "cultureTopics": [
+    [
+      "ciencia",
+      "Ciencia"
+    ],
+    [
+      "arte",
+      "Arte"
+    ],
+    [
+      "cine",
+      "Cine"
+    ],
+    [
+      "musica",
+      "Música"
+    ],
+    [
+      "historia",
+      "Historia"
+    ],
+    [
+      "geografia",
+      "Geografía"
+    ],
+    [
+      "curiosidades",
+      "Curiosidades"
+    ]
+  ],
+  "games": [
+    {
+      "id": "receta-secreta",
+      "title": "El robo de la receta secreta",
+      "category": "misterio",
+      "engine": "mystery",
+      "contentVersion": "3.0.1",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 5,
+        "max": 12
+      }
+    },
+    {
+      "id": "C01",
+      "title": "El mural que cambió de acera",
+      "category": "misterio",
+      "engine": "mystery",
+      "contentVersion": "1.0.0-prototype",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 5,
+        "max": 12
+      }
+    },
+    {
+      "id": "C07",
+      "title": "El menú del lunes imposible",
+      "category": "misterio",
+      "engine": "mystery",
+      "contentVersion": "3.3.0",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 5,
+        "max": 12
+      }
+    },
+    {
+      "id": "A06",
+      "title": "Biblioteca sin pasillos",
+      "category": "escape",
+      "engine": "escape",
+      "contentVersion": "3.3.0",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 5,
+        "max": 15
+      }
+    },
+    {
+      "id": "ER05",
+      "title": "Cámara de niebla de papel",
+      "category": "escape",
+      "engine": "escape",
+      "contentVersion": "3.3.0",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 3,
+        "max": 15
+      }
+    },
+    {
+      "id": "S01",
+      "title": "La primera sobremesa",
+      "category": "citas",
+      "engine": "social",
+      "contentVersion": "1.6.3-candidate",
+      "ageMin": 13,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      }
+    },
+    {
+      "id": "S02",
+      "title": "Nuestro pequeño equipo",
+      "category": "parejas",
+      "engine": "social",
+      "contentVersion": "1.6.1-candidate",
+      "ageMin": 13,
+      "players": {
+        "min": 2,
+        "max": 2
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      }
+    },
+    {
+      "id": "S03",
+      "title": "¿Lo cuentas o lo inventas?",
+      "category": "verdad_reto",
+      "engine": "social",
+      "contentVersion": "1.6.1-candidate",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      }
+    },
+    {
+      "id": "S04",
+      "title": "Ese papel te queda",
+      "category": "camaraderia",
+      "engine": "social",
+      "contentVersion": "1.6.1-candidate",
+      "ageMin": 6,
+      "players": {
+        "min": 3,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      }
+    },
+    {
+      "id": "S05",
+      "title": "Elige tu absurdo",
+      "category": "dilemas",
+      "engine": "social",
+      "contentVersion": "1.6.2-candidate",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      }
+    },
+    {
+      "id": "S06",
+      "title": "Misión entre platos",
+      "category": "familia",
+      "engine": "social",
+      "contentVersion": "1.6.1-candidate",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      }
+    },
+    {
+      "id": "ME01",
+      "title": "La valija de la marea",
+      "category": "microescape",
+      "engine": "escape",
+      "contentVersion": "1.5.0",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 6
+      },
+      "duration": {
+        "min": 3,
+        "max": 5
+      }
+    },
+    {
+      "id": "ME02",
+      "title": "El teatro de las sombras",
+      "category": "microescape",
+      "engine": "escape",
+      "contentVersion": "1.5.0",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 6
+      },
+      "duration": {
+        "min": 3,
+        "max": 5
+      }
+    },
+    {
+      "id": "Q01",
+      "title": "Cultura general",
+      "category": "cultura",
+      "engine": "trivia",
+      "contentVersion": "3.7.0-experimental",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 8
+      }
+    },
+    {
+      "id": "Q02",
+      "title": "Mito o realidad",
+      "category": "cultura",
+      "engine": "trivia",
+      "contentVersion": "3.7.0-experimental",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 8
+      }
+    }
+  ]
+}

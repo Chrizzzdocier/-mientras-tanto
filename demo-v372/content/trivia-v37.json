@@ -1,0 +1,988 @@
+{
+  "schema": "MT-TRIVIA/1",
+  "version": "3.7.0-experimental",
+  "sources": {
+    "nasa": "https://science.nasa.gov/solar-system/planets/",
+    "moon": "https://science.nasa.gov/moon/facts/",
+    "sun": "https://science.nasa.gov/sun/facts/",
+    "usgs": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+    "unesco": "https://whc.unesco.org/en/list/",
+    "met": "https://www.metmuseum.org/toah/",
+    "loc": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/",
+    "britannica": "https://www.britannica.com/"
+  },
+  "questions": [
+    {
+      "id": "Q01-01",
+      "game": "Q01",
+      "category": "ciencia",
+      "prompt": "¿Qué planeta está más cerca del Sol?",
+      "options": [
+        "Mercurio",
+        "Venus",
+        "Marte",
+        "Tierra"
+      ],
+      "answer": 0,
+      "explanation": "Mercurio.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-02",
+      "game": "Q01",
+      "category": "ciencia",
+      "prompt": "¿Qué planeta tiene los anillos más prominentes?",
+      "options": [
+        "Saturno",
+        "Marte",
+        "Venus",
+        "Mercurio"
+      ],
+      "answer": 0,
+      "explanation": "Saturno.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-03",
+      "game": "Q01",
+      "category": "ciencia",
+      "prompt": "¿Qué planeta es el más grande del sistema solar?",
+      "options": [
+        "Júpiter",
+        "Saturno",
+        "Neptuno",
+        "Tierra"
+      ],
+      "answer": 0,
+      "explanation": "Júpiter.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q01-04",
+      "game": "Q01",
+      "category": "ciencia",
+      "prompt": "¿Cuál es nuestro satélite natural?",
+      "options": [
+        "La Luna",
+        "Fobos",
+        "Titán",
+        "Europa"
+      ],
+      "answer": 0,
+      "explanation": "La Luna.",
+      "source": "moon",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-05",
+      "game": "Q01",
+      "category": "ciencia",
+      "prompt": "¿Qué estrella está en el centro del sistema solar?",
+      "options": [
+        "El Sol",
+        "Sirio",
+        "Polaris",
+        "Vega"
+      ],
+      "answer": 0,
+      "explanation": "El Sol.",
+      "source": "sun",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-06",
+      "game": "Q01",
+      "category": "ciencia",
+      "prompt": "¿Qué planeta se conoce por su color rojizo?",
+      "options": [
+        "Marte",
+        "Venus",
+        "Urano",
+        "Neptuno"
+      ],
+      "answer": 0,
+      "explanation": "Marte.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q01-07",
+      "game": "Q01",
+      "category": "geografia",
+      "prompt": "¿En qué país está Chichén Itzá?",
+      "options": [
+        "México",
+        "Perú",
+        "Guatemala",
+        "Colombia"
+      ],
+      "answer": 0,
+      "explanation": "México.",
+      "source": "unesco",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-08",
+      "game": "Q01",
+      "category": "geografia",
+      "prompt": "¿En qué país está Machu Picchu?",
+      "options": [
+        "Perú",
+        "México",
+        "Chile",
+        "Bolivia"
+      ],
+      "answer": 0,
+      "explanation": "Perú.",
+      "source": "unesco",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-09",
+      "game": "Q01",
+      "category": "geografia",
+      "prompt": "¿En qué país se encuentra la Gran Muralla?",
+      "options": [
+        "China",
+        "Japón",
+        "India",
+        "Mongolia"
+      ],
+      "answer": 0,
+      "explanation": "China.",
+      "source": "unesco",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q01-10",
+      "game": "Q01",
+      "category": "geografia",
+      "prompt": "¿En qué país está la ciudad histórica de Petra?",
+      "options": [
+        "Jordania",
+        "Egipto",
+        "Grecia",
+        "Turquía"
+      ],
+      "answer": 0,
+      "explanation": "Jordania.",
+      "source": "unesco",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-11",
+      "game": "Q01",
+      "category": "geografia",
+      "prompt": "¿En qué país se encuentra el Taj Mahal?",
+      "options": [
+        "India",
+        "Nepal",
+        "Pakistán",
+        "Irán"
+      ],
+      "answer": 0,
+      "explanation": "India.",
+      "source": "unesco",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-12",
+      "game": "Q01",
+      "category": "historia",
+      "prompt": "¿En qué civilización se construyó Chichén Itzá?",
+      "options": [
+        "Maya",
+        "Romana",
+        "Inca",
+        "Egipcia"
+      ],
+      "answer": 0,
+      "explanation": "Maya.",
+      "source": "unesco",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q01-13",
+      "game": "Q01",
+      "category": "historia",
+      "prompt": "¿A qué civilización pertenece Machu Picchu?",
+      "options": [
+        "Inca",
+        "Maya",
+        "Azteca",
+        "Romana"
+      ],
+      "answer": 0,
+      "explanation": "Inca.",
+      "source": "unesco",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-14",
+      "game": "Q01",
+      "category": "historia",
+      "prompt": "¿Qué ciudad antigua quedó sepultada por el Vesubio?",
+      "options": [
+        "Pompeya",
+        "Atenas",
+        "Cartago",
+        "Petra"
+      ],
+      "answer": 0,
+      "explanation": "Pompeya.",
+      "source": "unesco",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-15",
+      "game": "Q01",
+      "category": "historia",
+      "prompt": "¿Qué escritura utilizaron los antiguos egipcios en monumentos?",
+      "options": [
+        "Jeroglíficos",
+        "Cuneiforme",
+        "Alfabeto cirílico",
+        "Hangul"
+      ],
+      "answer": 0,
+      "explanation": "Jeroglíficos.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q01-16",
+      "game": "Q01",
+      "category": "historia",
+      "prompt": "¿En qué continente surgió la antigua civilización egipcia?",
+      "options": [
+        "África",
+        "Asia",
+        "Europa",
+        "Oceanía"
+      ],
+      "answer": 0,
+      "explanation": "África.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-17",
+      "game": "Q01",
+      "category": "arte",
+      "prompt": "¿Qué técnica emplea pigmentos diluidos en agua sobre papel?",
+      "options": [
+        "Acuarela",
+        "Grabado",
+        "Mosaico",
+        "Escultura"
+      ],
+      "answer": 0,
+      "explanation": "Acuarela.",
+      "source": "met",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-18",
+      "game": "Q01",
+      "category": "arte",
+      "prompt": "¿Qué técnica crea imágenes con pequeñas piezas de material?",
+      "options": [
+        "Mosaico",
+        "Acuarela",
+        "Fresco",
+        "Aguafuerte"
+      ],
+      "answer": 0,
+      "explanation": "Mosaico.",
+      "source": "met",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q01-19",
+      "game": "Q01",
+      "category": "arte",
+      "prompt": "¿Cómo se llama una pintura hecha sobre yeso húmedo?",
+      "options": [
+        "Fresco",
+        "Grabado",
+        "Collage",
+        "Acuarela"
+      ],
+      "answer": 0,
+      "explanation": "Fresco.",
+      "source": "met",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-20",
+      "game": "Q01",
+      "category": "arte",
+      "prompt": "¿Qué material se modela y endurece para hacer cerámica?",
+      "options": [
+        "Arcilla",
+        "Lana",
+        "Vidrio",
+        "Papel"
+      ],
+      "answer": 0,
+      "explanation": "Arcilla.",
+      "source": "met",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-21",
+      "game": "Q01",
+      "category": "arte",
+      "prompt": "¿Qué instrumento deja marcas de grafito sobre papel?",
+      "options": [
+        "Lápiz",
+        "Pincel",
+        "Cincel",
+        "Telar"
+      ],
+      "answer": 0,
+      "explanation": "Lápiz.",
+      "source": "met",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q01-22",
+      "game": "Q01",
+      "category": "musica",
+      "prompt": "¿Cuántas cuerdas tiene un violín habitual?",
+      "options": [
+        "Cuatro",
+        "Cinco",
+        "Seis",
+        "Ocho"
+      ],
+      "answer": 0,
+      "explanation": "Cuatro.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-23",
+      "game": "Q01",
+      "category": "musica",
+      "prompt": "¿Qué familia instrumental incluye al violín?",
+      "options": [
+        "Cuerda",
+        "Viento metal",
+        "Percusión",
+        "Teclado"
+      ],
+      "answer": 0,
+      "explanation": "Cuerda.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-24",
+      "game": "Q01",
+      "category": "musica",
+      "prompt": "¿Qué instrumento tiene teclas blancas y negras y cuerdas internas?",
+      "options": [
+        "Piano",
+        "Flauta",
+        "Trompeta",
+        "Tambor"
+      ],
+      "answer": 0,
+      "explanation": "Piano.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q01-25",
+      "game": "Q01",
+      "category": "musica",
+      "prompt": "¿Qué instrumento de viento usa una caña simple?",
+      "options": [
+        "Clarinete",
+        "Flauta traversa",
+        "Trompeta",
+        "Trombón"
+      ],
+      "answer": 0,
+      "explanation": "Clarinete.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-26",
+      "game": "Q01",
+      "category": "musica",
+      "prompt": "¿Qué instrumento produce sonido al golpear una membrana?",
+      "options": [
+        "Tambor",
+        "Violín",
+        "Flauta",
+        "Arpa"
+      ],
+      "answer": 0,
+      "explanation": "Tambor.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-27",
+      "game": "Q01",
+      "category": "cine",
+      "prompt": "¿Qué se proyecta en una sala para crear la ilusión de movimiento?",
+      "options": [
+        "Una secuencia de imágenes",
+        "Una sola fotografía",
+        "Un mapa",
+        "Una partitura"
+      ],
+      "answer": 0,
+      "explanation": "Una secuencia de imágenes.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q01-28",
+      "game": "Q01",
+      "category": "cine",
+      "prompt": "¿Quién dirige la puesta en escena de una película?",
+      "options": [
+        "Director o directora",
+        "Proyeccionista",
+        "Espectador",
+        "Distribuidor"
+      ],
+      "answer": 0,
+      "explanation": "Director o directora.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-29",
+      "game": "Q01",
+      "category": "cine",
+      "prompt": "¿Qué documento contiene escenas y diálogos planificados?",
+      "options": [
+        "Guion",
+        "Cartel",
+        "Entrada",
+        "Crédito"
+      ],
+      "answer": 0,
+      "explanation": "Guion.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-30",
+      "game": "Q01",
+      "category": "cine",
+      "prompt": "¿Qué término describe la música compuesta o elegida para una película?",
+      "options": [
+        "Banda sonora",
+        "Subtítulo",
+        "Montaje",
+        "Encuadre"
+      ],
+      "answer": 0,
+      "explanation": "Banda sonora.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q01-31",
+      "game": "Q01",
+      "category": "cine",
+      "prompt": "¿Qué trabajo ordena planos para formar la secuencia final?",
+      "options": [
+        "Montaje",
+        "Iluminación",
+        "Maquillaje",
+        "Proyección"
+      ],
+      "answer": 0,
+      "explanation": "Montaje.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-32",
+      "game": "Q01",
+      "category": "curiosidades",
+      "prompt": "¿Qué planeta tiene una rotación más lenta que su órbita?",
+      "options": [
+        "Venus",
+        "Mercurio",
+        "Marte",
+        "Júpiter"
+      ],
+      "answer": 0,
+      "explanation": "Venus.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-33",
+      "game": "Q01",
+      "category": "curiosidades",
+      "prompt": "¿Qué cuerpo celeste causa principalmente las mareas terrestres?",
+      "options": [
+        "La Luna",
+        "Marte",
+        "Venus",
+        "Mercurio"
+      ],
+      "answer": 0,
+      "explanation": "La Luna.",
+      "source": "moon",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q01-34",
+      "game": "Q01",
+      "category": "curiosidades",
+      "prompt": "¿Qué planeta tiene la Gran Mancha Roja?",
+      "options": [
+        "Júpiter",
+        "Neptuno",
+        "Venus",
+        "Mercurio"
+      ],
+      "answer": 0,
+      "explanation": "Júpiter.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-35",
+      "game": "Q01",
+      "category": "curiosidades",
+      "prompt": "¿Qué sustancia cubre la mayor parte de la superficie terrestre?",
+      "options": [
+        "Agua",
+        "Hielo",
+        "Arena",
+        "Bosques"
+      ],
+      "answer": 0,
+      "explanation": "Agua.",
+      "source": "usgs",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-36",
+      "game": "Q01",
+      "category": "curiosidades",
+      "prompt": "¿Qué es Titán en el sistema solar?",
+      "options": [
+        "Una luna de Saturno",
+        "Un planeta",
+        "Un asteroide",
+        "Una estrella"
+      ],
+      "answer": 0,
+      "explanation": "Una luna de Saturno.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q02-01",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "La Luna produce luz propia.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Refleja la luz solar.",
+      "source": "moon",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-02",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "La Tierra es un planeta del sistema solar.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Es uno de los ocho planetas.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-03",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "El Sol es una estrella.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Es la estrella central del sistema solar.",
+      "source": "sun",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q02-04",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Marte tiene océanos líquidos en su superficie actual.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Su superficie actual no tiene océanos líquidos.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-05",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Saturno es el único planeta con anillos.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Otros gigantes gaseosos también tienen anillos.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-06",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "El agua puede pasar de líquido a vapor.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Ese cambio se llama evaporación.",
+      "source": "usgs",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q02-07",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "La condensación convierte vapor en gotas.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "El vapor se enfría y forma agua líquida.",
+      "source": "usgs",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-08",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Mercurio es el planeta más lejano del Sol.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Es el más cercano.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-09",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Neptuno es uno de los ocho planetas.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Es el más lejano entre ellos.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q02-10",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Venus tiene una atmósfera muy densa.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Su atmósfera es mayormente dióxido de carbono.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-11",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Urano gira con una inclinación extrema.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Su eje está inclinado casi de lado.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-12",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Machu Picchu se encuentra en México.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Está en Perú.",
+      "source": "unesco",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q02-13",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Chichén Itzá está en México.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Es un sitio maya en Yucatán.",
+      "source": "unesco",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-14",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "El Taj Mahal está en India.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Se ubica en Agra.",
+      "source": "unesco",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-15",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Petra es una ciudad histórica de Jordania.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Sus monumentos están tallados en roca.",
+      "source": "unesco",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q02-16",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Una acuarela se pinta necesariamente sobre piedra.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Suele aplicarse sobre papel.",
+      "source": "met",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-17",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Un mosaico puede componerse de piezas pequeñas.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Las teselas forman la imagen.",
+      "source": "met",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-18",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "El violín común tiene seis cuerdas.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Tiene cuatro.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q02-19",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "El piano es un instrumento de teclado.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Tiene teclas que accionan martillos.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-20",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Un guion gráfico ayuda a planear planos de cine.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Representa visualmente escenas antes de rodar.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-21",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Los subtítulos sustituyen físicamente la banda sonora.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Son texto mostrado en pantalla.",
+      "source": "britannica",
+      "minAge": 6,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q02-22",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "La Luna es una estrella.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Es el satélite natural de la Tierra.",
+      "source": "moon",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-23",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Júpiter es más pequeño que Mercurio.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Es el planeta más grande.",
+      "source": "nasa",
+      "minAge": 6,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-24",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "El agua subterránea puede almacenarse en acuíferos.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Los acuíferos contienen agua bajo la superficie.",
+      "source": "usgs",
+      "minAge": 6,
+      "difficulty": "expert"
+    }
+  ]
+}
