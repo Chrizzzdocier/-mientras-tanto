@@ -1,0 +1,247 @@
+{
+  "schema": "MT-BUSINESS-IMPORT-PROPOSAL/2",
+  "engineVersion": "3.7.2-experimental",
+  "status": "NO_AUTORIZADO_Business_V0.4.1",
+  "games": [
+    {
+      "id": "receta-secreta",
+      "title": "El robo de la receta secreta",
+      "contentVersion": "3.0.1",
+      "engine": "mystery",
+      "category": "misterio",
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "ageMin": 10,
+      "duration": {
+        "min": 5,
+        "max": 12
+      }
+    },
+    {
+      "id": "C01",
+      "title": "El mural que cambió de acera",
+      "contentVersion": "1.0.0-prototype",
+      "engine": "mystery",
+      "category": "misterio",
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "ageMin": 10,
+      "duration": {
+        "min": 5,
+        "max": 12
+      }
+    },
+    {
+      "id": "C07",
+      "title": "El menú del lunes imposible",
+      "contentVersion": "3.3.0",
+      "engine": "mystery",
+      "category": "misterio",
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "ageMin": 10,
+      "duration": {
+        "min": 5,
+        "max": 12
+      }
+    },
+    {
+      "id": "A06",
+      "title": "Biblioteca sin pasillos",
+      "contentVersion": "3.3.0",
+      "engine": "escape",
+      "category": "escape",
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "ageMin": 10,
+      "duration": {
+        "min": 5,
+        "max": 15
+      }
+    },
+    {
+      "id": "ER05",
+      "title": "Cámara de niebla de papel",
+      "contentVersion": "3.3.0",
+      "engine": "escape",
+      "category": "escape",
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "ageMin": 10,
+      "duration": {
+        "min": 3,
+        "max": 15
+      }
+    },
+    {
+      "id": "S01",
+      "title": "La primera sobremesa",
+      "contentVersion": "1.7.0-editorial",
+      "engine": "social",
+      "category": "citas",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "ageMin": 13,
+      "duration": {
+        "min": 3,
+        "max": 10
+      }
+    },
+    {
+      "id": "S02",
+      "title": "Nuestro pequeño equipo",
+      "contentVersion": "1.7.0-editorial",
+      "engine": "social",
+      "category": "parejas",
+      "players": {
+        "min": 2,
+        "max": 2
+      },
+      "ageMin": 13,
+      "duration": {
+        "min": 3,
+        "max": 10
+      }
+    },
+    {
+      "id": "S03",
+      "title": "¿Lo cuentas o lo inventas?",
+      "contentVersion": "1.7.0-editorial",
+      "engine": "social",
+      "category": "verdad_reto",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "ageMin": 6,
+      "duration": {
+        "min": 3,
+        "max": 10
+      }
+    },
+    {
+      "id": "S04",
+      "title": "Ese papel te queda",
+      "contentVersion": "1.7.0-editorial",
+      "engine": "social",
+      "category": "camaraderia",
+      "players": {
+        "min": 3,
+        "max": 8
+      },
+      "ageMin": 6,
+      "duration": {
+        "min": 3,
+        "max": 10
+      }
+    },
+    {
+      "id": "S05",
+      "title": "Elige tu absurdo",
+      "contentVersion": "1.7.0-editorial",
+      "engine": "social",
+      "category": "dilemas",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "ageMin": 6,
+      "duration": {
+        "min": 3,
+        "max": 10
+      }
+    },
+    {
+      "id": "S06",
+      "title": "Misión entre platos",
+      "contentVersion": "1.7.0-editorial",
+      "engine": "social",
+      "category": "familia",
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "ageMin": 6,
+      "duration": {
+        "min": 3,
+        "max": 10
+      }
+    },
+    {
+      "id": "ME01",
+      "title": "La valija de la marea",
+      "contentVersion": "1.5.0",
+      "engine": "escape",
+      "category": "microescape",
+      "players": {
+        "min": 1,
+        "max": 6
+      },
+      "ageMin": 6,
+      "duration": {
+        "min": 3,
+        "max": 5
+      }
+    },
+    {
+      "id": "ME02",
+      "title": "El teatro de las sombras",
+      "contentVersion": "1.5.0",
+      "engine": "escape",
+      "category": "microescape",
+      "players": {
+        "min": 1,
+        "max": 6
+      },
+      "ageMin": 6,
+      "duration": {
+        "min": 3,
+        "max": 5
+      }
+    },
+    {
+      "id": "Q01",
+      "title": "Cultura general",
+      "contentVersion": "3.7.2-experimental",
+      "engine": "trivia",
+      "category": "cultura",
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "ageMin": 6,
+      "duration": {
+        "min": 3,
+        "max": 8
+      }
+    },
+    {
+      "id": "Q02",
+      "title": "Mito o realidad",
+      "contentVersion": "3.7.2-experimental",
+      "engine": "trivia",
+      "category": "cultura",
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "ageMin": 6,
+      "duration": {
+        "min": 3,
+        "max": 8
+      }
+    }
+  ]
+}

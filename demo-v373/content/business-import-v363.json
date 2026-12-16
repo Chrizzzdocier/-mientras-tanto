@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "3.6.3",
+  "businessVersion": "0.3",
+  "categoryAliases": {
+    "parejas": "citas",
+    "dilemas": "camaraderia"
+  },
+  "games": [
+    {
+      "id": "receta-secreta",
+      "title": "El robo de la receta secreta",
+      "contentVersion": "3.0.1",
+      "engineCategory": "misterio",
+      "businessCategory": "misterio",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minMinutes": 5,
+      "maxMinutes": 12
+    },
+    {
+      "id": "C01",
+      "title": "El mural que cambió de acera",
+      "contentVersion": "1.0.0-prototype",
+      "engineCategory": "misterio",
+      "businessCategory": "misterio",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minMinutes": 5,
+      "maxMinutes": 12
+    },
+    {
+      "id": "C07",
+      "title": "El menú del lunes imposible",
+      "contentVersion": "3.3.0",
+      "engineCategory": "misterio",
+      "businessCategory": "misterio",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minMinutes": 5,
+      "maxMinutes": 12
+    },
+    {
+      "id": "A06",
+      "title": "Biblioteca sin pasillos",
+      "contentVersion": "3.3.0",
+      "engineCategory": "escape",
+      "businessCategory": "escape",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minMinutes": 5,
+      "maxMinutes": 15
+    },
+    {
+      "id": "ER05",
+      "title": "Cámara de niebla de papel",
+      "contentVersion": "3.3.0",
+      "engineCategory": "escape",
+      "businessCategory": "escape",
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "minMinutes": 3,
+      "maxMinutes": 15
+    },
+    {
+      "id": "S01",
+      "title": "La primera sobremesa",
+      "contentVersion": "1.6.2-candidate",
+      "engineCategory": "citas",
+      "businessCategory": "citas",
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "minMinutes": 3,
+      "maxMinutes": 10
+    },
+    {
+      "id": "S02",
+      "title": "Nuestro pequeño equipo",
+      "contentVersion": "1.6.1-candidate",
+      "engineCategory": "parejas",
+      "businessCategory": "citas",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "minMinutes": 3,
+      "maxMinutes": 10
+    },
+    {
+      "id": "S03",
+      "title": "¿Lo cuentas o lo inventas?",
+      "contentVersion": "1.6.1-candidate",
+      "engineCategory": "verdad_reto",
+      "businessCategory": "verdad_reto",
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "minMinutes": 3,
+      "maxMinutes": 10
+    },
+    {
+      "id": "S04",
+      "title": "Ese papel te queda",
+      "contentVersion": "1.6.1-candidate",
+      "engineCategory": "camaraderia",
+      "businessCategory": "camaraderia",
+      "minPlayers": 3,
+      "maxPlayers": 8,
+      "minMinutes": 3,
+      "maxMinutes": 10
+    },
+    {
+      "id": "S05",
+      "title": "Elige tu absurdo",
+      "contentVersion": "1.6.2-candidate",
+      "engineCategory": "dilemas",
+      "businessCategory": "camaraderia",
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "minMinutes": 3,
+      "maxMinutes": 10
+    },
+    {
+      "id": "S06",
+      "title": "Misión entre platos",
+      "contentVersion": "1.6.1-candidate",
+      "engineCategory": "familia",
+      "businessCategory": "familia",
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "minMinutes": 3,
+      "maxMinutes": 10
+    },
+    {
+      "id": "ME01",
+      "title": "La valija de la marea",
+      "contentVersion": "1.5.0",
+      "engineCategory": "microescape",
+      "businessCategory": "microescape",
+      "minPlayers": 1,
+      "maxPlayers": 6,
+      "minMinutes": 3,
+      "maxMinutes": 5
+    },
+    {
+      "id": "ME02",
+      "title": "El teatro de las sombras",
+      "contentVersion": "1.5.0",
+      "engineCategory": "microescape",
+      "businessCategory": "microescape",
+      "minPlayers": 1,
+      "maxPlayers": 6,
+      "minMinutes": 3,
+      "maxMinutes": 5
+    }
+  ]
+}
