@@ -1,0 +1,170 @@
+{
+  "source": "Dot dossier v1.2",
+  "mapping": {
+    "terraza": "mesa",
+    "archivo": "archivo",
+    "taller": "imprenta"
+  },
+  "evidenceAlias": {
+    "shared_crop": "viral_crop"
+  },
+  "scenes": [
+    {
+      "escena": "terraza",
+      "titulo": "Terraza tras la lluvia",
+      "archivo": "c07-terraza.svg",
+      "viewBox": [
+        0,
+        0,
+        360,
+        640
+      ],
+      "capas": [
+        "s-terraza-fondo",
+        "s-terraza-fachada",
+        "s-terraza-suelo",
+        "s-terraza-mobiliario",
+        "s-terraza-vegetacion",
+        "s-terraza-lluvia",
+        "s-terraza-shared_crop"
+      ],
+      "objetos": [
+        {
+          "id": "shared_crop",
+          "etiqueta": "Foto reenviada",
+          "rect": [
+            192,
+            380,
+            94,
+            129
+          ],
+          "estados": [
+            "reposo",
+            "inspeccion"
+          ],
+          "animacion": "Elevar 3 px durante 120 ms; mostrar panel de detalle si el jugador confirma.",
+          "svgId": "s-terraza-shared_crop"
+        }
+      ],
+      "sha256": "a6103c5ccc65760c62bb99f846169ef50b69abb53fce3efca0d700112654a809"
+    },
+    {
+      "escena": "archivo",
+      "titulo": "Archivo de sobremesa",
+      "archivo": "c07-archivo.svg",
+      "viewBox": [
+        0,
+        0,
+        360,
+        640
+      ],
+      "capas": [
+        "s-archivo-fondo",
+        "s-archivo-estantes",
+        "s-archivo-iluminacion",
+        "s-archivo-mesa",
+        "s-archivo-utileria",
+        "s-archivo-archive_manifest",
+        "s-archivo-original_crop",
+        "s-archivo-primer_plano"
+      ],
+      "objetos": [
+        {
+          "id": "archive_manifest",
+          "etiqueta": "Registro de archivo",
+          "rect": [
+            24,
+            383,
+            134,
+            113
+          ],
+          "estados": [
+            "reposo",
+            "inspeccion"
+          ],
+          "animacion": "Abrir cuaderno de 0 a 160 ms.",
+          "pivote": [
+            35,
+            396
+          ],
+          "svgId": "s-archivo-archive_manifest"
+        },
+        {
+          "id": "original_crop",
+          "etiqueta": "Sobre de originales",
+          "rect": [
+            176,
+            380,
+            146,
+            125
+          ],
+          "estados": [
+            "reposo",
+            "inspeccion"
+          ],
+          "animacion": "Deslizar la foto 15 px desde el sobre; renderizar su texto real en panel, no en la miniatura.",
+          "svgId": "s-archivo-original_crop"
+        }
+      ],
+      "sha256": "c608713054d8b20f16a3b8447eadad772e424807edfc455062dceda36334ce82"
+    },
+    {
+      "escena": "taller",
+      "titulo": "Taller de impresión",
+      "archivo": "c07-taller.svg",
+      "viewBox": [
+        0,
+        0,
+        360,
+        640
+      ],
+      "capas": [
+        "s-taller-fondo",
+        "s-taller-mesa_de_corte",
+        "s-taller-maquina_de_impresion",
+        "s-taller-layout_proof",
+        "s-taller-dispatch_ledger",
+        "s-taller-primer_plano"
+      ],
+      "objetos": [
+        {
+          "id": "layout_proof",
+          "etiqueta": "Pruebas de imprenta",
+          "rect": [
+            33,
+            355,
+            123,
+            150
+          ],
+          "estados": [
+            "reposo",
+            "inspeccion"
+          ],
+          "animacion": "Separar la tira enfocada 8 px, 150 ms. Compatibilidad: pestañas discretas sin hover.",
+          "svgId": "s-taller-layout_proof"
+        },
+        {
+          "id": "dispatch_ledger",
+          "etiqueta": "Talón de reparto",
+          "rect": [
+            197,
+            401,
+            131,
+            139
+          ],
+          "estados": [
+            "reposo",
+            "inspeccion"
+          ],
+          "animacion": "Voltear por su borde superior, 170 ms. Con movimiento reducido, sustituir estado sin transición.",
+          "pivote": [
+            205,
+            418
+          ],
+          "svgId": "s-taller-dispatch_ledger"
+        }
+      ],
+      "sha256": "c884b05fd749f230ddd9c48573e9e9d24914bc16b217a6aedd7f161bb882c9f7"
+    }
+  ]
+}
