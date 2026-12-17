@@ -1,0 +1,2351 @@
+{
+  "games": [
+    {
+      "id": "S01",
+      "title": "La primera sobremesa",
+      "category": "citas",
+      "minAge": 13,
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "minutes": 6,
+      "roundSeconds": 60,
+      "rounds": 6,
+      "available": true,
+      "version": "1.6.3-candidate",
+      "intro": "Una carta abre la conversación. Cada persona participa a su ritmo.",
+      "rules": [
+        "En cada ronda, quien tiene el turno responde primero. Las demás personas pueden sumar una idea o pasar.",
+        "Se juega al menos una vuelta cuando hay más de seis participantes. Pueden saltar cualquier tarjeta sin penalización.",
+        "Pausen y continúen cuando quieran. No se guardan sus respuestas."
+      ],
+      "closing": "Cada quien puede mencionar una cosa que le dio curiosidad de la conversación.",
+      "cards": [
+        {
+          "id": "S01-01",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Si hoy pudieras inventar un sabor de agua fresca, ¿cuáles serían sus dos ingredientes?"
+        },
+        {
+          "id": "S01-02",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué olor de un restaurante o una calle te hace detenerte un momento?"
+        },
+        {
+          "id": "S01-03",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Prefieres caminar cuando el barrio apenas despierta o al final de la tarde? Cuéntale a la otra persona qué te gusta notar a esa hora."
+        },
+        {
+          "id": "S01-04",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Si solo pudieras visitar un puesto de un mercado, ¿a cuál irías primero y qué te daría curiosidad de verlo?"
+        },
+        {
+          "id": "S01-05",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué tarea doméstica se te hace casi divertida cuando nadie te está apurando?"
+        },
+        {
+          "id": "S01-06",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Si un animal pudiera sentarse con ustedes a la mesa por diez minutos, ¿a cuál invitarían y qué le ofrecerían?"
+        },
+        {
+          "id": "S01-07",
+          "kind": "escenas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "El elevador llega al último piso. Inventa un anuncio de tres palabras que haría sonreír a quienes van dentro. Dilo en voz baja."
+        },
+        {
+          "id": "S01-08",
+          "kind": "escenas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué objeto de tu casa conservarías aunque ya no sirviera? Cuenta qué escena pequeña te recuerda."
+        },
+        {
+          "id": "S01-09",
+          "kind": "escenas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Solo puedes poner un objeto en una vitrina para explicar cómo disfrutas un rato libre. ¿Cuál eliges y qué diría el letrero?"
+        },
+        {
+          "id": "S01-10",
+          "kind": "escenas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Recomiéndale a la otra persona un rincón tranquilo que no suele aparecer en las guías. ¿Qué detalle le dirías que mire primero?"
+        },
+        {
+          "id": "S01-11",
+          "kind": "escenas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Les cambian la hora de un plan a última hora. Cada quien dice, en voz baja, la primera frase que se le saldría. ¿Quién se adapta más rápido?"
+        },
+        {
+          "id": "S01-12",
+          "kind": "escenas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Te invitan a diseñar una parada de autobús que levante el ánimo. ¿Qué le pondrías?"
+        },
+        {
+          "id": "S01-13",
+          "kind": "miniplanes",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Uno inventa un sitio del barrio al que iría para descansar; la otra persona añade un lugar cercano que dé curiosidad. Elijan por cuál empezarían."
+        },
+        {
+          "id": "S01-14",
+          "kind": "miniplanes",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Tienen veinte minutos libres antes de que empiece una función. Cada quien propone un plan que no implique comprar nada."
+        },
+        {
+          "id": "S01-15",
+          "kind": "miniplanes",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Describan la tarde perfecta en una sola frase cada quien; vean si caben las dos en la misma tarde."
+        },
+        {
+          "id": "S01-16",
+          "kind": "miniplanes",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Abren un club de domingo para gente que no quiere madrugar. Una persona inventa la primera actividad y la otra una regla amable y divertida. Cambien de papel para una segunda idea."
+        },
+        {
+          "id": "S01-17",
+          "kind": "miniplanes",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Uno propone un plan bajo techo para un día de lluvia; la otra persona cambia un detalle para hacerlo suyo. ¿Harían el plan así?"
+        },
+        {
+          "id": "S01-18",
+          "kind": "miniplanes",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Una biblioteca presta objetos en vez de libros. Cada quien propone uno; elijan cuál se llevarían hoy."
+        },
+        {
+          "id": "S01-19",
+          "kind": "perspectivas",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué detalle de una conversación te hace sentir que la otra persona de verdad te escuchó?"
+        },
+        {
+          "id": "S01-20",
+          "kind": "perspectivas",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Cuál es una habilidad que disfrutas ver en alguien, aunque tú no la practiques?"
+        },
+        {
+          "id": "S01-21",
+          "kind": "perspectivas",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué plan común prefieres hacer lentamente, aunque a otras personas les guste terminarlo rápido?"
+        },
+        {
+          "id": "S01-22",
+          "kind": "perspectivas",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué pequeña cortesía agradecerías si acabas de llegar a un lugar donde no conoces a nadie?"
+        },
+        {
+          "id": "S01-23",
+          "kind": "perspectivas",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué habilidad sencilla te daría gusto aprender este año, aunque al principio te saliera regular?"
+        },
+        {
+          "id": "S01-24",
+          "kind": "perspectivas",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "De camino a casa te llega una invitación para mañana. ¿Qué detalle te ayuda a decir que sí sin sentir que lo decidiste de prisa?"
+        },
+        {
+          "id": "S01-25",
+          "kind": "matices",
+          "confidence": 3,
+          "minAge": 18,
+          "prompt": "Alguien te invita a un plan y tú necesitas pensarlo. ¿Qué frase te daría margen para responder después?"
+        },
+        {
+          "id": "S01-26",
+          "kind": "matices",
+          "confidence": 3,
+          "minAge": 18,
+          "prompt": "¿Qué diferencia hay para ti entre compartir silencio y quedarse sin conversación?"
+        },
+        {
+          "id": "S01-27",
+          "kind": "matices",
+          "confidence": 3,
+          "minAge": 18,
+          "prompt": "Si pudieras compartir una canción, una imagen o una película para explicar algo de tu gusto, ¿qué elegirías y qué detalle pedirías que notara la otra persona? No hace falta mostrarla."
+        },
+        {
+          "id": "S01-28",
+          "kind": "matices",
+          "confidence": 3,
+          "minAge": 18,
+          "prompt": "¿Qué detalle convierte una tarde cualquiera en un recuerdo que sí contarías?"
+        },
+        {
+          "id": "S01-29",
+          "kind": "matices",
+          "confidence": 3,
+          "minAge": 18,
+          "prompt": "¿Qué cosa pequeña te gustaría que alguien recordara de esta conversación? Puede ser una palabra, un gusto o una idea."
+        },
+        {
+          "id": "S01-30",
+          "kind": "matices",
+          "confidence": 3,
+          "minAge": 18,
+          "prompt": "¿Qué tipo de sorpresa disfrutas: la idea nueva, el detalle que recuerdan de ti o poder elegir entre dos opciones?"
+        },
+        {
+          "id": "R031",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué foto cotidiana, aunque saliera borrosa, te gustaría conservar dentro de diez años? Describe qué debería aparecer."
+        },
+        {
+          "id": "R032",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué talento de alguien cercano no se nota a primera vista? Menciona una ocasión en que lo viste."
+        },
+        {
+          "id": "R033",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Si alguien quisiera acompañarte en un pasatiempo por primera vez, ¿cómo le darías la bienvenida?"
+        },
+        {
+          "id": "R034",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué lugar de tu vida cotidiana conoces tan bien que podrías describirlo sin verlo? Comparte un detalle."
+        },
+        {
+          "id": "R035",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Cuándo cambiaste de opinión para bien sobre algo pequeño? ¿Qué te convenció?"
+        },
+        {
+          "id": "R036",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué frase tuya reconocería tu gente incluso si alguien más la dijera? Cuenta cuándo suele salir."
+        },
+        {
+          "id": "R037",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Si pudieras cambiar una sola cosa de una habitación para que dé ganas de quedarse a conversar, ¿qué cambiarías primero?"
+        },
+        {
+          "id": "R038",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué habilidad práctica aprendiste de alguien que no se proponía enseñarte? ¿Cómo la usas hoy?"
+        },
+        {
+          "id": "R039",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué actividad te gustaría probar una sola vez antes de decidir si quieres dedicarle más tiempo? ¿Qué te daría ganas de repetir?"
+        },
+        {
+          "id": "R040",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué objeto conoces desde hace años y todavía disfrutas tocar, mirar o usar? ¿Qué lo hace agradable?"
+        },
+        {
+          "id": "R041",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Recuerda una vez en que tuviste razón por el motivo equivocado. Cuenta solo la parte que te parezca graciosa."
+        },
+        {
+          "id": "R042",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué señal pequeña te indica que alguien se siente cómodo contigo? No hace falta mencionar nombres."
+        },
+        {
+          "id": "R043",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Imagina que tú de hace cinco años se asoma por una ventana a un día tuyo actual. ¿Qué detalle no se esperaría ver?"
+        },
+        {
+          "id": "R044",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué te ayuda a entrar en una conversación que ya empezó: escuchar primero o que te cuenten de qué hablaban? Explica cuándo."
+        },
+        {
+          "id": "R045",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué te gustaría enseñarle a alguien en una tarde? Describe el momento en que notarías que ya entendió."
+        },
+        {
+          "id": "R046",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué olor describirías a alguien que nunca lo ha sentido? Prueba primero sin nombrar la cosa que lo produce."
+        },
+        {
+          "id": "R047",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué tema creías aburrido hasta que alguien supo contártelo? ¿Qué hizo distinto?"
+        },
+        {
+          "id": "R048",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Si un amigo llega contento sin decir por qué, ¿prefieres preguntarle qué pasó o dejar que lo cuente? ¿Qué te haría cambiar de idea?"
+        },
+        {
+          "id": "R049",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué trasladarías de un lugar querido a tu casa de hoy: un sonido, un objeto o una costumbre?"
+        },
+        {
+          "id": "R050",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué clase de música, imagen o baile te daba igual antes y ahora disfrutas mirar o escuchar? ¿Qué detalle empezó a llamarte?"
+        },
+        {
+          "id": "R051",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué escena de un libro, canción o película te sorprendió porque se parecía a un momento tuyo? Comparte solo lo que quieras."
+        },
+        {
+          "id": "R052",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Si alguien llega a tu zona y pregunta dónde ver un buen atardecer, ¿qué le recomendarías y qué llevaría para pasar el rato?"
+        },
+        {
+          "id": "R053",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué logro pequeño celebras casi sin darte cuenta? Inventa una forma discreta de celebrarlo la próxima vez."
+        },
+        {
+          "id": "R054",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué costumbre de vacaciones querrías traer a un martes normal?"
+        },
+        {
+          "id": "R055",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Si pudieras guardar una idea de una conversación reciente, ¿cuál guardarías y por qué? Puedes decirla con tus palabras."
+        },
+        {
+          "id": "R056",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué actividad te animas a intentar en compañía aunque no la harías por tu cuenta? ¿Qué aporta la otra persona?"
+        },
+        {
+          "id": "R057",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué te sorprendió descubrir que disfrutabas hacer cuando nadie te estaba calificando?"
+        },
+        {
+          "id": "R058",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué actividad volviste a disfrutar después de hacerla de otra manera? Cuenta qué cambiaste."
+        },
+        {
+          "id": "R059",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué dos cualidades de personas que te caen bien combinarías para inventar un buen anfitrión? No hace falta nombrarlas."
+        },
+        {
+          "id": "R060",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "En una próxima reunión, ¿qué te gustaría que alguien te preguntara en lugar de «cómo te fue esta semana»?"
+        },
+        {
+          "id": "R091",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué lugar de tu colonia dibujarías para alguien que nunca ha estado ahí? Cuéntale qué detalle no podría faltar."
+        },
+        {
+          "id": "R092",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Si tu casa de infancia tuviera un sonido de fondo, ¿cuál sería? Cuenta una escena en la que se oía."
+        },
+        {
+          "id": "R093",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Elijan una fruta imaginaria. Cada quien inventa un título distinto para un cuadro donde esa fruta es la protagonista. Expliquen su título."
+        },
+        {
+          "id": "R094",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué gesto de bienvenida aprendiste en tu familia o con tus amigos? ¿Qué lo hacía especial?"
+        },
+        {
+          "id": "R096",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Imaginen una portada para un mapa con caminos para días de lluvia. Una persona elige el dibujo central y otra decide qué pequeño símbolo marcaría los sitios para secarse."
+        },
+        {
+          "id": "R097",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Quién te enseñó un juego sencillo? Cuenta una regla que esa persona explicaba a su manera."
+        },
+        {
+          "id": "R098",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Describe una canción por el momento del día en que te gustaría escucharla. La siguiente persona describe un momento distinto y propone su canción."
+        },
+        {
+          "id": "R101",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Cuenta una comida que alguien de tu familia o tu entorno preparaba siempre igual. ¿Reconocerías su versión sin verla?"
+        },
+        {
+          "id": "R102",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué te llama primero la atención al entrar a un lugar nuevo: el sonido, la luz o la distribución? Cuenta la última vez que lo notaste."
+        },
+        {
+          "id": "R104",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué te parece mejor señal de que algo está bien hecho: que casi no se note o que alguien pregunte cómo lo hicieron? Pon un ejemplo."
+        },
+        {
+          "id": "R105",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué tradición de una reunión conservarías aunque cambiaran el menú y el lugar? Describe cómo empieza."
+        },
+        {
+          "id": "R107",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué viste alguna vez en un libro, foto o película que luego quisiste buscar en la vida real? ¿Lo encontraste?"
+        },
+        {
+          "id": "R109",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué trabajo empieza a parecerte más difícil cuando ves a alguien hacerlo bien? Describe el detalle que cambió tu impresión."
+        },
+        {
+          "id": "R110",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Hay una palabra que en tu casa se usaba de forma distinta? Explica qué significaba sin decirla; luego cuéntales cuál era."
+        },
+        {
+          "id": "R111",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Una persona dice qué vería al abrir la ventana en su película ideal. Otra añade qué oiría, sin contradecir lo anterior."
+        },
+        {
+          "id": "R112",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué objeto sencillo te parece tan bien diseñado que cambiarías muy poco? Di una parte concreta que dejarías tal cual."
+        },
+        {
+          "id": "R113",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Cuenta una salida de tu infancia que recuerdes por el trayecto más que por el destino. ¿Qué veías por el camino?"
+        },
+        {
+          "id": "R114",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué prefieres aprender primero cuando empiezas algo: el truco que permite disfrutarlo o la técnica correcta? Cuenta cómo lo harías con una actividad que te interesa."
+        },
+        {
+          "id": "R116",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué encargo te dejaban hacer de pequeño que te hacía sentir importante? Cuenta cómo sabías que lo habías hecho bien."
+        },
+        {
+          "id": "R117",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué obra, canción o dibujo no te gustó al principio y después disfrutaste? Señala el detalle que te hizo volver."
+        },
+        {
+          "id": "R119",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Piensa en una habilidad de manos que alguien de tu entorno haga con facilidad. Describe el instante exacto en que parece más difícil y di qué le preguntarías si te enseñara."
+        },
+        {
+          "id": "R120",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué convierte una compra corriente en una buena compra para ti: usarla mucho, cuidarla con gusto u ofrecerle un uso nuevo? Sustenta tu elección con un ejemplo."
+        },
+        {
+          "id": "R121",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué tema podrías seguir platicando aunque ya hubieras terminado de comer? Empieza con una pregunta que te gustaría que te hicieran sobre él."
+        },
+        {
+          "id": "R124",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Cuando estás por concentrarte en una tarea, ¿qué prefieres que sepan los demás antes de interrumpirte? Describe una manera amable de avisar."
+        },
+        {
+          "id": "R125",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué actividad practicas o te interesa y sabes explicar en menos de un minuto? ¿Qué primer intento recomendarías a alguien de esta mesa?"
+        },
+        {
+          "id": "R128",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Cuenta una vez que saliste a hacer una sola cosa y regresaste contento por algo que no estaba en el plan."
+        },
+        {
+          "id": "R130",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué disfruta alguien cercano a ti que tú empezaste a notar por estar con esa persona? Da un detalle que antes pasaba inadvertido."
+        },
+        {
+          "id": "R131",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Cuenta un encargo sencillo que entendiste al revés y que hoy te da risa. ¿Qué palabra o gesto habría aclarado todo?"
+        },
+        {
+          "id": "R134",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué sabes que estás a punto de disfrutar por un detalle que ocurre antes? Puede ser un sonido, un olor o una frase."
+        },
+        {
+          "id": "R136",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué te gustaría intentar aunque nunca pudieras medir si lo haces bien? Describe el material, lugar o compañía que te animaría a empezar."
+        },
+        {
+          "id": "R137",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Imagina que alguien te acompaña durante un sábado cualquiera. ¿Qué costumbre tuya detectaría antes de que se la contaras?"
+        },
+        {
+          "id": "R139",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué situación cotidiana te gusta resolver hablando con alguien y cuál prefieres resolver primero a solas? Pon un ejemplo de cada una."
+        },
+        {
+          "id": "R140",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué empezó como una curiosidad de cinco minutos y terminó siendo algo que repites? Cuenta qué te hizo probar una segunda vez."
+        },
+        {
+          "id": "R142",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Cuenta un momento en que te incluyeron en algo con un gesto sencillo. ¿Qué hizo la persona que te hizo sentir en confianza?"
+        },
+        {
+          "id": "R143",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué cosa ajena a tus gustos sí disfrutas con la compañía adecuada? Cuenta quién te la presentó o cómo sería esa compañía."
+        },
+        {
+          "id": "R144",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Por turnos, recomienden algo breve que el otro pueda disfrutar esta semana sin comprar nada. Expliquen qué parte creen que le gustaría."
+        },
+        {
+          "id": "R146",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Describe un detalle que alguien recordó de ti y que no esperabas que recordara. ¿Qué te hizo notar que te había escuchado?"
+        },
+        {
+          "id": "R149",
+          "kind": "gustos",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué prefieres para conocer a alguien: compartir una actividad que ambos dominan o probar una nueva para los dos? Propón una actividad y explica tu elección."
+        },
+        {
+          "id": "R150",
+          "kind": "gustos",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué sabes hacer hoy mejor gracias a que alguien tuvo paciencia contigo? Describe una cosa concreta que esa persona hacía, como dejarte intentar otra vez."
+        },
+        {
+          "id": "R181",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué imagen, canción o escena te hizo mirar algo cotidiano de otra manera? Cuenta el detalle que recuerdas."
+        },
+        {
+          "id": "R182",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué actividad creativa te gustaría probar sin tener que hacerlo bien? ¿Qué te atrae de ella?"
+        },
+        {
+          "id": "R183",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué lugar común te parece hermoso a cierta hora del día? Describe la luz o el sonido que cambia."
+        },
+        {
+          "id": "R184",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué sueño pequeño te gustaría hacer posible durante el próximo año? Comparte solo el primer paso."
+        },
+        {
+          "id": "R185",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué recuerdo alegre se te aparece al escuchar una palabra corriente? Di la palabra y una escena, si te apetece."
+        },
+        {
+          "id": "R186",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué detalle de una obra, canción o película te gusta aunque nadie más parezca notarlo? No necesitas saber su nombre."
+        },
+        {
+          "id": "R187",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué idea tuya cambió al escuchar la perspectiva de otra persona? Puede ser sobre algo tan sencillo como un plan."
+        },
+        {
+          "id": "R188",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué cualidad esperas conservar de ti cuando cambien tus rutinas? Cuenta cómo se nota hoy."
+        },
+        {
+          "id": "R189",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué conversación te dejó una pregunta interesante, aunque no llegaras a una respuesta?"
+        },
+        {
+          "id": "R190",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué cosa te gustaría aprender de alguien de otra generación? ¿Qué le preguntarías primero?"
+        },
+        {
+          "id": "R191",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué costumbre de un lugar que conoces te gustaría llevar a otro? Explica qué ambiente crearía."
+        },
+        {
+          "id": "R192",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué gesto sencillo te hace sentir bienvenido en una reunión? Cuéntales cómo lo harías tú."
+        },
+        {
+          "id": "R193",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué fotografía de una tarde cualquiera pondrías en una exposición sobre momentos felices? Descríbela."
+        },
+        {
+          "id": "R194",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué te gustaría que una persona entendiera de un pasatiempo que disfrutas, más allá de sus reglas?"
+        },
+        {
+          "id": "R195",
+          "kind": "perspectivas",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué idea sobre tu futuro te entusiasma hoy, aunque aún no sepas cómo llevarla a cabo? Puedes hablar de algo pequeño."
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Nuestro pequeño equipo",
+      "category": "parejas",
+      "minAge": 13,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "minutes": 6,
+      "roundSeconds": 60,
+      "rounds": 6,
+      "available": true,
+      "version": "1.6.1-candidate",
+      "intro": "Complicidad en parejas mediante planes diminutos, predicciones juguetonas y recuerdos que quieran compartir.",
+      "rules": [
+        "La persona del turno adivina una de las dos preferencias de su pareja antes de escucharla, si la tarjeta propone opciones.",
+        "Si no hay opciones, construyan una idea por turnos; nadie lleva marcador.",
+        "Alternen el teléfono. Al terminar las rondas acordadas, cada persona puede elegir su momento favorito.",
+        "Pueden elegir de cuatro a ocho rondas, nunca menos que el número de participantes. Pasar no penaliza. Pueden pausar, retomar o terminar en cualquier ronda.",
+        "Para volver a jugar, pulsa Otra partida. Se prepara un mazo nuevo; no se guardan respuestas."
+      ],
+      "closing": "Cierren con un plan pequeño que a ambos les dé gusto. Inventarlo también cuenta.",
+      "cards": [
+        {
+          "id": "S02-01",
+          "kind": "adivina",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Antes de que responda tu pareja, adivina: en un paseo con lluvia ligera, ¿querría seguir caminando o buscar dónde sentarse? Luego pídele que te diga por qué."
+        },
+        {
+          "id": "S02-02",
+          "kind": "adivina",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Adivina qué preferiría tu pareja para un descanso inesperado: una banca con vista o un lugar donde ver pasar gente. Después que te diga su elección."
+        },
+        {
+          "id": "S02-03",
+          "kind": "adivina",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Tu pareja tiene una hora solo para sí. Adivina qué preferiría: retomar algo que dejó a medias o empezar algo por pura curiosidad. Pregúntale qué escogería."
+        },
+        {
+          "id": "S02-04",
+          "kind": "adivina",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Si tu pareja pudiera aprender gratis una de dos cosas, ¿elegiría hacer volar una cometa o dibujar un mapa de su barrio? Adivina primero y escuchen su razón."
+        },
+        {
+          "id": "S02-05",
+          "kind": "adivina",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Para una visita a un barrio nuevo, ¿tu pareja preferiría una recomendación de algo rico o de un rincón tranquilo? Adivina y deja que te diga su elección."
+        },
+        {
+          "id": "S02-06",
+          "kind": "adivina",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Tu pareja encuentra dos recuerdos de viaje: una postal mal dibujada y una ficha de un juego desconocido. ¿Cuál conservaría? Luego compruébenlo."
+        },
+        {
+          "id": "S02-07",
+          "kind": "dupla",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Son dos astronautas con guantes enormes. Inventen un saludo y pruébenlo sentados."
+        },
+        {
+          "id": "S02-08",
+          "kind": "dupla",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Uno nombra un objeto corriente. La otra persona inventa un uso inesperado para un día de prisa. Cambien de papel y voten cuál probarían de verdad."
+        },
+        {
+          "id": "S02-09",
+          "kind": "dupla",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Uno propone un servicio imposible para un puesto de feria, como envolver nubes. La otra persona hace de primer cliente y pide algo concreto. Respondan con una sola frase cada quien."
+        },
+        {
+          "id": "S02-10",
+          "kind": "dupla",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Uno anuncia en voz baja que el tren se detuvo por una razón ridícula. La otra persona, como pasajera, inventa en una frase qué hará durante la espera."
+        },
+        {
+          "id": "S02-11",
+          "kind": "dupla",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Uno elige una frase para el reverso de una postal ficticia y el otro describe lo que se ve al frente."
+        },
+        {
+          "id": "S02-12",
+          "kind": "dupla",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Cada quien elige un objeto que metería en una caja para mejorar un día pesado. Comparen cuál usarían primero."
+        },
+        {
+          "id": "S02-13",
+          "kind": "rituales",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Si tuvieran un ritual de diez minutos para marcar el fin de semana, ¿qué haría cada quien?"
+        },
+        {
+          "id": "S02-14",
+          "kind": "rituales",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Piensen en su trayecto habitual a casa. Cada quien cambia un detalle para volverlo un pequeño paseo. Elijan cuál probarían con diez minutos de sobra."
+        },
+        {
+          "id": "S02-15",
+          "kind": "rituales",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Inventen un desayuno que puedan preparar con tres ingredientes. Uno elige dos; la otra persona agrega el tercero y explica cómo lo serviría."
+        },
+        {
+          "id": "S02-16",
+          "kind": "rituales",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Tienen una tarde libre sin aviso. Cada quien propone una cosa que sí le daría energía. Elijan las dos ideas que cabrían sin prisas."
+        },
+        {
+          "id": "S02-17",
+          "kind": "rituales",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Elijan una actividad de sobremesa que ambos podrían disfrutar sin pantalla."
+        },
+        {
+          "id": "S02-18",
+          "kind": "rituales",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué ritual pequeño anunciaría «hoy ya no hay pendientes»? Cada quien propone un gesto o una frase y elijan cuál les gustaría probar."
+        },
+        {
+          "id": "S02-19",
+          "kind": "aprecio",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Nombra una tarea que se vuelva más fácil porque tu pareja la hace a su manera. ¿Qué hace distinto?"
+        },
+        {
+          "id": "S02-20",
+          "kind": "aprecio",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué gesto cotidiano de tu pareja te hace pensar «eso fue muy suyo» de una manera bonita?"
+        },
+        {
+          "id": "S02-21",
+          "kind": "aprecio",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué cosa relativamente aburrida se vuelve mejor cuando la hacen juntos?"
+        },
+        {
+          "id": "S02-22",
+          "kind": "aprecio",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Cuándo te divierte improvisar más con tu pareja: al cocinar con lo que hay o al cambiar de rumbo durante un paseo? Cuenten qué haría gracia."
+        },
+        {
+          "id": "S02-23",
+          "kind": "aprecio",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Hay algo que alguna vez quisieron hacer juntos y todavía les da curiosidad? Redúzcanlo a un primer paso que tomaría menos de una hora."
+        },
+        {
+          "id": "S02-24",
+          "kind": "aprecio",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Describan una hazaña cotidiana que merecería un diploma absurdo para su equipo."
+        },
+        {
+          "id": "S02-25",
+          "kind": "cuidado",
+          "confidence": 3,
+          "minAge": 18,
+          "prompt": "Cuando los dos están cansados, ¿qué ayuda pequeña agradecería cada quien?"
+        },
+        {
+          "id": "S02-26",
+          "kind": "cuidado",
+          "confidence": 3,
+          "minAge": 18,
+          "prompt": "Si tu pareja necesita una tarde para sí, ¿qué detalle haría más fácil respetar esa pausa?"
+        },
+        {
+          "id": "S02-27",
+          "kind": "cuidado",
+          "confidence": 3,
+          "minAge": 18,
+          "prompt": "¿Qué frase amable podría ayudar a decir «me gusta la idea, pero hoy prefiero algo más sencillo»?"
+        },
+        {
+          "id": "S02-28",
+          "kind": "cuidado",
+          "confidence": 3,
+          "minAge": 18,
+          "prompt": "Inventen una palabra clave para cambiar un plan sin que nadie tenga que defender su decisión."
+        },
+        {
+          "id": "S02-29",
+          "kind": "cuidado",
+          "confidence": 3,
+          "minAge": 18,
+          "prompt": "Si tuvieran que proteger cinco minutos tranquilos de un día lleno, ¿en qué momento los pondrían?"
+        },
+        {
+          "id": "S02-30",
+          "kind": "cuidado",
+          "confidence": 3,
+          "minAge": 18,
+          "prompt": "¿Qué actividad les gusta hacer en paralelo, cada quien a su ritmo, sin dejar de sentirse juntos?"
+        },
+        {
+          "id": "R122",
+          "kind": "dupla",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Cuál es una diferencia entre ustedes que resulta útil cuando preparan algo juntos? Cuenten una ocasión ligera en la que les vino bien."
+        },
+        {
+          "id": "R127",
+          "kind": "dupla",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Cuando hacen planes juntos, ¿qué detalle agradeces que se decida con anticipación y cuál prefieres dejar abierto? Díganse uno de cada tipo."
+        },
+        {
+          "id": "R133",
+          "kind": "dupla",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Digan una cosa pequeña que la otra persona hace con cuidado. Describan cuándo fue la última vez que lo notaron, sin convertirlo en un consejo."
+        },
+        {
+          "id": "R145",
+          "kind": "dupla",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Cada quien cuenta qué tipo de pregunta le ayuda a hablar cuando llega cansado. Den un ejemplo que realmente les gustaría escuchar."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "¿Lo cuentas o lo inventas?",
+      "category": "reto",
+      "minAge": 6,
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "minutes": 6,
+      "roundSeconds": 60,
+      "rounds": 6,
+      "available": true,
+      "version": "1.6.1-candidate",
+      "intro": "Verdad o reto de mesa: recuerdos ligeros y pequeñas improvisaciones que nunca obligan a actuar.",
+      "rules": [
+        "En cada turno, la persona activa elige Verdad o Reto para revelar una tarjeta de ese tipo. También puede pulsar Pasar sin elegir ni responder.",
+        "Los retos se hacen sentados y en voz normal. Pueden describirlos o usar la alternativa, y nadie verifica qué tan personal fue una verdad.",
+        "Pasen el dispositivo en un sentido y terminen cuando todos hayan tenido turno o decidan parar.",
+        "Pueden elegir de cuatro a ocho rondas, nunca menos que el número de participantes. Pasar no penaliza. Pueden pausar, retomar o terminar en cualquier ronda.",
+        "Para volver a jugar, pulsa Otra partida. Se prepara un mazo nuevo; no se guardan respuestas."
+      ],
+      "closing": "Elijan, si quieren, el nombre más gracioso que inventaron. No hay castigos.",
+      "cards": [
+        {
+          "id": "S03-01",
+          "kind": "verdad",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Qué cosa que usas a menudo creías que no ibas a necesitar? Cuenta cuándo cambiaste de opinión."
+        },
+        {
+          "id": "S03-02",
+          "kind": "verdad",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Qué palabra común te hace gracia y en qué conversación normal la usarías?"
+        },
+        {
+          "id": "S03-03",
+          "kind": "verdad",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Qué cosa pierdes en casa más seguido y dónde termina apareciendo?"
+        },
+        {
+          "id": "S03-04",
+          "kind": "verdad",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Qué detalle de un día de paseo te gusta más: salir, llegar o encontrar algo inesperado?"
+        },
+        {
+          "id": "S03-05",
+          "kind": "verdad",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Qué lugar de tu barrio mostrarías primero a alguien que acaba de llegar?"
+        },
+        {
+          "id": "S03-06",
+          "kind": "verdad",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Qué aprendiste a hacer más rápido después de equivocarte de la manera más obvia? Puedes contar un ejemplo mínimo."
+        },
+        {
+          "id": "S03-07",
+          "kind": "reto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Nombra a un grupo musical de tres cucharas. La mesa inventa el título de su primer sencillo."
+        },
+        {
+          "id": "S03-08",
+          "kind": "reto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Describe un pingüino sin usar las palabras «frío», «ave» o «negro»."
+        },
+        {
+          "id": "S03-09",
+          "kind": "reto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Inventa el título de una película sobre una servilleta que vuelve sola. La persona de al lado propone qué pasa en la última escena."
+        },
+        {
+          "id": "S03-10",
+          "kind": "reto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Habla una sola frase como si fueras el encargado de anunciar la salida del último tren para la luna, sin alzar la voz."
+        },
+        {
+          "id": "S03-11",
+          "kind": "reto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Estás en la entrada de un cine donde nadie quiere que le cuenten el final. Inventa un aviso amable; la mesa le añade un remate."
+        },
+        {
+          "id": "S03-12",
+          "kind": "reto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Da una noticia urgente sobre una mosca que por fin salió: ¿qué detalle absurdo la haría noticia? La mesa elige el titular."
+        },
+        {
+          "id": "S03-13",
+          "kind": "reto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "La sopa imaginaria llegó demasiado picante. Inventa una excusa graciosa que diría el cocinero.",
+          "alternative": "Si te atoras, completa «la sopa no sabía a sopa porque…» con una palabra."
+        },
+        {
+          "id": "S03-14",
+          "kind": "reto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Desafía a la mesa a adivinar un lugar a partir de tres sonidos que describas, sin imitarlos."
+        },
+        {
+          "id": "S03-15",
+          "kind": "reto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Inventa una función para una cuchara cuadrada y véndela como anuncio de cinco palabras."
+        },
+        {
+          "id": "S03-16",
+          "kind": "reto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Da una orden muy literal a un robot que guarda calcetines. Otra persona dice cómo podría malinterpretarla; entre ambos arreglen la orden."
+        },
+        {
+          "id": "S03-17",
+          "kind": "reto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Inventa un parte del clima para una maleta que llegó al lugar equivocado. Otra persona propone a dónde mandarla."
+        },
+        {
+          "id": "S03-18",
+          "kind": "reto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una pelota imaginaria cae de una mesa. Narra su trayecto en una frase como final de campeonato, en voz normal."
+        },
+        {
+          "id": "S03-19",
+          "kind": "verdad",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Qué cosa común creías de otra manera cuando eras más pequeño?"
+        },
+        {
+          "id": "S03-20",
+          "kind": "verdad",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Qué sonido cotidiano quitarías durante una hora si existiera esa opción?"
+        },
+        {
+          "id": "S03-21",
+          "kind": "verdad",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Cuál ha sido tu sorpresa favorita al probar un pasatiempo o juego?"
+        },
+        {
+          "id": "S03-22",
+          "kind": "verdad",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué consejo amable le darías a quien está aprendiendo algo que tú también estás aprendiendo?"
+        },
+        {
+          "id": "S03-23",
+          "kind": "verdad",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Qué objeto doméstico te gusta más de lo que parece razonable?"
+        },
+        {
+          "id": "S03-24",
+          "kind": "verdad",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Para qué actividad te gustaría tener una herramienta especializada, aunque no te haga falta?"
+        },
+        {
+          "id": "S03-25",
+          "kind": "reto",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "Arma un minidiscurso solemne para despedir una tostada imaginaria que ganó un torneo."
+        },
+        {
+          "id": "S03-26",
+          "kind": "reto",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "Inventa la sinopsis de una telenovela en la que dos vecinos discuten por una única nube."
+        },
+        {
+          "id": "S03-27",
+          "kind": "reto",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "Explica para qué sirve una moneda de un país inventado sin decir su nombre. Deja que la mesa adivine qué se puede pagar con ella."
+        },
+        {
+          "id": "S03-28",
+          "kind": "reto",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "Describe con dos pistas una figura que harías con las manos, sin moverlas. La mesa tiene un intento para adivinarla."
+        },
+        {
+          "id": "S03-29",
+          "kind": "reto",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "En una frase, convence a un dragón ficticio de que se cambie a una casa pequeña."
+        },
+        {
+          "id": "S03-30",
+          "kind": "reto",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "Describe el menú de un restaurante para fantasmas sin mencionar comida ni bebidas."
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Ese papel te queda",
+      "category": "grupo",
+      "minAge": 6,
+      "minPlayers": 3,
+      "maxPlayers": 8,
+      "minutes": 6,
+      "roundSeconds": 60,
+      "rounds": 6,
+      "available": true,
+      "version": "1.6.1-candidate",
+      "intro": "¿Quién es más probable? La mesa reparte papeles ficticios, siempre en positivo y con derecho a elegir un personaje inventado.",
+      "rules": [
+        "Lean un papel por turno. Pueden proponer a alguien que quiera jugar, a sí mismos o al personaje ficticio «Agente Nube».",
+        "Se admiten varias candidaturas y se puede explicar la elección con una cualidad positiva. No apunten a nadie ni voten sobre defectos.",
+        "Rota quien lee hasta terminar las rondas acordadas. No se registran votos ni ganadores.",
+        "Pueden elegir de cuatro a ocho rondas, nunca menos que el número de participantes. Pasar no penaliza. Pueden pausar, retomar o terminar en cualquier ronda.",
+        "Para volver a jugar, pulsa Otra partida. Se prepara un mazo nuevo; no se guardan respuestas."
+      ],
+      "closing": "El grupo bautiza al equipo ficticio que acaban de armar.",
+      "cards": [
+        {
+          "id": "S04-01",
+          "kind": "talentos",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Quién sería más probable que encontrara una sombra agradable antes de que el resto saque el mapa?"
+        },
+        {
+          "id": "S04-02",
+          "kind": "talentos",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Quién lograría explicar cómo doblar un avión de papel sin tocar el papel?"
+        },
+        {
+          "id": "S04-03",
+          "kind": "talentos",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una parte de la mesa conoce el juego y la otra no. ¿Quién se ofrecería a explicar una regla para que todos se animen? Inventen esa regla fácil."
+        },
+        {
+          "id": "S04-04",
+          "kind": "talentos",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Quién acompañaría a una criatura tímida a su primer día de trabajo en una estación lunar?"
+        },
+        {
+          "id": "S04-05",
+          "kind": "talentos",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Van a contar una historia entre cinco y todos quieren empezar. ¿Quién organizaría los turnos? Digan cómo le daría entrada a la última persona."
+        },
+        {
+          "id": "S04-06",
+          "kind": "talentos",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "El parque estrenó un jardín y nadie sabe por dónde empezar. ¿Quién inventaría nombres fáciles para sus tres caminos? Propongan el nombre de uno."
+        },
+        {
+          "id": "S04-07",
+          "kind": "mision",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "En un barco de almohadas, ¿quién del grupo detectaría primero una tormenta de cojines? ¿Cómo avisaría?"
+        },
+        {
+          "id": "S04-08",
+          "kind": "mision",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Si el equipo abre un museo de nubes, ¿quién se encargaría de poner nombres a las piezas?"
+        },
+        {
+          "id": "S04-09",
+          "kind": "mision",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Quién dirigiría la mudanza de una biblioteca de un castillo a otro sin perder un solo separador?"
+        },
+        {
+          "id": "S04-10",
+          "kind": "mision",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Quién descubriría para qué sirve un botón oculto en una casa de muñecas?"
+        },
+        {
+          "id": "S04-11",
+          "kind": "mision",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Quién sería el mejor guía para un grupo de turistas que sólo tiene curiosidad por los techos?"
+        },
+        {
+          "id": "S04-12",
+          "kind": "mision",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Qué persona redactaría la primera regla de una casa compartida por ardillas? Propongan una regla sencilla que todas puedan seguir."
+        },
+        {
+          "id": "S04-13",
+          "kind": "reparto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Hay que preparar una mochila para un viaje sorpresa. ¿Quién elegiría las tres cosas más útiles? Digan cuáles."
+        },
+        {
+          "id": "S04-14",
+          "kind": "reparto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una jirafa quiere aprender a patinar sin asustarse. ¿Quién sería buen entrenador y qué ejercicio sencillo le enseñaría primero? Descríbanlo desde su lugar."
+        },
+        {
+          "id": "S04-15",
+          "kind": "reparto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "El reloj del equipo se detuvo antes de una cita. ¿Quién encontraría otra forma de saber si es hora de salir?"
+        },
+        {
+          "id": "S04-16",
+          "kind": "reparto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Quién organizaría un concurso en que lo importante sea animar al último participante?"
+        },
+        {
+          "id": "S04-17",
+          "kind": "reparto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Dos ranas reclaman el mismo charco. ¿Quién arbitraría y qué trato propondría para que ninguna se quede seca?"
+        },
+        {
+          "id": "S04-18",
+          "kind": "reparto",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "¿Quién lograría recomendar un libro a un gato que nunca se queda quieto?"
+        },
+        {
+          "id": "S04-19",
+          "kind": "trayectorias",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Quién se inventaría una forma creativa de aprovechar una hora perdida en una terminal?"
+        },
+        {
+          "id": "S04-20",
+          "kind": "trayectorias",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Quién convertiría un recorrido aburrido en un paseo con tres pequeños descubrimientos?"
+        },
+        {
+          "id": "S04-21",
+          "kind": "trayectorias",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Quién encontraría primero un uso útil para una bolsa llena de botones sueltos?"
+        },
+        {
+          "id": "S04-22",
+          "kind": "trayectorias",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Quién explicaría con calma un juego a la persona que llegó a media ronda?"
+        },
+        {
+          "id": "S04-23",
+          "kind": "trayectorias",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "El equipo decoró la entrada equivocada para una fiesta imaginaria. ¿Quién aprovecharía lo hecho? Den una idea, sin culpar a nadie."
+        },
+        {
+          "id": "S04-24",
+          "kind": "trayectorias",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "¿Quién notaría que una persona todavía no tuvo la oportunidad de compartir su idea?"
+        },
+        {
+          "id": "S04-25",
+          "kind": "prestigio",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "Elijan a quien merece el premio por dar segundas oportunidades. Entréguenselo con una frase amable."
+        },
+        {
+          "id": "S04-26",
+          "kind": "prestigio",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "Una persona te ahorró un esfuerzo pequeño y no saldrá en las noticias. ¿Quién escribiría un titular para celebrar esa ayuda? Inventen uno sin decir nombres."
+        },
+        {
+          "id": "S04-27",
+          "kind": "prestigio",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "¿Quién sabría darle un final gracioso a una historia que se quedó sin argumento?"
+        },
+        {
+          "id": "S04-28",
+          "kind": "prestigio",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "Tienen una tarde libre en una ciudad nueva. ¿Quién decidiría qué reservar y qué dejar para improvisar? Propongan una cosa de cada tipo."
+        },
+        {
+          "id": "S04-29",
+          "kind": "prestigio",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "El grupo usó un refugio en una excursión imaginaria. ¿Quién propondría una mejora sencilla para que los próximos visitantes se orienten? Inventen una que no cueste dinero."
+        },
+        {
+          "id": "S04-30",
+          "kind": "prestigio",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "El periódico del grupo sólo publica buenas preguntas. ¿Quién sería su editor y qué pregunta pondría en portada?"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Elige tu absurdo",
+      "category": "dilemas",
+      "minAge": 6,
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "minutes": 6,
+      "roundSeconds": 60,
+      "rounds": 6,
+      "available": true,
+      "version": "1.6.2-candidate",
+      "intro": "Dos opciones igual de improbables. Los argumentos breves importan más que ponerse de acuerdo.",
+      "rules": [
+        "La persona del turno lee las opciones y elige A o B, si quiere. Las demás eligen en silencio y revelan sólo si les apetece.",
+        "Una persona de cada lado puede dar una razón breve. La opción de cambiar de opinión siempre queda abierta.",
+        "Pasen el teléfono hasta terminar las rondas acordadas. No hace falta contar votos.",
+        "Pueden elegir de cuatro a ocho rondas, nunca menos que el número de participantes. Pasar no penaliza. Pueden pausar, retomar o terminar en cualquier ronda.",
+        "Para volver a jugar, pulsa Otra partida. Se prepara un mazo nuevo; no se guardan respuestas."
+      ],
+      "closing": "¿Cuál de los dilemas merecería convertirse en dibujo animado? Cierren con una escena de un solo renglón.",
+      "cards": [
+        {
+          "id": "S05-01",
+          "kind": "inventos",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: una mochila que siempre sabe dónde dejaste un lápiz. B: un lápiz que te indica cómo llegar a tu mochila. ¿Cuál eliges y por qué?"
+        },
+        {
+          "id": "S05-02",
+          "kind": "inventos",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: una bicicleta que avanza si le cuentas un chiste. B: una que avanza si cantas. ¿Cuál usarías para llegar aquí y por qué?"
+        },
+        {
+          "id": "S05-03",
+          "kind": "inventos",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: una cámara que muestra lo que olió el perro durante el día. B: una que muestra lo que vio el gato desde lugares altos. ¿Cuál querrías para mirar el parque y por qué?"
+        },
+        {
+          "id": "S05-04",
+          "kind": "inventos",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: un vaso que enfría cualquier bebida al instante. B: una cuchara que calienta cada bocado justo antes de probarlo. ¿Qué invento preferirías y por qué?"
+        },
+        {
+          "id": "S05-05",
+          "kind": "inventos",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: un reloj que suelta una uva cada hora. B: uno que anuncia cada hora con un animal distinto. ¿Cuál pondrías en casa y por qué?"
+        },
+        {
+          "id": "S05-06",
+          "kind": "inventos",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: unos zapatos que siempre te guían de regreso a casa. B: un abrigo que te señala el lugar soleado más cercano. ¿Qué llevarías de paseo y por qué?"
+        },
+        {
+          "id": "S05-07",
+          "kind": "lugares",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Tienes que vivir ahí un mes. A: en una casa que levita a un metro del suelo. B: en una casa que nunca deja de avanzar, pero va a paso de tortuga. ¿Cuál eliges y por qué?"
+        },
+        {
+          "id": "S05-08",
+          "kind": "lugares",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: una biblioteca en una piscina vacía donde los libros se piden desde el trampolín. B: una torre donde cada piso guarda libros de un solo año. ¿Cuál visitarías primero y por qué?"
+        },
+        {
+          "id": "S05-09",
+          "kind": "lugares",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: un parque donde los puentes cuentan chistes. B: un parque donde las estatuas guardan acertijos. ¿Qué parque visitarías primero y por qué?"
+        },
+        {
+          "id": "S05-10",
+          "kind": "lugares",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: un restaurante para viajeros del futuro. B: una cafetería para exploradores del fondo del mar. ¿Para cuál diseñarías el letrero y por qué?"
+        },
+        {
+          "id": "S05-11",
+          "kind": "lugares",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: un barrio que cambia de nombre con cada luna llena. B: uno donde cada calle se llama como el sonido que más se oye allí. ¿De cuál dibujarías un mapa y por qué?"
+        },
+        {
+          "id": "S05-12",
+          "kind": "lugares",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: una banca tan alta que las nubes pasan a la altura de tus zapatos. B: una puerta que, al abrirse, deja entrar olor a mar. ¿Dónde pasarías diez minutos y por qué?"
+        },
+        {
+          "id": "S05-13",
+          "kind": "superpoderes",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: conversar con las ollas mientras hierven. B: preguntarle al horno qué soñó anoche. ¿Cuál eliges y por qué?"
+        },
+        {
+          "id": "S05-14",
+          "kind": "superpoderes",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: plegar cualquier mapa sin equivocarte. B: encontrar la pareja de cualquier calcetín perdido. ¿Qué poder conservarías y por qué?"
+        },
+        {
+          "id": "S05-15",
+          "kind": "superpoderes",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: decirle una palabra a cualquier planta y que la entienda. B: escuchar una sola palabra de cualquier pájaro cada mañana. ¿Qué preferirías y por qué?"
+        },
+        {
+          "id": "S05-16",
+          "kind": "superpoderes",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: llevar tu sombra doblada para tener dónde sentarte. B: guardar una nube en el bolsillo para tener sombra. ¿Cuál te serviría más y por qué?"
+        },
+        {
+          "id": "S05-17",
+          "kind": "superpoderes",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: despegar cualquier etiqueta sin romperla. B: abrir cualquier envoltura sin hacer ruido, con alguien durmiendo al lado. ¿Qué habilidad elegirías y por qué?"
+        },
+        {
+          "id": "S05-18",
+          "kind": "superpoderes",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "A: dejar huellas de hojas que el viento borra en un minuto. B: dejar estrellas que brillan en el camino toda la noche. ¿Qué huellas preferirías dejar y por qué?"
+        },
+        {
+          "id": "S05-19",
+          "kind": "convivencia",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "A: un elevador donde cada persona elige la música por turno. B: un elevador donde no se repite canción en todo el año. ¿Qué regla preferirías y por qué?"
+        },
+        {
+          "id": "S05-20",
+          "kind": "convivencia",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "A: empezar cada reunión con una pregunta sorpresa. B: cerrarla con una historia sorpresa. ¿Qué costumbre adoptarían como grupo y por qué?"
+        },
+        {
+          "id": "S05-21",
+          "kind": "convivencia",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "A: en una fila puedes avanzar un puesto si la persona de delante lo acepta a cambio de una recomendación de cine. B: en otra fila siempre se respeta el orden. ¿Qué regla te parece más justa y por qué?"
+        },
+        {
+          "id": "S05-22",
+          "kind": "convivencia",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "A: poner en cada banca una placa con una idea que nadie usó. B: poner en cada árbol una placa con un chiste que nadie entendió. ¿Qué proyecto defenderías y por qué?"
+        },
+        {
+          "id": "S05-23",
+          "kind": "convivencia",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "A: un concurso de cocina donde solo evalúan el nombre del plato. B: uno donde solo evalúan qué tan bonita quedó la lista de ingredientes. ¿En cuál competirías y por qué?"
+        },
+        {
+          "id": "S05-24",
+          "kind": "convivencia",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "A: caminar con un mapa que marca solo los lugares tranquilos. B: caminar con uno que marca solo los buenos lugares para conversar. ¿Cuál llevarías y por qué?"
+        },
+        {
+          "id": "S05-25",
+          "kind": "negociacion",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "A: un periódico que adivina los problemas de mañana. B: uno que celebra soluciones de hoy. ¿Cuál comprarías? Defiéndelo en una frase."
+        },
+        {
+          "id": "S05-26",
+          "kind": "negociacion",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "A: una máquina que recupera un sueño que olvidaste. B: una que inventa el final para un sueño de otra persona. ¿Cuál presentarías en la feria y por qué?"
+        },
+        {
+          "id": "S05-27",
+          "kind": "negociacion",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "A: una plaza para celebrar los intentos que salieron mal. B: una plaza para exhibir ideas que nadie se atreve a probar. ¿Cuál defenderías ante tu vecindario y por qué?"
+        },
+        {
+          "id": "S05-28",
+          "kind": "negociacion",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "A: un museo cambia su pieza principal de sorpresa cada semana. B: conserva la que eligió el público hasta que otra gane la votación. ¿A cuál volverías y por qué?"
+        },
+        {
+          "id": "S05-29",
+          "kind": "negociacion",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "A: solo puedes contar un cuento excelente una vez. B: puedes contarlo cien veces, pero cambia un detalle cada vez. ¿Qué regla elegirías para una tradición y por qué?"
+        },
+        {
+          "id": "S05-30",
+          "kind": "negociacion",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "A: abrir un refugio donde los objetos perdidos queden en adopción. B: un festival donde el público invente los títulos de todas las canciones. ¿Cuál daría mejores historias seis meses después y por qué?"
+        },
+        {
+          "id": "R061",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Elige: recuperar los últimos diez minutos de una tarde agradable o añadir diez a un descanso. Di qué harías con ellos y por qué."
+        },
+        {
+          "id": "R062",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Para aprender algo nuevo, ¿prefieres un ejemplo muy claro o un error propio fácil de corregir? ¿En qué situación cambiarías de idea?"
+        },
+        {
+          "id": "R063",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Para una tarde juntos, ¿armar el plan con anticipación o decidir una parte sobre la marcha? Elige y explica qué condición pondrías."
+        },
+        {
+          "id": "R064",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Prefieres que te muestren tu lugar favorito desde otra mirada o descubrir uno nuevo con alguien que ya lo conoce? ¿Por qué?"
+        },
+        {
+          "id": "R065",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Tienes una hora extra: ¿terminas un pendiente pequeño o empiezas algo que te da curiosidad? Defiende tu voto."
+        },
+        {
+          "id": "R066",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "De un juego común, ¿quitarías una regla para que todos participen antes o agregarías otra para dar más sorpresas? Da un ejemplo de juego."
+        },
+        {
+          "id": "R067",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué te ayuda más al contar una historia: que te hagan preguntas o que esperen hasta el final? Describe una excepción."
+        },
+        {
+          "id": "R068",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué reconoces más rápido de alguien que conoces: su voz por teléfono o cómo camina de lejos? Explícalo con un ejemplo inventado."
+        },
+        {
+          "id": "R069",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Preferirías recibir un mapa de recomendaciones de tus amistades o una lista de sus recuerdos favoritos? Explica qué consultarías primero."
+        },
+        {
+          "id": "R070",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Preparan un paseo gratis. ¿Ruta conocida para conversar o ruta nueva para explorar? Cada quien da su razón y acuerdan una sola parada."
+        },
+        {
+          "id": "R071",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué guardarías de una etapa alegre: la canción que más oías o la ruta que más hacías? Vincula tu elección con una escena."
+        },
+        {
+          "id": "R072",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Compartirías antes una receta sin medir nada o unas instrucciones exactas para arreglar un cajón? Di quién la aprovecharía y por qué."
+        },
+        {
+          "id": "R073",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Imagina que solo puedes guardar la luz o el sonido de un recuerdo agradable. ¿Con cuál te quedas y qué lo hace especial?"
+        },
+        {
+          "id": "R074",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Prefieres que a todas tus visitas les guste el mismo juego o que cada visita te enseñe uno distinto? Di qué ganarías con tu opción."
+        },
+        {
+          "id": "R075",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "En una película con final raro, ¿prefieres que alguien sugiera una explicación o que cada quien salga con su versión? Da un ejemplo inventado."
+        },
+        {
+          "id": "R076",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Elige un lujo sin costo: nadie te interrumpe una hora o alguien te ayuda a decidir algo en cinco minutos. ¿Cuándo lo usarías?"
+        },
+        {
+          "id": "R077",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Un buen consejo llega antes de intentarlo o después de fallar? Elige un ejemplo pequeño, como armar una receta o aprender un paso de baile."
+        },
+        {
+          "id": "R078",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "En una reunión regular, ¿qué importa más: una hora fija o un plan que entusiasme? Defiende uno y concede una ventaja del otro."
+        },
+        {
+          "id": "R079",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "¿Qué preferirías recibir de alguien que vive lejos: una descripción de su mañana o un sonido que escucha a diario? ¿Qué te haría sentir cerca?"
+        },
+        {
+          "id": "R080",
+          "kind": "negociacion",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Si quisieras mostrar tu humor con un gesto o con una frase, ¿qué elegirías? Haz la mini demostración, sentado y sin apuntar a nadie."
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Misión entre platos",
+      "category": "familia",
+      "minAge": 6,
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "minutes": 7,
+      "roundSeconds": 70,
+      "rounds": 6,
+      "available": true,
+      "version": "1.6.1-candidate",
+      "intro": "Cooperación de mesa: construir en voz baja, proponer alternativas y terminar la misión a su manera.",
+      "rules": [
+        "Quien lee inicia la misión y comparte el teléfono. Cada persona aporta como máximo una idea antes de repetir.",
+        "Las misiones se juegan sentados, usando imaginación y sin mover objetos del restaurante. Nadie elimina a nadie.",
+        "Si se atoran, lean la alternativa. Jueguen las rondas acordadas, sin reloj obligatorio ni puntos.",
+        "Pueden elegir de cuatro a ocho rondas, nunca menos que el número de participantes. Pasar no penaliza. Pueden pausar, retomar o terminar en cualquier ronda.",
+        "Para volver a jugar, pulsa Otra partida. Se prepara un mazo nuevo; no se guardan respuestas."
+      ],
+      "closing": "Mencionen una idea que el equipo quiera guardar en su museo imaginario.",
+      "cards": [
+        {
+          "id": "S06-01",
+          "kind": "cadena",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Entre todos hagan un tren imaginario. Cada quien agrega un vagón y dice qué lleva; el último vagón debe resolver un problema de otro."
+        },
+        {
+          "id": "S06-02",
+          "kind": "cadena",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Inventen un animal. Una persona dice cómo se mueve; la siguiente, dónde duerme; otra, qué colecciona. Quienes falten agregan un detalle que explique cómo vive. Si son dos, una aporta dos ideas."
+        },
+        {
+          "id": "S06-03",
+          "kind": "cadena",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Construyan un cuento de una frase por persona. Empieza con una puerta abierta y termina con una pregunta amistosa. Si son dos, den dos vueltas."
+        },
+        {
+          "id": "S06-04",
+          "kind": "cadena",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Imaginen que encuentran tres objetos en una isla: una cuerda, una postal y una campana. Únanlos con una única historia."
+        },
+        {
+          "id": "S06-05",
+          "kind": "cadena",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Cada persona elige algo del clima para guardar en una bodega: lluvia, viento o sol. Digan en qué recipiente lo guardarían."
+        },
+        {
+          "id": "S06-06",
+          "kind": "cadena",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Armen un anuncio para una fiesta de caracoles. Cada quien añade una palabra por turno. Den vueltas hasta decir cuándo y dónde será."
+        },
+        {
+          "id": "S06-07",
+          "kind": "encaje",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Hay que construir un techo para un pato y otro para una ardilla. Elijan materiales distintos y expliquen una razón para cada uno."
+        },
+        {
+          "id": "S06-08",
+          "kind": "encaje",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Inventen zapatos para caminar bajo el agua. Una persona imita con dos dedos cómo avanzaría; las demás adivinan cómo evita resbalar."
+        },
+        {
+          "id": "S06-09",
+          "kind": "encaje",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Encuentren tres usos para una taza vacía en una expedición imaginaria; ninguno puede ser beber."
+        },
+        {
+          "id": "S06-10",
+          "kind": "encaje",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Inventen una máquina que ordene botones por algo distinto a tamaño o color. Acuerden la regla y digan dónde acabarían dos botones imaginarios distintos.",
+          "alternative": "Si se atoran, elijan entre el sonido al caer o el número de agujeros."
+        },
+        {
+          "id": "S06-11",
+          "kind": "encaje",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "El museo del equipo tiene tres cajones: cosas que ruedan, cosas que flotan y cosas que dan sombra. Inventen un objeto que quepa en dos cajones."
+        },
+        {
+          "id": "S06-12",
+          "kind": "encaje",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una criatura quiere llevar un regalo pesado a la cima sin levantarlo. Describan juntos una ruta o mecanismo que le ayude.",
+          "alternative": "Si se atoran, imaginen una pendiente suave y algo que pueda rodar sin soltar el regalo."
+        },
+        {
+          "id": "S06-13",
+          "kind": "escucha",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una persona imagina un jardín y da una pista sobre lo que se ve. Otra imita muy bajito un sonido que podría oírse allí, sin nombrarlo. El resto intenta identificarlo. Si son dos, adivina quien imaginó el jardín."
+        },
+        {
+          "id": "S06-14",
+          "kind": "escucha",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una persona piensa en un objeto común y da dos pistas. Las otras proponen objetos que funcionen con ambas pistas, aunque no sean el original."
+        },
+        {
+          "id": "S06-15",
+          "kind": "escucha",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Imaginen un tesoro escondido en la mesa, sin mover nada. Den por turnos una pista para que otra persona diga dónde está. No usen «izquierda» ni «derecha».",
+          "alternative": "Si se atoran, den una pista con «debajo de» o «junto a»."
+        },
+        {
+          "id": "S06-16",
+          "kind": "escucha",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Piensen en un animal escondido en una casa imaginaria. Quien lo esconde describe qué se oye cerca y qué hay junto al escondite. Los demás adivinan solo el lugar."
+        },
+        {
+          "id": "S06-17",
+          "kind": "escucha",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Describan, por turnos, un lado de una caja cerrada: una marca, una ranura o una forma. Den al menos dos pistas. Quien tenga el último turno imagina qué hay dentro y explica cómo encaja con ellas.",
+          "alternative": "Si se atoran, algo de dentro pudo haber dejado una marca por fuera."
+        },
+        {
+          "id": "S06-18",
+          "kind": "escucha",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una persona dice para qué sirve un objeto imposible sin ponerle nombre. Las demás inventan a quién le serviría. Al final, pónganle nombre entre todos."
+        },
+        {
+          "id": "S06-19",
+          "kind": "estrategia",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Una feria ficticia sólo tiene tres enchufes para cuatro puestos: luz, títeres con motor, música y nevera. Acuerden qué puesto puede funcionar temporalmente sin enchufe y cómo."
+        },
+        {
+          "id": "S06-20",
+          "kind": "estrategia",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "En una isla, de día hay visitas y de noche todos necesitan dormir. Inventen una señal que se entienda desde lejos cuando toca bajar la voz. ¿Cómo la entendería quien acaba de llegar?",
+          "alternative": "Si se atoran, elijan dos símbolos que funcionen sin leer ni distinguir colores."
+        },
+        {
+          "id": "S06-21",
+          "kind": "estrategia",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Un festival empieza al llegar el primer barco; el segundo llegará tarde. Cada barco solo carga dos cosas: repartan instrumentos, bancos, lámparas y herramientas. ¿Cómo arrancaría el festival con la primera carga?"
+        },
+        {
+          "id": "S06-22",
+          "kind": "estrategia",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Dividan una plaza imaginaria entre conversar, jugar y descansar. Acuerden qué pondrían cerca de la entrada y qué alejarían del ruido. ¿Cómo llegaría cualquiera a los tres lugares?"
+        },
+        {
+          "id": "S06-23",
+          "kind": "estrategia",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "Sin mover nada, elijan con la mirada tres objetos de la mesa. Una persona dice en qué orden los exhibiría; otra inventa un título que cambie cómo se entienden juntos."
+        },
+        {
+          "id": "S06-24",
+          "kind": "estrategia",
+          "confidence": 2,
+          "minAge": 13,
+          "prompt": "El refugio de un robot debe ser cómodo tanto con mucho viento como con mucho sol. Cada persona propone una pieza; el equipo combina dos."
+        },
+        {
+          "id": "S06-25",
+          "kind": "retoequipo",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "La ciudad no tiene relojes y quiere empezar un desfile. Elijan dos señales para avisar a todos; luego expliquen qué harían si alguien llega tarde."
+        },
+        {
+          "id": "S06-26",
+          "kind": "retoequipo",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "El equipo recibe dos descripciones incompatibles de una plaza: una dice que es redonda y otra que es triangular. Inventen una explicación que permita que ambas sean válidas."
+        },
+        {
+          "id": "S06-27",
+          "kind": "retoequipo",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "Construyan un refugio imaginario para un viajero diminuto dentro de una caja. Cada quien aporta algo que quepa ahí; al cerrar, decidan qué dejarán fuera para que pueda moverse."
+        },
+        {
+          "id": "S06-28",
+          "kind": "retoequipo",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "La montaña imaginaria cambia cuando alguien hace ruido. Describan una expedición que mantenga al grupo unido sin usar señales sonoras."
+        },
+        {
+          "id": "S06-29",
+          "kind": "retoequipo",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "Inventen un juego que pueda jugar alguien que no lee o no alcanza la mesa. Prueben una ronda sentados, sin objetos. Si alguien quedó fuera, cambien una regla.",
+          "alternative": "Si se atoran, empiecen con una pista que pueda responderse con una palabra o un gesto."
+        },
+        {
+          "id": "S06-30",
+          "kind": "retoequipo",
+          "confidence": 3,
+          "minAge": 13,
+          "prompt": "Una persona con un paraguas enorme y otra sin paraguas necesitan llegar a lugares distintos. Inventen dos maneras de que ambas lleguen secas y acuerden cuál exige menos desvío."
+        },
+        {
+          "id": "R001",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Mueve solo las manos como si desenredaras algo. Los demás tienen dos intentos para identificar qué llevas entre los dedos."
+        },
+        {
+          "id": "R002",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Imita bajito el sonido de un objeto de casa que funciona mal. Cuando lo adivinen, inventa una reparación disparatada que no implique comprar nada."
+        },
+        {
+          "id": "R006",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Describe una planta corriente como si fuera una atracción turística. Da dos pistas para que te digan cuál es."
+        },
+        {
+          "id": "R007",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Describe con dos pistas una actividad que haces sentado. Quien la adivine dice una excusa absurda para no hacerla."
+        },
+        {
+          "id": "R008",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una persona dice «ya llegué» con una intención secreta: alivio, prisa o pena. Las demás adivinan cuál es."
+        },
+        {
+          "id": "R010",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Escoge un objeto corriente y di dos usos reales y uno inventado. Los demás intentan detectar el inventado."
+        },
+        {
+          "id": "R012",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Con las manos, representa cómo abrirías un regalo demasiado bien envuelto. Los demás adivinan qué parte del empaque te derrotó."
+        },
+        {
+          "id": "R013",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una persona nombra un animal. Otra imita con voz bajita cómo ese animal pediría permiso para pasar."
+        },
+        {
+          "id": "R015",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Cuenta tres cosas que viste en el camino. Cambia un detalle de una y deja que te descubran. No hace falta decir dónde fue."
+        },
+        {
+          "id": "R016",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una persona hace cara de escuchar una buena noticia que no esperaba. La siguiente inventa esa noticia en siete palabras o menos."
+        },
+        {
+          "id": "R017",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Describe el ruido de un aparato sin decir qué hace. Si no lo adivinan, imítalo en voz baja o añade otra pista."
+        },
+        {
+          "id": "R018",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "En dos frases, vendan un botón que no hace nada. Una persona lo presenta; la otra le encuentra un uso."
+        },
+        {
+          "id": "R020",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Uno le dicta una instrucción a una tostadora y el otro la entiende al pie de la letra, como si nunca hubiera visto pan."
+        },
+        {
+          "id": "R021",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 13,
+          "prompt": "Cuenta un contratiempo mínimo como si fuera una hazaña. Hay dos frases para meter un objeto real y tu gran victoria."
+        },
+        {
+          "id": "R023",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una persona tararea dos notas bajito o dice dos sílabas. Otra les pone un título que suene a capítulo de una serie."
+        },
+        {
+          "id": "R024",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Describe una prenda sin decir su color ni su material. Los demás tienen dos intentos."
+        },
+        {
+          "id": "R026",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Representa con las manos que buscas algo en el bolsillo equivocado. La otra persona adivina por la forma qué estabas buscando."
+        },
+        {
+          "id": "R028",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Di una frase que se escuche en una mudanza. La otra persona cambia una sola palabra para que parezca una clase de cocina."
+        },
+        {
+          "id": "R151",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Sin levantarte ni hablar, haz como si un cajón se atorara justo cuando quieres cerrarlo. La otra persona tiene dos intentos para adivinar qué falló."
+        },
+        {
+          "id": "R153",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una persona anuncia en voz baja una pérdida ridícula y concreta, como «se perdió una sola agujeta». Cada quien añade una pista. La última persona explica dónde apareció."
+        },
+        {
+          "id": "R156",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Elijan un objeto imaginario entre cepillo, abanico y paraguas. Una persona actúa su uso normal; otra inventa y muestra un uso nuevo, sin ponerse de pie."
+        },
+        {
+          "id": "R159",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Con la cara y una mano, muestra cómo reaccionarías al probar café más caliente de lo previsto o un limón más ácido de lo esperado. La otra persona adivina cuál fue."
+        },
+        {
+          "id": "R161",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Imita en voz baja el ruido de un cierre que se atora, una licuadora que arranca o una silla que rechina. La otra persona identifica qué sonido elegiste."
+        },
+        {
+          "id": "R165",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una persona junta las manos como si abriera una caja y representa una sorpresa sin hablar. La otra inventa qué tenía dentro y cómo llegó ahí."
+        },
+        {
+          "id": "R173",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Inventa un aplauso silencioso de una sola mano para felicitar a alguien por un logro pequeño. La otra persona propone qué logro merecía ese aplauso."
+        },
+        {
+          "id": "R178",
+          "kind": "retoequipo",
+          "confidence": 1,
+          "minAge": 6,
+          "prompt": "Una persona hace el gesto de reparar algo imaginario sin herramientas. Las otras dos proponen qué estaba arreglando, y quien actuó explica cuál se acercó más y por qué."
+        }
+      ]
+    }
+  ]
+}

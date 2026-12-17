@@ -1,0 +1,2 @@
+/* Sector boundaries come from the exact candidate count, computed in wheel-geometry.js. */
+.wheel-plate{background:none}.wheel-sector{background:transparent;border:0;box-shadow:none}.wheel-sector .game-icon{display:block;filter:none!important;opacity:1}.wheel-pointer{filter:drop-shadow(0 1px 1px #fffaf0)}
