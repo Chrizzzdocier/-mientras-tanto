@@ -13,7 +13,7 @@ import {roulettePlan,wheelSteps} from './roulette.js';
 import {sectorGeometry} from './wheel-geometry.js';
 import {rotatingPick,recordSpin} from './rotation.js';
 import {ROUTES,TOPICS,CULTURE_TOPICS,restorePreferences,toggle,routeItems,intersection} from './discovery.js';
-import {entryPage} from './navigation.js';
+import {entryPage,sameTableCheckpoint} from './navigation.js?v=104';
 import {startSocial,restoreSocial,socialCard,chooseSocial,advanceSocial,eligibleSocial,cardsFor} from './social.js';
 import {validateTrivia,triviaCandidates,startTrivia,restoreTrivia,currentQuestion,answerTrivia,nextTrivia} from './trivia.js?v=103';
 
@@ -341,7 +341,7 @@ function accuse() {
  `<h2>Pruebas seleccionadas: ${state.proof.length}/${rule.required.length}</h2><div class="stack">${state.seen.map(id=>button(escape(evidence(id).title),'proof',id,'tile '+(state.proof.includes(id)?'selected':''))).join('')}</div>`;
  return `<div class="intro"><span class="eyebrow">TU CONCLUSIÓN</span><h1>Defiende tu hipótesis</h1><p>Descubrir una fuente, interpretarla y demostrar una afirmación son pasos distintos.</p></div>${claims}${story.conclusion.culprit?`<h2>¿Quién intervino?</h2><div class="choices">${story.characters.map(c=>button(escape(c.name),'suspect',c.id,'choice '+(state.suspect===c.id?'selected':''))).join('')}</div>`:''}${story.conclusion.actionOptions?`<h2>${escape(story.conclusion.actionLabel)}</h2><div class="choices">${story.conclusion.actionOptions.map(o=>button(escape(o.label),'action-choice',o.id,'choice '+(state.actionChoice===o.id?'selected':''))).join('')}</div>`:''}${(story.resolution?.prompts||[]).map(p=>`<h2>${escape(p.question)}</h2><div class="choices">${p.options.map(o=>button(escape(o.label),'answer',`${p.id}:${o.id}`,'choice '+(state.answers[p.id]===o.id?'selected':''))).join('')}</div>`).join('')}${button('Presentar conclusión','solve','','primary full')}`;
 }
-function startDialog(){return startPrompt?`<div class="reset-backdrop"><section class="reset-dialog" role="dialog" aria-modal="true" aria-labelledby="start-title"><h2 id="start-title">${escape(startPrompt.title)}</h2><p>Tu partida guardada: ${escape(startPrompt.saved)}. Para ${escape(startPrompt.requested)}, inicia una partida nueva.</p>${startPrompt.canStart?button('Empezar con este ambiente','start-new','','primary full'):''}${startPrompt.canMix?button('Continuar en Mezcla','start-mix','','quiet full'):''}${startPrompt.canContinue?button('Continuar partida guardada','start-continue','','quiet full'):''}${button('Volver sin cambiar nada','start-cancel','','quiet full')}</section></div>`:''}
+function startDialog(){return startPrompt?`<div class="reset-backdrop"><section class="reset-dialog" role="dialog" aria-modal="true" aria-labelledby="start-title"><h2 id="start-title">${escape(startPrompt.title)}</h2><p>${escape(startPrompt.message)}</p>${startPrompt.canContinue?button('Continuar partida guardada','start-continue','','primary full'):''}${startPrompt.canMix?button('Recuperar partida','start-mix','',startPrompt.canContinue?'quiet full':'primary full'):''}${startPrompt.canStart?button('Empezar una partida nueva','start-new','',startPrompt.canContinue||startPrompt.canMix?'quiet full':'primary full'):''}${button('Volver sin cambiar nada','start-cancel','','quiet full')}</section></div>`:''}
 function draw() {
  const openPanels=[...root.querySelectorAll('details[open]')].map(el=>el.className).filter(Boolean);
  const restorePanels=()=>{for(const name of openPanels){const el=[...root.querySelectorAll('details')].find(x=>x.className===name);if(el)el.open=true}};
@@ -502,8 +502,17 @@ async function prepareOpen(id,selection='manual',route=null){
  const [previous,currentSource]=await Promise.all([savedBank(item,saved),getJSON(`./content/${item.file}`),...(item.engine==='social'?[ensureTopics()]:[]),...(id==='S05'?[ensureDilemmas()]:[])]);const source=previous?.source||currentSource;if(request!==openToken)return;const game=item.engine==='social'?source.games.find(g=>g.id===id):source;
  const checkpoint=item.engine==='social'?saved?.social&&restoreSocial(tagged(game,previous?.tags||topicMap),JSON.stringify(saved.social)):item.engine==='trivia'?saved?.trivia&&restoreTrivia(source,id,JSON.stringify(saved.trivia)):saved&&saved.history?.length||saved?.completed;
  const canMix=item.engine==='social'&&!checkpoint&&saved?.social&&!!migrateSocialToMix(game,JSON.stringify(saved.social));
- if(selection==='continue'&&checkpoint){await loadAdventure(id,'push',null,'restore');return;}
- if(saved&&(item.engine==='social'?saved.social:item.engine==='trivia'?saved.trivia:checkpoint)){startPrompt={canContinue:!!checkpoint,canMix,canStart:!business&&mayStart(item,catalog,socialIndex,filtersForRoute(route)),id,title:item.title,saved:item.engine==='social'?checkpoint?`${{laugh:'Reír',connect:'Conocernos',deep:'Conversación',mix:'Mezcla'}[checkpoint.options.ambience]||'Mezcla'} · ${checkpoint.options.players} personas`:'versión anterior incompatible; se conserva hasta que elijas empezar de nuevo':'ronda anterior',requested:item.engine==='social'?`${{laugh:'Reír',connect:'Conocernos',deep:'Conversación',mix:'Variado'}[openAmbience]} · ${catalogFilters.players} personas`:'una partida desde el inicio'};draw();return;}
+ const requested=filtersForRoute(route);
+ const canStart=mayStart(item,catalog,socialIndex,requested);
+ const comparable=item.engine==='trivia'&&id!=='Q01'?{...requested,cultureTopics:[]}:requested;
+ const matches=sameTableCheckpoint(item.engine,checkpoint,comparable);
+ const finished=item.engine==='social'||item.engine==='trivia'?checkpoint?.status==='finished':saved?.completed||saved?.page==='win';
+ if(checkpoint&&(selection==='continue'||matches&&!finished)){await loadAdventure(id,'push',null,'restore');return;}
+ if(checkpoint&&finished&&canStart){await loadAdventure(id,'push',null,'new');return;}
+ if(saved&&(item.engine==='social'?saved.social:item.engine==='trivia'?saved.trivia:checkpoint)){
+  const message=checkpoint?finished?'Ya terminaron esta partida. Pueden ver su resultado o volver al catálogo.':'La partida guardada tiene una configuración de mesa anterior. Pueden continuar sin cambiarla o empezar de nuevo.':'Conservamos la partida anterior. No se pudo abrir con esta versión; elijan recuperar si está disponible o empezar de nuevo.';
+  startPrompt={canContinue:!!checkpoint,canMix,canStart:!business&&canStart,id,title:item.title,message};draw();return;
+ }
  if(!mayStart(item,catalog,socialIndex,filtersForRoute(route))){notice='Este juego no tiene contenido compatible. Ajusta la mesa; tu selección se conserva.';draw();return;}
  await loadAdventure(id,'push',null,'new');
 }

@@ -99,3 +99,12 @@ button{background:#fffaf1;border:1px solid #cbb498}.choice,.tile,.board-tools bu
 @media(max-width:420px){.header .catalog-return{font-size:.76rem;padding:8px;gap:4px}.header>div strong{font-size:.85rem}.header small{font-size:.65rem}.header .quiet{font-size:.74rem}.trivia-intro{padding:12px!important}}
 
 body:has(#app:not([data-page="catalog"]))>footer{display:none}
+
+/* V1.0.4: compact visible selection, complete 44px target and no broken labels. */
+.route-tile .route-check,.route-tile .route-check.chosen{top:0;right:0;width:44px;height:44px;min-height:44px;border:0;background:transparent;box-shadow:none;color:#52362a}
+.route-tile .route-check:before{display:none}
+.route-tile .route-check span{display:grid;place-items:center;width:16px;height:16px;border:1.5px solid #76533f;border-radius:50%;background:#fffaf1;font-size:.72rem;line-height:1}
+.route-tile .route-check.chosen span{background:#ad503a;color:#fffaf1;border-color:#683e2e}
+.route-tile .route-check:focus-visible{outline:2px solid #683e2e;outline-offset:-4px}
+.route-tile .route-choice strong{overflow-wrap:normal;word-break:normal;hyphens:none}
+@media(max-width:390px){.route-tile .route-choice{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;min-height:90px;padding:10px 9px}.route-tile .route-choice strong{width:100%;line-height:1.2;font-size:.88rem;white-space:normal;text-align:left}.route-tile .route-choice .game-icon{width:26px;height:26px}.route-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
