@@ -1,7 +1,7 @@
 import {compatible} from './catalog.js';
 import {eligibleSocial,cardsFor} from './social.js';
 export const roundsFor=(item,players,game=null,filters=null)=>{
- const desired=item.id==='S01'?Math.max(6,players):6;
+ const desired=Math.ceil(10/Math.max(1,players))*Math.max(1,players);
  if(!game||!filters||!filters.topics?.length)return desired;
  const cards=cardsFor(game,filters.age,filters.trust,filters.ambience,['S01','S02'].includes(item.id)?filters.topics:[]);
  const available=game.category==='reto'?Math.min(cards.filter(c=>c.kind==='verdad').length,cards.filter(c=>c.kind==='reto').length):cards.length;

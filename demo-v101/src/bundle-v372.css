@@ -84,3 +84,18 @@ button{background:#fffaf1;border:1px solid #cbb498}.choice,.tile,.board-tools bu
 .table-welcome.catalog-lead .welcome-copy p{align-self:center!important;max-width:none!important;width:100%!important;margin:0 auto 12px!important;padding:0!important;text-align:center!important;text-indent:0!important}
 .header .catalog-return{flex-shrink:0;min-height:44px;padding:5px 8px;background:transparent;border:0;text-decoration:underline;text-underline-offset:3px;color:#684c3d;box-shadow:none}
 .header>div{min-width:0;flex:1}.header>div strong{overflow-wrap:anywhere}.header{gap:6px;flex-wrap:wrap}
+
+/* V1.0.3: visible, compact controls within the established café palette. */
+.header .catalog-return{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:9px 12px;background:#fff9ef;color:#57392d;border:1px solid #bda78d;border-radius:12px;text-decoration:none;font-size:.85rem;font-weight:700;box-shadow:0 2px 0 #d8c4aa;white-space:nowrap}
+.header .catalog-return:hover{background:#f1e3ce}
+.header .catalog-return:active{transform:translateY(1px);box-shadow:none}
+.trivia-intro{padding:14px 18px!important}
+.trivia-progress{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:1rem;font-weight:700;color:#49382f!important}
+.trivia-score{color:#70452f!important;opacity:1!important;font-variant-numeric:tabular-nums}
+.trivia-intro progress{display:block;width:100%;height:8px;margin-top:10px;appearance:none;border:0;border-radius:20px;background:#e4d5bd;overflow:hidden}
+.trivia-intro progress::-webkit-progress-bar{background:#e4d5bd;border-radius:20px}.trivia-intro progress::-webkit-progress-value{background:#a24d34;border-radius:20px}.trivia-intro progress::-moz-progress-bar{background:#a24d34;border-radius:20px}
+.trivia-ending .trivia-final-score{color:#57392d;font-size:1.2rem;opacity:1}.trivia-ending p{color:#57392d!important}
+#main:focus:not(:focus-visible){outline:none}#main:focus-visible{outline:2px solid #9e7c5d;outline-offset:4px;border-radius:12px}
+@media(max-width:420px){.header .catalog-return{font-size:.76rem;padding:8px;gap:4px}.header>div strong{font-size:.85rem}.header small{font-size:.65rem}.header .quiet{font-size:.74rem}.trivia-intro{padding:12px!important}}
+
+body:has(#app:not([data-page="catalog"]))>footer{display:none}
