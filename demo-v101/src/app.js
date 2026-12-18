@@ -3,7 +3,7 @@ let adventurePromise=null;
 async function ensureAdventureRuntime(){if(!adventurePromise)adventurePromise=import('./adventure-runtime.js').then(m=>{validateAdventure=m.validateAdventure;createStore=m.createStore;fresh=m.fresh;attempt=m.attempt;evaluate=m.evaluate;interpret=m.interpret;demonstrate=m.demonstrate;isDemonstrated=m.isDemonstrated;renderComparison=m.renderComparison;startBoard=m.startBoard;legalMoves=m.legalMoves;movePiece=m.movePiece;undoMove=m.undoMove;canOperateBoard=m.canOperateBoard;takeObject=m.takeObject;combineObjects=m.combineObjects;setObjectState=m.setObjectState;startLayers=m.startLayers;installTable=m.installTable;changeLayer=m.changeLayer;undoLayer=m.undoLayer;renderLayerView=m.renderLayerView;animatePortrait=m.animatePortrait;}).catch(error=>{adventurePromise=null;throw error});return adventurePromise}
 let dilemmaFor=()=>null;
 let dilemmaPromise=null;
-async function ensureDilemmas(){if(!dilemmaPromise)dilemmaPromise=Promise.all([import('./dilemmas-v372.js'),import('./dilemmas-v18.js')]).then(([oldBank,newBank])=>{dilemmaFor=card=>(story?.version==='1.8.0-editorial'?newBank:oldBank).dilemmaFor(card)}).catch(error=>{dilemmaPromise=null;throw error});return dilemmaPromise}
+async function ensureDilemmas(){if(!dilemmaPromise)dilemmaPromise=Promise.all([import('./dilemmas-v372.js'),import('./dilemmas-v18.js'),import('./dilemmas-dot19.js')]).then(([oldBank,newBank,dotBank])=>{dilemmaFor=card=>(story?.version==='1.8.1-dot19'?dotBank:story?.version==='1.8.0-editorial'?newBank:oldBank).dilemmaFor(card)}).catch(error=>{dilemmaPromise=null;throw error});return dilemmaPromise}
 import {eligibleGames,mayStart,roundsFor} from './eligibility.js?v=103';
 import {migrateSocialToMix} from './social.js';
 import {connectBusiness,protectedSession,bindCatalog,authorizeReplay,authorizedConfiguration,restaurantSlug} from './business-bridge.js';
@@ -52,6 +52,8 @@ function tagged(game,tags=topicMap){return {...game,cards:game.cards.map(card=>(
 async function savedBank(item,saved){
  const version=saved?.social?.contentVersion||saved?.trivia?.contentVersion;
  if(!version||version===item.contentVersion)return null;
+ if(item.engine==='social'&&version==='1.10.0-mesa')return {source:await getJSON('./content/social-v110.json'),tags:topicMap};
+ if(item.engine==='trivia'&&version==='3.7.9-sobremesa')return {source:await getJSON('./content/trivia-v379.json')};
  if(item.engine==='social'&&version==='1.9.0-sobremesa')return {source:await getJSON('./content/social-v19.json'),tags:topicMap};
  if(item.engine==='social'&&version==='1.8.0-editorial')return {source:await getJSON('./content/social-v18.json'),tags:topicMap};
  if(item.engine==='social'&&version==='1.7.0-editorial'){const bank=await getJSON('./content/social-v17.json');return {source:bank,tags:topicMap}}
@@ -80,7 +82,7 @@ function spinHistory(scope='all'){try{const value=JSON.parse(storage.getItem(spi
 function trackActive(){clock.tick(state,Date.now(),!document.hidden);}
 function recordBusiness(type){if(business)void business.record(type,{difficulty:state.mode,...(type==='game_completed'?{activeSeconds:Math.min(7200,Math.round(state.activeSeconds||0))}:{})});}
 const usedKey=id=>`mt:v3:cards:${story.version||'legacy'}:${id}`;
-function cardHistory(){try{let raw=JSON.parse(storage.getItem(usedKey(story.id)));if(!raw&&['1.7.0-editorial','1.8.0-editorial','1.9.0-sobremesa'].includes(story.version)){const versions=['1.8.0-editorial','1.7.0-editorial','1.6.3-candidate','1.6.2-candidate','1.6.1-candidate','1.5.1'];for(const version of versions){const old=JSON.parse(storage.getItem(`mt:v3:cards:${version}:${story.id}`));if(old){raw=old;break}}}const valid=ids=>Array.isArray(ids)?ids.filter(id=>story.cards.some(c=>c.id===id)):[];return Array.isArray(raw)?{used:valid(raw),all:valid(raw),cycles:0}:{used:valid(raw?.used),all:valid(raw?.all),cycles:raw?.cycles||0}}catch{return {used:[],all:[],cycles:0}}}
+function cardHistory(){try{let raw=JSON.parse(storage.getItem(usedKey(story.id)));if(!raw&&['1.7.0-editorial','1.8.0-editorial','1.9.0-sobremesa','1.11.0-dot19','1.8.1-dot19'].includes(story.version)){const versions=['1.10.0-mesa','1.8.0-editorial','1.7.0-editorial','1.6.3-candidate','1.6.2-candidate','1.6.1-candidate','1.5.1'];for(const version of versions){const old=JSON.parse(storage.getItem(`mt:v3:cards:${version}:${story.id}`));if(old){raw=old;break}}}const valid=ids=>Array.isArray(ids)?ids.filter(id=>story.cards.some(c=>c.id===id)):[];return Array.isArray(raw)?{used:valid(raw),all:valid(raw),cycles:0}:{used:valid(raw?.used),all:valid(raw?.all),cycles:raw?.cycles||0}}catch{return {used:[],all:[],cycles:0}}}
 function saveCardHistory(history){try{storage.setItem(usedKey(story.id),JSON.stringify(history))}catch{}}
 function usedCards(){return cardHistory().used}
 function markCard(){if(story.type!=='social')return;const id=socialCard(story,state.social)?.id;if(!id||state.social.markedStep===state.social.step&&state.social.markedId===id)return;const history=cardHistory();const eligible=cardsFor(story,state.social.options.age,state.social.options.trust,state.social.options.ambience,state.social.options.topics).map(c=>c.id);if(history.used.includes(id)&&!eligible.every(x=>history.used.includes(x)))return;if(eligible.length&&eligible.every(x=>history.used.includes(x))){history.used=[];history.cycles++}if(!history.used.includes(id))history.used.push(id);if(!history.all.includes(id))history.all.push(id);saveCardHistory(history);state.social.markedStep=state.social.step;state.social.markedId=id}
@@ -568,7 +570,7 @@ function showCatalog(updateHistory=true){
 async function boot(){try{
  performance.mark?.('mt-boot-start');scope=protectedSession(window.location.pathname)||'';
  business=scope?await deadline(connectBusiness()):null;if(scope&&!business)throw Error('No se pudo autorizar esta sesión');if(business)authorizedConfiguration(business.context);
- const [all,eligibility]=await Promise.all([getJSON('./content/catalog.json?v=103'),getJSON('./content/social-eligibility-v372.json?v=103')]);validateCatalog(all);catalog=bindCatalog(all,business?.context);socialIndex=eligibility;
+ const [all,eligibility]=await Promise.all([getJSON('./content/catalog-v105.json'),getJSON('./content/eligibility-v105.json')]);validateCatalog(all);catalog=bindCatalog(all,business?.context);socialIndex=eligibility;
  const initial=new URL(window.location.href).searchParams.get('case');
  if(business||initial){try{await loadAdventure(business?.context.gameId||initial)}catch(error){if(!business&&initial&&String(error.message).includes('decisión de recuperación')){showCatalog();await prepareOpen(initial)}else throw error}}
  else showCatalog();
