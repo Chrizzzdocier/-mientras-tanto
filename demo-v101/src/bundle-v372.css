@@ -79,3 +79,8 @@ button{background:#fffaf1;border:1px solid #cbb498}.choice,.tile,.board-tools bu
 .shadow-pair small{display:block;font-size:.75rem;line-height:1.25;margin-top:4px}
 
 .social-intro p{color:#684c3d!important;opacity:1!important}.social-inline-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}.social-inline-actions .quiet{background:transparent;color:#684c3d;text-decoration:underline;border:0;box-shadow:none;font-size:.9rem;min-height:44px}.route-tile .route-check{width:16px;height:16px;min-height:16px}.route-tile .route-check:before{inset:-14px}
+
+/* V1.0.2: keep the approved artwork and palette; simplify navigation. */
+.table-welcome.catalog-lead .welcome-copy p{align-self:center!important;max-width:none!important;width:100%!important;margin:0 auto 12px!important;padding:0!important;text-align:center!important;text-indent:0!important}
+.header .catalog-return{flex-shrink:0;min-height:44px;padding:5px 8px;background:transparent;border:0;text-decoration:underline;text-underline-offset:3px;color:#684c3d;box-shadow:none}
+.header>div{min-width:0;flex:1}.header>div strong{overflow-wrap:anywhere}.header{gap:6px;flex-wrap:wrap}
