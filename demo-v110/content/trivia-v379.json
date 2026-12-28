@@ -1,0 +1,1928 @@
+{
+  "schema": "MT-TRIVIA/1",
+  "version": "3.7.9-sobremesa",
+  "sources": {
+    "Q01-01": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "Q01-02": "https://science.nasa.gov/saturn/facts/",
+    "Q01-03": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "Q01-04": "https://science.nasa.gov/resource/earths-moon-poster-version-c/",
+    "Q01-05": "https://science.nasa.gov/sun/facts/",
+    "Q01-06": "https://science.nasa.gov/mars/facts/",
+    "Q01-07": "https://whc.unesco.org/en/list/483/",
+    "Q01-08": "https://whc.unesco.org/en/list/274/",
+    "Q01-09": "https://whc.unesco.org/en/list/438",
+    "Q01-10": "https://whc.unesco.org/en/list/326/",
+    "Q01-11": "https://whc.unesco.org/en/list/252",
+    "Q01-12": "https://whc.unesco.org/en/list/483/",
+    "Q01-13": "https://whc.unesco.org/en/list/274/",
+    "Q01-14": "https://whc.unesco.org/en/list/829",
+    "Q01-15": "https://www.britishmuseum.org/sites/default/files/2025-05/Ancient-Egypt-Symbols-Visit-Resource-Ages-7-11.pdf#page=4",
+    "Q01-16": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf#page=8",
+    "Q01-17": "https://www.metmuseum.org/perspectives/materials-and-techniques-drawing-watercolor",
+    "Q01-18": "https://www.getty.edu/publications/romanmosaics/glossary/",
+    "Q01-19": "https://resources.metmuseum.org/resources/metpublications/pdf/Medieval_Art_A_Resource_for_Educators.pdf#page=149",
+    "Q01-20": "https://www.metmuseum.org/fr/perspectives/immaterial-clay-transcript",
+    "Q01-21": "https://www.metmuseum.org/perspectives/materials-and-techniques-drawing-graphite",
+    "Q01-22": "https://www.metmuseum.org/art/collection/search/504918",
+    "Q01-23": "https://www.metmuseum.org/perspectives/meet-musical-instruments-galleries-families",
+    "Q01-24": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism002.html",
+    "Q01-25": "https://www.yamaha.com/en/musical_instrument_guide/clarinet/mechanism/mechanism004.html",
+    "Q01-26": "https://www.si.edu/object/nmafa_74-9-14",
+    "Q01-27": "https://catdir.loc.gov/catdir/enhancements/fy0641/2005044104-s.html",
+    "Q01-28": "https://www.screenskills.com/job-profiles/browse/film-and-tv-drama/development-film-and-tv-drama-job-profiles/director-film-and-tv-drama",
+    "Q01-29": "https://www.oscars.org/sites/oscars/files/scriptsample.pdf#page=2",
+    "Q01-30": "https://dle.rae.es/banda",
+    "Q01-31": "https://www.screenskills.com/job-profiles/browse/film-and-tv-drama/post-production/editor-film-and-tv-drama/",
+    "Q01-32": "https://science.nasa.gov/venus/venus-facts/",
+    "Q01-33": "https://oceanservice.noaa.gov/education/tutorial_tides/media/supp_tide02.html",
+    "Q01-34": "https://science.nasa.gov/jupiter/jupiter-facts/",
+    "Q01-35": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth?qt-science_center_objects=0",
+    "Q01-36": "https://science.nasa.gov/saturn/moons/titan/facts/",
+    "Q02-01": "https://science.nasa.gov/moon/moonlight/",
+    "Q02-02": "https://science.nasa.gov/earth/facts/",
+    "Q02-03": "https://science.nasa.gov/sun/facts/",
+    "Q02-04": "https://science.nasa.gov/mars/facts/",
+    "Q02-05": "https://science.nasa.gov/mission/cassini/faq/",
+    "Q02-06": "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle",
+    "Q02-07": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+    "Q02-08": "https://science.nasa.gov/mercury/facts/",
+    "Q02-09": "https://science.nasa.gov/neptune/neptune-facts/",
+    "Q02-10": "https://science.nasa.gov/venus/venus-facts/",
+    "Q02-11": "https://science.nasa.gov/uranus/facts/",
+    "Q02-12": "https://whc.unesco.org/en/documents/9434",
+    "Q02-13": "https://lugares.inah.gob.mx/es/node/6131",
+    "Q02-14": "https://asi.nic.in/pages/WorldHeritageAgra",
+    "Q02-15": "https://international.visitjordan.com/wheretogo/petra/",
+    "Q02-16": "https://www.metmuseum.org/perspectives/materials-and-techniques-drawing-watercolor",
+    "Q02-17": "https://www.getty.edu/art/exhibitions/roman_mosaics/",
+    "Q02-18": "https://www.yamaha.com/en/musical_instrument_guide/violin/mechanism/mechanism004.html",
+    "Q02-19": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism002.html",
+    "Q02-20": "https://www.adobe.com/creativecloud/video/hub/guides/guide-to-sequence-shots-in-film.html",
+    "Q02-21": "https://www.w3.org/TR/media-accessibility-reqs/",
+    "Q02-22": "https://science.nasa.gov/moon/top-moon-questions/",
+    "Q02-23": "https://science.nasa.gov/jupiter/jupiter-facts/",
+    "Q02-24": "https://www.usgs.gov/water-science-school/water-cycle",
+    "Q01-I03-guitar": "https://www.metmuseum.org/es/essays/the-guitar",
+    "Q01-E01": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth?qt-science_center_objects=0",
+    "Q01-E02": "https://whc.unesco.org/en/list/829",
+    "Q01-E03": "https://www.metmuseum.org/art/collection/search/504918",
+    "Q01-I01": "https://science.nasa.gov/sun/facts/",
+    "Q01-I02": "https://science.nasa.gov/resource/earths-moon-poster-version-c/",
+    "Q01-I03": "https://www.metmuseum.org/perspectives/meet-musical-instruments-galleries-families",
+    "Q02-25": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "Q02-26": "https://oceanservice.noaa.gov/facts/dolphin.html",
+    "Q02-27": "https://www.noaa.gov/stories/love-is-in-air-and-sea-5-facts-about-affections-of-marine-creatures",
+    "Q02-28": "https://animals.sandiegozoo.org/animals/flamingo",
+    "Q02-29": "https://sanctuaries.noaa.gov/magazine/4/sharks-in-sanctuaries/",
+    "Q02-30": "https://www.usgs.gov/water-science-school/science/el-ciclo-del-agua-water-cycle-schools-spanish",
+    "Q02-31": "https://www.usgs.gov/water-science-school/science/el-ciclo-del-agua-water-cycle-schools-spanish",
+    "Q02-32": "https://www.olympics.com/ioc/faq/olympic-symbol-and-identity/what-is-the-meaning-of-the-olympic-rings",
+    "Q02-33": "https://blogs.loc.gov/now-see-hear/2014/06/the-sound-of-silents/",
+    "Q02-34": "https://www.metmuseum.org/essays/papyrus-in-ancient-egypt",
+    "Q02-35": "https://dmbotanicalgarden.com/wp-content/uploads/2024/07/Plants-in-the-Pantry.pdf#page=5",
+    "Q02-36": "https://oceanservice.noaa.gov/facts/dolphin.html"
+  },
+  "questions": [
+    {
+      "id": "Q01-01",
+      "game": "Q01",
+      "category": "ciencia",
+      "prompt": "¿Qué planeta está más cerca del Sol?",
+      "options": [
+        "Venus",
+        "Marte",
+        "Mercurio",
+        "Tierra"
+      ],
+      "answer": 2,
+      "explanation": "Aunque está más cerca del Sol, Mercurio no es el planeta más caliente: Venus tiene una atmósfera que retiene mucho calor.",
+      "source": "Q01-01",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-02",
+      "game": "Q01",
+      "category": "ciencia",
+      "prompt": "¿Alrededor de qué planeta orbitan los anillos principales llamados A, B y C?",
+      "options": [
+        "Saturno",
+        "Júpiter",
+        "Urano",
+        "Neptuno"
+      ],
+      "answer": 0,
+      "explanation": "Los anillos de Saturno contienen incontables fragmentos de hielo y roca. No son un disco sólido.",
+      "source": "Q01-02",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-03",
+      "game": "Q01",
+      "category": "ciencia",
+      "prompt": "¿Qué planeta es el más grande del sistema solar?",
+      "options": [
+        "Saturno",
+        "Neptuno",
+        "Tierra",
+        "Júpiter"
+      ],
+      "answer": 3,
+      "explanation": "Júpiter es el planeta más grande. Además, tiene más del doble de masa que todos los demás planetas juntos.",
+      "source": "Q01-03",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-04",
+      "game": "Q01",
+      "category": "ciencia",
+      "prompt": "¿Qué distingue a la Luna de un satélite artificial?",
+      "options": [
+        "La Luna se formó de manera natural",
+        "Los satélites artificiales no orbitan",
+        "La Luna produce luz propia",
+        "Los satélites artificiales son estrellas"
+      ],
+      "answer": 0,
+      "explanation": "La Luna es un satélite natural de la Tierra; los satélites artificiales los construyen las personas.",
+      "source": "Q01-04",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-05",
+      "game": "Q01",
+      "category": "ciencia",
+      "prompt": "¿Qué papel tiene la gravedad del Sol en el sistema solar?",
+      "options": [
+        "Hace que todos los planetas giren igual",
+        "Mantiene a los planetas en órbita",
+        "Impide que los planetas se muevan",
+        "Hace que los planetas emitan luz"
+      ],
+      "answer": 1,
+      "explanation": "La gravedad del Sol mantiene los planetas en órbita.",
+      "source": "Q01-05",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-06",
+      "game": "Q01",
+      "category": "ciencia",
+      "prompt": "¿Qué planeta se conoce por su color rojizo?",
+      "options": [
+        "Venus",
+        "Marte",
+        "Urano",
+        "Neptuno"
+      ],
+      "answer": 1,
+      "explanation": "El suelo de Marte contiene minerales de hierro. Al oxidarse, dejan un tono rojizo, parecido al del óxido de una bicicleta.",
+      "source": "Q01-06",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-07",
+      "game": "Q01",
+      "category": "geografia",
+      "prompt": "Si quisieras visitar Chichén Itzá, ¿a qué región viajarías?",
+      "options": [
+        "Península de Yucatán",
+        "Andes peruanos",
+        "Delta del Nilo",
+        "Desierto de Arabia"
+      ],
+      "answer": 0,
+      "explanation": "Chichén Itzá se encuentra en la península de Yucatán. Sus construcciones combinan técnicas mayas con influencias del centro de México.",
+      "source": "Q01-07",
+      "minAge": 7,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-08",
+      "game": "Q01",
+      "category": "geografia",
+      "prompt": "¿Cómo aprovecharon los constructores de Machu Picchu las laderas?",
+      "options": [
+        "Las cubrieron con un techo",
+        "Construyeron terrazas",
+        "Trasladaron la ciudad al llano",
+        "Las rodearon de agua"
+      ],
+      "answer": 1,
+      "explanation": "Las terrazas de Machu Picchu aprovechan las laderas de las montañas de los Andes.",
+      "source": "Q01-08",
+      "minAge": 7,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-09",
+      "game": "Q01",
+      "category": "geografia",
+      "prompt": "¿Cómo se construyó la Gran Muralla de China?",
+      "options": [
+        "En una sola etapa",
+        "Como un único edificio",
+        "En distintos periodos y tramos",
+        "En una sola ciudad"
+      ],
+      "answer": 2,
+      "explanation": "Sus diferentes tramos se construyeron y modificaron a lo largo de varios periodos.",
+      "source": "Q01-09",
+      "minAge": 7,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-10",
+      "game": "Q01",
+      "category": "geografia",
+      "prompt": "¿En qué país está la ciudad histórica de Petra?",
+      "options": [
+        "Egipto",
+        "Grecia",
+        "Jordania",
+        "Turquía"
+      ],
+      "answer": 2,
+      "explanation": "En Petra se tallaron fachadas directamente en la roca. La ciudad fue un importante cruce de rutas comerciales nabateas.",
+      "source": "Q01-10",
+      "minAge": 9,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-11",
+      "game": "Q01",
+      "category": "geografia",
+      "prompt": "¿En qué país se encuentra el Taj Mahal?",
+      "options": [
+        "Nepal",
+        "Pakistán",
+        "Irán",
+        "India"
+      ],
+      "answer": 3,
+      "explanation": "El Taj Mahal está en Agra. El emperador Shah Jahan mandó construir este mausoleo en memoria de Mumtaz Mahal.",
+      "source": "Q01-11",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-12",
+      "game": "Q01",
+      "category": "historia",
+      "prompt": "¿De qué tradición son las técnicas constructivas que, según la UNESCO, se combinaron con influencias del centro de México en Chichén Itzá?",
+      "options": [
+        "Maya",
+        "Inca",
+        "Moche",
+        "Nazca"
+      ],
+      "answer": 0,
+      "explanation": "Las técnicas constructivas mayas se combinaron con influencias del centro de México. Por eso la UNESCO describe el sitio como un ejemplo del mundo maya-tolteca.",
+      "source": "Q01-12",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-13",
+      "game": "Q01",
+      "category": "historia",
+      "prompt": "¿Qué hicieron los incas para adaptar Machu Picchu a su entorno?",
+      "options": [
+        "Ajustaron muros y rampas al terreno",
+        "Construyeron sobre una plataforma flotante",
+        "Usaron solo madera",
+        "Nivelaron toda la montaña"
+      ],
+      "answer": 0,
+      "explanation": "Sus muros y rampas de piedra siguen la forma del terreno.",
+      "source": "Q01-13",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-14",
+      "game": "Q01",
+      "category": "historia",
+      "prompt": "Además de Pompeya, ¿qué otra ciudad sepultó el Vesubio en el año 79?",
+      "options": [
+        "Ostia",
+        "Herculano",
+        "Rávena",
+        "Rímini"
+      ],
+      "answer": 1,
+      "explanation": "La erupción sepultó Pompeya y Herculano. Sus restos permiten conocer la vida cotidiana romana.",
+      "source": "Q01-14",
+      "minAge": 9,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-15",
+      "game": "Q01",
+      "category": "historia",
+      "prompt": "¿Qué escritura utilizaron los antiguos egipcios en monumentos?",
+      "options": [
+        "Jeroglíficos",
+        "Cuneiforme",
+        "Alfabeto cirílico",
+        "Hangul"
+      ],
+      "answer": 0,
+      "explanation": "Los jeroglíficos podían tallarse en piedra. También se escribían sobre materiales como el papiro, que servía de soporte para textos.",
+      "source": "Q01-15",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-16",
+      "game": "Q01",
+      "category": "historia",
+      "prompt": "¿Qué recurso natural era fundamental para cultivar en el antiguo Egipto?",
+      "options": [
+        "Los bosques alpinos",
+        "El océano Pacífico",
+        "El río Nilo",
+        "Los glaciares"
+      ],
+      "answer": 2,
+      "explanation": "Las comunidades del valle y delta del Nilo dependían del río para cultivar.",
+      "source": "Q01-16",
+      "minAge": 8,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-17",
+      "game": "Q01",
+      "category": "arte",
+      "prompt": "¿Qué técnica aplica normalmente capas transparentes de pigmento mezclado con agua sobre papel?",
+      "options": [
+        "Grabado",
+        "Acuarela",
+        "Mosaico",
+        "Escultura"
+      ],
+      "answer": 1,
+      "explanation": "En la acuarela, la goma arábiga ayuda a fijar el pigmento al papel. Si añades más agua, puedes hacer capas más transparentes.",
+      "source": "Q01-17",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-18",
+      "game": "Q01",
+      "category": "arte",
+      "prompt": "¿Qué técnica forma figuras o patrones con piezas llamadas teselas?",
+      "options": [
+        "Mosaico",
+        "Acuarela",
+        "Fresco",
+        "Aguafuerte"
+      ],
+      "answer": 0,
+      "explanation": "En un mosaico, las piezas pequeñas se llaman teselas. Al juntarlas, se pueden formar figuras o patrones.",
+      "source": "Q01-18",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-19",
+      "game": "Q01",
+      "category": "arte",
+      "prompt": "¿Cómo se llama la técnica que aplica pigmentos sobre un enlucido de cal todavía húmedo?",
+      "options": [
+        "Óleo",
+        "Collage",
+        "Fresco",
+        "Temple"
+      ],
+      "answer": 2,
+      "explanation": "En el fresco, el artista coloca los pigmentos antes de que se seque el enlucido. Por eso puede preparar solo la parte del muro que alcanzará a pintar ese día.",
+      "source": "Q01-19",
+      "minAge": 9,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-20",
+      "game": "Q01",
+      "category": "arte",
+      "prompt": "¿Qué le ocurre a la arcilla después de darle forma y cocerla en un horno de cerámica?",
+      "options": [
+        "Se vuelve más moldeable",
+        "Se convierte en una pieza cerámica dura",
+        "Se vuelve líquida",
+        "Recupera su forma original"
+      ],
+      "answer": 1,
+      "explanation": "Antes de cocerla se puede modelar. La cocción transforma la arcilla en una pieza cerámica dura.",
+      "source": "Q01-20",
+      "minAge": 7,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-21",
+      "game": "Q01",
+      "category": "arte",
+      "prompt": "¿Por qué un lápiz de grafito puede dejar un trazo más claro u oscuro que otro?",
+      "options": [
+        "Por la longitud del lápiz",
+        "Por el color de la madera",
+        "Por la proporción de grafito y arcilla de la mina",
+        "Por la forma del borrador"
+      ],
+      "answer": 2,
+      "explanation": "La mina mezcla grafito y arcilla. Su proporción influye en cómo queda el trazo.",
+      "source": "Q01-21",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-22",
+      "game": "Q01",
+      "category": "musica",
+      "prompt": "Además de usar el arco, ¿cómo se pueden hacer vibrar las cuerdas de un violín?",
+      "options": [
+        "Soplando en el cuerpo",
+        "Pulsándolas con los dedos",
+        "Golpeando el atril",
+        "Girando el estuche"
+      ],
+      "answer": 1,
+      "explanation": "El arco hace vibrar las cuerdas, aunque estas también se pueden pulsar con los dedos.",
+      "source": "Q01-22",
+      "minAge": 7,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-23",
+      "game": "Q01",
+      "category": "musica",
+      "prompt": "¿Qué parte del violín amplifica la vibración de sus cuerdas?",
+      "options": [
+        "El estuche",
+        "El cuerpo de madera",
+        "La punta del arco",
+        "El atril"
+      ],
+      "answer": 1,
+      "explanation": "Las cuerdas producen vibraciones y el cuerpo de madera ayuda a amplificar el sonido.",
+      "source": "Q01-23",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-24",
+      "game": "Q01",
+      "category": "musica",
+      "prompt": "Dentro de un piano acústico, ¿qué ocurre al pulsar una tecla?",
+      "options": [
+        "Un martillo golpea cuerdas",
+        "Una pieza pellizca cuerdas",
+        "Un martillo golpea una membrana",
+        "Vibra una lengüeta de viento"
+      ],
+      "answer": 0,
+      "explanation": "Cada tecla acciona un mecanismo que mueve un pequeño martillo para golpear las cuerdas.",
+      "source": "Q01-24",
+      "minAge": 7,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-25",
+      "game": "Q01",
+      "category": "musica",
+      "prompt": "¿Cuál de estos instrumentos de viento utiliza una lengüeta simple en la boquilla?",
+      "options": [
+        "Oboe",
+        "Fagot",
+        "Flauta transversal",
+        "Clarinete"
+      ],
+      "answer": 3,
+      "explanation": "El clarinete tiene una sola lengüeta en su boquilla. El aire la hace vibrar y las llaves permiten cambiar de nota.",
+      "source": "Q01-25",
+      "minAge": 9,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-26",
+      "game": "Q01",
+      "category": "musica",
+      "prompt": "¿Qué instrumento produce sonido al golpear una membrana?",
+      "options": [
+        "Violín",
+        "Flauta",
+        "Tambor",
+        "Arpa"
+      ],
+      "answer": 2,
+      "explanation": "Al golpear el parche de un tambor, la membrana vibra. Algunos tambores permiten cambiar la tensión del parche para variar el tono.",
+      "source": "Q01-26",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-27",
+      "game": "Q01",
+      "category": "cine",
+      "prompt": "¿Qué se muestra rápidamente, una tras otra, para dar la sensación de movimiento en una película?",
+      "options": [
+        "Pistas de sonido",
+        "Imágenes fijas",
+        "Escalas musicales",
+        "Páginas del guion"
+      ],
+      "answer": 1,
+      "explanation": "Una película presenta imágenes sucesivas llamadas fotogramas. Cuando se muestran con suficiente rapidez, percibimos un movimiento continuo.",
+      "source": "Q01-27",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-28",
+      "game": "Q01",
+      "category": "cine",
+      "prompt": "¿Quién guía a los actores y decide cómo poner en escena una película?",
+      "options": [
+        "La dirección",
+        "La proyección",
+        "La distribución",
+        "La exhibición"
+      ],
+      "answer": 0,
+      "explanation": "La dirección decide con los intérpretes cómo se mueve y actúa cada personaje en la escena. También coordina ese trabajo con el equipo de fotografía.",
+      "source": "Q01-28",
+      "minAge": 7,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-29",
+      "game": "Q01",
+      "category": "cine",
+      "prompt": "¿En qué documento del rodaje se describen escenas, acciones y diálogos?",
+      "options": [
+        "Cartel",
+        "Entrada",
+        "Guion",
+        "Crédito"
+      ],
+      "answer": 2,
+      "explanation": "El guion suele indicar dónde ocurre una escena, qué acciones se ven y qué dicen los personajes. Sirve como punto de partida para rodarla.",
+      "source": "Q01-29",
+      "minAge": 7,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-30",
+      "game": "Q01",
+      "category": "cine",
+      "prompt": "¿Qué nombre recibe la música de una película, en el uso habitual de cine?",
+      "options": [
+        "Subtítulo",
+        "Banda sonora",
+        "Montaje",
+        "Encuadre"
+      ],
+      "answer": 1,
+      "explanation": "Se llama banda sonora a la música de una película. En sentido más amplio, el término también puede incluir diálogos y efectos.",
+      "source": "Q01-30",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-31",
+      "game": "Q01",
+      "category": "cine",
+      "prompt": "¿Cómo se llama el proceso de seleccionar y ordenar los planos de una película?",
+      "options": [
+        "Iluminación",
+        "Maquillaje",
+        "Proyección",
+        "Montaje"
+      ],
+      "answer": 3,
+      "explanation": "Durante el montaje, los planos filmados se seleccionan y se unen en un orden significativo. Una escena final puede incluir tomas rodadas en días diferentes.",
+      "source": "Q01-31",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-32",
+      "game": "Q01",
+      "category": "curiosidades",
+      "prompt": "¿Qué planeta tarda más en girar una vez sobre su eje que en completar una órbita alrededor del Sol?",
+      "options": [
+        "Venus",
+        "Mercurio",
+        "Marte",
+        "Júpiter"
+      ],
+      "answer": 0,
+      "explanation": "Venus tarda unos 243 días terrestres en girar sobre su eje y 225 en dar la vuelta al Sol. Aquí hablamos de la rotación del planeta, no del tiempo entre dos amaneceres.",
+      "source": "Q01-32",
+      "minAge": 10,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q01-33",
+      "game": "Q01",
+      "category": "curiosidades",
+      "prompt": "¿Qué astro tiene la mayor influencia en las mareas oceánicas de la Tierra?",
+      "options": [
+        "La Luna",
+        "El Sol",
+        "Venus",
+        "Júpiter"
+      ],
+      "answer": 0,
+      "explanation": "La Luna ejerce el mayor efecto sobre las mareas oceánicas terrestres. El Sol también influye: cuando ambos se alinean, las diferencias entre marea alta y baja suelen aumentar.",
+      "source": "Q01-33",
+      "minAge": 9,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-34",
+      "game": "Q01",
+      "category": "curiosidades",
+      "prompt": "¿Qué planeta tiene la Gran Mancha Roja?",
+      "options": [
+        "Neptuno",
+        "Venus",
+        "Mercurio",
+        "Júpiter"
+      ],
+      "answer": 3,
+      "explanation": "La Gran Mancha Roja es una tormenta de la atmósfera de Júpiter. Su tamaño cambia con el tiempo y no es una mancha en suelo sólido.",
+      "source": "Q01-34",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-35",
+      "game": "Q01",
+      "category": "curiosidades",
+      "prompt": "¿Dónde está la mayor parte del agua que cubre la superficie terrestre?",
+      "options": [
+        "En los ríos",
+        "En los lagos",
+        "En los océanos",
+        "En las nubes"
+      ],
+      "answer": 2,
+      "explanation": "Los océanos reúnen la mayor parte del agua que cubre alrededor del 71 % de la superficie terrestre.",
+      "source": "Q01-35",
+      "minAge": 7,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q01-36",
+      "game": "Q01",
+      "category": "curiosidades",
+      "prompt": "¿Alrededor de qué planeta orbita Titán?",
+      "options": [
+        "Júpiter",
+        "Saturno",
+        "Urano",
+        "Neptuno"
+      ],
+      "answer": 1,
+      "explanation": "Titán es la mayor luna de Saturno. Tiene una atmósfera densa y lagos de hidrocarburos, no de agua líquida.",
+      "source": "Q01-36",
+      "minAge": 9,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-01",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "La luz que vemos al mirar la Luna la produce la propia Luna.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "El brillo visible de la Luna se debe principalmente a la luz del Sol que refleja su superficie. No brilla como una estrella.",
+      "source": "Q02-01",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-02",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Entre el Sol y la Tierra solamente hay un planeta.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Hay dos: Mercurio y Venus. La Tierra es el tercer planeta desde el Sol.",
+      "source": "Q02-02",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-03",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Vemos el Sol más grande que otras estrellas principalmente porque está mucho más cerca.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "El Sol parece mucho más grande y brillante que otras estrellas porque está mucho más cerca de nosotros.",
+      "source": "Q02-03",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-04",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Hoy hay océanos de agua líquida en la superficie de Marte.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Marte conserva hielo de agua y señales de que en el pasado tuvo ríos y lagos. Su tenue atmósfera actual no permite que el agua líquida dure mucho en la superficie.",
+      "source": "Q02-04",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-05",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Saturno es el único planeta con anillos.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Júpiter, Urano y Neptuno también tienen anillos. Los de Saturno sobresalen por su tamaño y brillo.",
+      "source": "Q02-05",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-06",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Para evaporarse, el agua tiene que hervir primero.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "El agua puede pasar de líquida a vapor sin hervir. Así se seca poco a poco un charco.",
+      "source": "Q02-06",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-07",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Las gotas que aparecen por fuera de un vaso frío pueden venir del vapor de agua del aire.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "El aire junto al vaso se enfría y parte de su vapor de agua se condensa en gotas líquidas. Eso puede ocurrir sin que el vaso tenga fugas.",
+      "source": "Q02-07",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-08",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Mercurio tarda menos de 100 días terrestres en dar una vuelta alrededor del Sol.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Mercurio tarda unos 88 días terrestres en completar una órbita. Ese es su año, no la duración de su día.",
+      "source": "Q02-08",
+      "minAge": 10,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q02-09",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Neptuno está, en promedio, unas treinta veces más lejos del Sol que la Tierra.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Neptuno es el octavo planeta y su distancia media al Sol es aproximadamente treinta veces la de la Tierra.",
+      "source": "Q02-09",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-10",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "La atmósfera de Venus está formada sobre todo por dióxido de carbono.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "El dióxido de carbono es el gas principal de su atmósfera. Esa atmósfera espesa atrapa calor y hace de Venus el planeta más caliente del sistema solar.",
+      "source": "Q02-10",
+      "minAge": 10,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-11",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Urano gira casi de lado mientras orbita el Sol.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Su eje está inclinado casi 98 grados si se mide desde la dirección perpendicular al plano de su órbita. Por eso parece rodar de lado al dar la vuelta al Sol.",
+      "source": "Q02-11",
+      "minAge": 10,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q02-12",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Machu Picchu se encuentra a más de dos mil metros sobre el nivel del mar.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "La ciudadela está en los Andes peruanos, a más de 2,400 metros sobre el nivel del mar.",
+      "source": "Q02-12",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-13",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "En Chichén Itzá se mezclan técnicas mayas con influencias del centro de México.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "En sus edificios se reconocen técnicas de construcción mayas junto con elementos del centro de México. El INAH señala al Templo de los Guerreros como un ejemplo.",
+      "source": "Q02-13",
+      "minAge": 10,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q02-14",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "El Taj Mahal se construyó como residencia del emperador.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "El Taj Mahal es un mausoleo: se construyó en Agra para honrar la memoria de la esposa del emperador Shah Jahan. No era su casa.",
+      "source": "Q02-14",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-15",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Parte de los monumentos de Petra está tallada directamente en la roca.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "En Petra se puede ver un teatro excavado en la roca y un conjunto de tumbas con fachadas talladas. Son ejemplos de cómo se aprovechó la piedra del lugar para crear monumentos.",
+      "source": "Q02-15",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-16",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "En una acuarela, el propio papel puede aportar luminosidad al dibujo.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "El papel se alcanza a ver por debajo de las capas transparentes de color y aporta luminosidad.",
+      "source": "Q02-16",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-17",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Las piezas de un mosaico romano tenían que ser siempre de piedra.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Los mosaicos romanos también podían incorporar piezas pequeñas de vidrio. Esas piezas se conocen como teselas.",
+      "source": "Q02-17",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-18",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "El cuerpo hueco del violín ayuda a amplificar el sonido de las cuerdas.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "El puente transmite la vibración de las cuerdas al cuerpo hueco del violín, que ayuda a producir su sonido.",
+      "source": "Q02-18",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-19",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "En un piano acústico, al tocar una tecla se pellizca una cuerda.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "En el piano acústico la tecla mueve un martillo que golpea las cuerdas. Ese golpe hace que vibren y produzcan sonido.",
+      "source": "Q02-19",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-20",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Un guion gráfico ayuda a planear planos de cine.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Un guion gráfico o storyboard usa imágenes para anticipar cómo se verán y se ordenarán las tomas. El equipo puede consultarlo antes y durante el rodaje.",
+      "source": "Q02-20",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-21",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Poner subtítulos a una película obliga a volver a grabar las voces.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Los subtítulos presentan texto que aparece en momentos determinados de la película. Volver a grabar voces en otro idioma es doblaje; los subtítulos no lo requieren.",
+      "source": "Q02-21",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-22",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "El lado de la Luna que no vemos desde la Tierra nunca recibe luz del Sol.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "La cara lejana también recibe luz solar. Lo que cambia a lo largo del mes es qué parte de la Luna está iluminada y cuál podemos ver desde la Tierra.",
+      "source": "Q02-22",
+      "minAge": 10,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q02-23",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "Aunque es el planeta más grande, Júpiter da una vuelta sobre sí mismo en menos de medio día terrestre.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "La rotación de Júpiter tarda cerca de diez horas. El tamaño de un planeta no determina por sí solo cuánto dura su día.",
+      "source": "Q02-23",
+      "minAge": 10,
+      "difficulty": "expert"
+    },
+    {
+      "id": "Q02-24",
+      "game": "Q02",
+      "category": "mito",
+      "prompt": "En muchos acuíferos, el agua se guarda en poros o grietas de la roca.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "El agua subterránea puede ocupar poros pequeños y grietas de la roca. Un acuífero puede almacenar y transmitir agua sin ser un lago subterráneo que podamos ver.",
+      "source": "Q02-24",
+      "minAge": 10,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q01-E01",
+      "category": "curiosidades",
+      "format": "estimate",
+      "prompt": "Sin buscarlo: ¿aproximadamente qué porcentaje de la superficie terrestre está cubierta de agua?",
+      "options": [
+        "29 %",
+        "51 %",
+        "71 %",
+        "91 %"
+      ],
+      "answer": 2,
+      "explanation": "Cerca del 71 % de la superficie terrestre está cubierta por agua. La mayor parte es océano.",
+      "sourceIds": [
+        "Q01-35"
+      ],
+      "minAge": 10,
+      "difficulty": "normal",
+      "game": "Q01",
+      "source": "Q01-E01"
+    },
+    {
+      "id": "Q01-E02",
+      "category": "historia",
+      "format": "estimate",
+      "prompt": "¿En qué año, aproximadamente, quedó sepultada Pompeya por el Vesubio?",
+      "options": [
+        "79",
+        "179",
+        "479",
+        "979"
+      ],
+      "answer": 0,
+      "explanation": "La erupción del Vesubio ocurrió en el año 79 de nuestra era.",
+      "sourceIds": [
+        "Q01-14"
+      ],
+      "minAge": 13,
+      "difficulty": "normal",
+      "game": "Q01",
+      "source": "Q01-E02"
+    },
+    {
+      "id": "Q01-E03",
+      "category": "musica",
+      "format": "estimate",
+      "prompt": "¿Cuántas cuerdas tiene normalmente un violín acústico?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "El violín convencional tiene cuatro cuerdas, afinadas en sol, re, la y mi.",
+      "sourceIds": [
+        "Q01-22"
+      ],
+      "minAge": 6,
+      "difficulty": "casual",
+      "game": "Q01",
+      "source": "Q01-E03"
+    },
+    {
+      "id": "Q01-I01",
+      "category": "ciencia",
+      "format": "intruder",
+      "prompt": "Por su tipo de astro, ¿cuál es el intruso?",
+      "options": [
+        "Marte",
+        "Venus",
+        "El Sol",
+        "Saturno"
+      ],
+      "answer": 2,
+      "explanation": "El Sol es una estrella; los otros tres son planetas.",
+      "sourceIds": [
+        "Q01-05",
+        "Q01-01",
+        "Q01-02",
+        "Q01-06"
+      ],
+      "minAge": 6,
+      "difficulty": "casual",
+      "game": "Q01",
+      "source": "Q01-I01"
+    },
+    {
+      "id": "Q01-I02",
+      "category": "ciencia",
+      "format": "intruder",
+      "prompt": "Por su tipo de astro, ¿cuál es el intruso?",
+      "options": [
+        "Mercurio",
+        "La Luna",
+        "Venus",
+        "Marte"
+      ],
+      "answer": 1,
+      "explanation": "La Luna es el satélite natural de la Tierra; los otros tres son planetas.",
+      "sourceIds": [
+        "Q01-04",
+        "Q01-01",
+        "Q01-06"
+      ],
+      "minAge": 6,
+      "difficulty": "casual",
+      "game": "Q01",
+      "source": "Q01-I02"
+    },
+    {
+      "id": "Q01-I03",
+      "category": "musica",
+      "format": "intruder",
+      "prompt": "Tres producen sonido con cuerdas y uno es de viento. ¿Cuál es el intruso?",
+      "options": [
+        "Violín",
+        "Piano acústico",
+        "Clarinete",
+        "Guitarra"
+      ],
+      "answer": 2,
+      "explanation": "El clarinete es de viento y usa una lengüeta. El violín y la guitarra tienen cuerdas; en el piano acústico las teclas accionan martillos que golpean cuerdas.",
+      "sourceIds": [
+        "Q01-23",
+        "Q01-24",
+        "Q01-25",
+        "Q01-I03-guitar"
+      ],
+      "minAge": 10,
+      "difficulty": "normal",
+      "game": "Q01",
+      "source": "Q01-I03"
+    },
+    {
+      "id": "Q02-25",
+      "game": "Q02",
+      "category": "curiosidades",
+      "prompt": "Las arañas son insectos.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Las arañas tienen ocho patas; los insectos tienen seis.",
+      "source": "Q02-25",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-26",
+      "game": "Q02",
+      "category": "ciencia",
+      "prompt": "Los delfines necesitan subir a la superficie para respirar.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Respiran aire con pulmones, como nosotros.",
+      "source": "Q02-26",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-27",
+      "game": "Q02",
+      "category": "curiosidades",
+      "prompt": "Un pulpo tiene tres corazones.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Dos envían sangre a las branquias y el tercero al resto del cuerpo.",
+      "source": "Q02-27",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-28",
+      "game": "Q02",
+      "category": "curiosidades",
+      "prompt": "El color rosado de los flamencos tiene que ver con lo que comen.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Los pigmentos de algunos alimentos, como ciertas algas y crustáceos, dan color a sus plumas.",
+      "source": "Q02-28",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-29",
+      "game": "Q02",
+      "category": "ciencia",
+      "prompt": "Los tiburones tienen un esqueleto de huesos, como el nuestro.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Su esqueleto está hecho de cartílago, un tejido parecido al que tenemos en las orejas.",
+      "source": "Q02-29",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-30",
+      "game": "Q02",
+      "category": "ciencia",
+      "prompt": "En las nubes puede haber gotitas de agua.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "El agua del aire puede condensarse en gotas pequeñas y formar nubes.",
+      "source": "Q02-30",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-31",
+      "game": "Q02",
+      "category": "ciencia",
+      "prompt": "El hielo siempre tiene que derretirse antes de convertirse en vapor.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "También puede pasar directamente de hielo a vapor. Se llama sublimación.",
+      "source": "Q02-31",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-32",
+      "game": "Q02",
+      "category": "curiosidades",
+      "prompt": "Cada color de los aros olímpicos representa un continente específico.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 1,
+      "explanation": "Los aros representan la unión de los continentes, pero no hay un color asignado a cada uno.",
+      "source": "Q02-32",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-33",
+      "game": "Q02",
+      "category": "cine",
+      "prompt": "En muchas funciones de cine mudo había músicos tocando en vivo.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Un pianista o incluso una orquesta podía acompañar la película en la sala.",
+      "source": "Q02-33",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-34",
+      "game": "Q02",
+      "category": "historia",
+      "prompt": "En el antiguo Egipto se usaba una planta para fabricar material de escritura.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "El papiro se elaboraba a partir de los tallos de una planta que crecía cerca del Nilo.",
+      "source": "Q02-34",
+      "minAge": 8,
+      "difficulty": "normal"
+    },
+    {
+      "id": "Q02-35",
+      "game": "Q02",
+      "category": "curiosidades",
+      "prompt": "El chocolate se obtiene de semillas que crecen dentro de un fruto.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Las semillas del cacao están dentro de una mazorca. Se procesan para producir chocolate.",
+      "source": "Q02-35",
+      "minAge": 6,
+      "difficulty": "casual"
+    },
+    {
+      "id": "Q02-36",
+      "game": "Q02",
+      "category": "curiosidades",
+      "prompt": "Las crías de los delfines toman leche.",
+      "options": [
+        "Realidad",
+        "Mito"
+      ],
+      "answer": 0,
+      "explanation": "Los delfines son mamíferos, y alimentan así a sus crías.",
+      "source": "Q02-36",
+      "minAge": 6,
+      "difficulty": "casual"
+    }
+  ],
+  "references": {
+    "Q01-01": {
+      "url_fuente": "https://science.nasa.gov/planetary-science/focus-areas/",
+      "titulo": "Studying Our Solar System · Planets",
+      "pasaje": "Identifica a Mercurio como el planeta más cercano al Sol.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-02": {
+      "url_fuente": "https://science.nasa.gov/saturn/facts/",
+      "titulo": "Saturn: Facts · Rings",
+      "pasaje": "Los anillos principales A, B y C contienen partículas que van de granos helados a bloques.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-03": {
+      "url_fuente": "https://science.nasa.gov/planetary-science/focus-areas/",
+      "titulo": "Studying Our Solar System · Planets",
+      "pasaje": "Júpiter es el planeta de mayor tamaño y más del doble de masivo que los demás juntos.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-04": {
+      "url_fuente": "https://science.nasa.gov/resource/earths-moon-poster-version-c/",
+      "titulo": "Earth’s Moon Poster · texto introductorio",
+      "pasaje": "La Luna es el único satélite natural de la Tierra.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-05": {
+      "url_fuente": "https://science.nasa.gov/sun/facts/",
+      "titulo": "Sun: Facts · Introduction",
+      "pasaje": "El Sol es la única estrella del sistema solar y su gravedad lo mantiene unido.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-06": {
+      "url_fuente": "https://science.nasa.gov/mars/facts/",
+      "titulo": "Mars: Facts · Introduction",
+      "pasaje": "Los minerales de hierro del suelo marciano se oxidan y le dan a la superficie un color rojizo.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-07": {
+      "url_fuente": "https://whc.unesco.org/en/list/483/",
+      "titulo": "Pre-Hispanic City of Chichen-Itza · ficha y resumen",
+      "pasaje": "La ficha identifica a México y sitúa el sitio en Yucatán.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-08": {
+      "url_fuente": "https://whc.unesco.org/en/list/274/",
+      "titulo": "Historic Sanctuary of Machu Picchu · Outstanding Universal Value",
+      "pasaje": "El santuario está en los Andes peruanos y es parte del sistema de protección del Perú.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-09": {
+      "url_fuente": "https://whc.unesco.org/en/list/438",
+      "titulo": "The Great Wall · Outstanding Universal Value",
+      "pasaje": "La UNESCO vincula la Gran Muralla con el valor cultural y nacional de China.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-10": {
+      "url_fuente": "https://whc.unesco.org/en/list/326/",
+      "titulo": "Petra · ficha y Outstanding Universal Value",
+      "pasaje": "La ficha lista a Jordania; describe una ciudad nabatea parcialmente excavada en roca.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-11": {
+      "url_fuente": "https://whc.unesco.org/en/list/252",
+      "titulo": "Taj Mahal · Outstanding Universal Value",
+      "pasaje": "El mausoleo de mármol blanco está en Agra, India.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-12": {
+      "url_fuente": "https://whc.unesco.org/en/list/483/",
+      "titulo": "Pre-Hispanic City of Chichen-Itza · Outstanding Universal Value",
+      "pasaje": "Técnicas mayas se fusionaron con nuevos elementos del centro de México.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-13": {
+      "url_fuente": "https://whc.unesco.org/en/list/274/",
+      "titulo": "Historic Sanctuary of Machu Picchu · Outstanding Universal Value",
+      "pasaje": "La UNESCO lo presenta como uno de los testimonios materiales más importantes de la civilización inca.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-14": {
+      "url_fuente": "https://whc.unesco.org/en/list/829",
+      "titulo": "Archaeological Areas of Pompei, Herculaneum and Torre Annunziata · resumen",
+      "pasaje": "La erupción del Vesubio en el año 79 sepultó Pompeya y Herculano.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-15": {
+      "url_fuente": "https://www.britishmuseum.org/sites/default/files/2025-05/Ancient-Egypt-Symbols-Visit-Resource-Ages-7-11.pdf#page=4",
+      "titulo": "Ancient Egypt: Symbols of the Pharaoh · p. 4",
+      "pasaje": "Describe los jeroglíficos tallados en piedra, tumbas y muros de templos.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-16": {
+      "url_fuente": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf#page=8",
+      "titulo": "The Art of Ancient Egypt · II. A Summary of Ancient Egyptian History",
+      "pasaje": "Describe el valle del Nilo y señala que el reino de Egipto es el más antiguo conocido de África.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-17": {
+      "url_fuente": "https://www.metmuseum.org/perspectives/materials-and-techniques-drawing-watercolor",
+      "titulo": "Watercolor · párrafos iniciales",
+      "pasaje": "Describe un medio acuoso con pigmento y goma arábiga, aplicado típicamente sobre papel.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-18": {
+      "url_fuente": "https://www.getty.edu/publications/romanmosaics/glossary/",
+      "titulo": "Roman Mosaics · glosario: opus tessellatum / tessera",
+      "pasaje": "Las teselas son piezas pequeñas de piedra, vidrio o terracota que se usan en mosaicos.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-19": {
+      "url_fuente": "https://resources.metmuseum.org/resources/metpublications/pdf/Medieval_Art_A_Resource_for_Educators.pdf#page=149",
+      "titulo": "Medieval Art: A Resource for Educators · técnicas de mural",
+      "pasaje": "Explica que se aplicaba una capa fina y húmeda de yeso solo en la zona que se pintaría ese día.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-20": {
+      "url_fuente": "https://www.metmuseum.org/fr/perspectives/immaterial-clay-transcript",
+      "titulo": "Immaterial: Clay · intervención de Connors McQuade",
+      "pasaje": "Describe cómo se prepara y modela la arcilla y luego se cuece.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-21": {
+      "url_fuente": "https://www.metmuseum.org/perspectives/materials-and-techniques-drawing-graphite",
+      "titulo": "Graphite · fabricación y dureza",
+      "pasaje": "Los lápices encapsulan barras de grafito y arcilla; su dureza cambia según la mezcla.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-22": {
+      "url_fuente": "https://www.metmuseum.org/art/collection/search/504918",
+      "titulo": "Violin – German · descripción y clasificación",
+      "pasaje": "La ficha describe cuatro cuerdas y clasifica el violín como cordófono de arco.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-23": {
+      "url_fuente": "https://www.metmuseum.org/perspectives/meet-musical-instruments-galleries-families",
+      "titulo": "Meet Musical Instruments at The Met! · Chordophones",
+      "pasaje": "Define los cordófonos por la vibración de las cuerdas y presenta un violín de Stradivari.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-24": {
+      "url_fuente": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism002.html",
+      "titulo": "The Sound-Producing Mechanism · Yamaha",
+      "pasaje": "Al pulsar una tecla, un martillo del piano golpea las cuerdas.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-25": {
+      "url_fuente": "https://www.yamaha.com/en/musical_instrument_guide/clarinet/mechanism/mechanism004.html",
+      "titulo": "The Modern Clarinet · Yamaha",
+      "pasaje": "El clarinete emite sonido mediante una lengüeta simple unida a la boquilla.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-26": {
+      "url_fuente": "https://www.si.edu/object/nmafa_74-9-14",
+      "titulo": "Iya’lu dundun (drum) · Smithsonian",
+      "pasaje": "Se golpea la membrana del tambor con una baqueta curva para producir sonidos.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-27": {
+      "url_fuente": "https://catdir.loc.gov/catdir/enhancements/fy0641/2005044104-s.html",
+      "titulo": "Library of Congress · Sample text: frames per second / flicker",
+      "pasaje": "La sucesión de fotogramas fijos resulta perceptualmente continua al mostrarse con suficiente rapidez.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-28": {
+      "url_fuente": "https://www.screenskills.com/job-profiles/browse/film-and-tv-drama/development-film-and-tv-drama-job-profiles/director-film-and-tv-drama",
+      "titulo": "Director in Film and TV Drama · What does a director do?",
+      "pasaje": "El director coordina con intérpretes cómo se colocan, se mueven y dicen el diálogo.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-29": {
+      "url_fuente": "https://www.oscars.org/sites/oscars/files/scriptsample.pdf#page=2",
+      "titulo": "Academy · Sample Script / Format Guide · p. 2",
+      "pasaje": "El ejemplo incluye encabezados de escenas, acciones y parlamentos de personajes.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-30": {
+      "url_fuente": "https://dle.rae.es/banda",
+      "titulo": "RAE/ASALE, DLE · banda sonora",
+      "pasaje": "Una acepción recoge los sonidos grabados de la película; otra se refiere a la música de la película.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-31": {
+      "url_fuente": "https://www.screenskills.com/job-profiles/browse/film-and-tv-drama/post-production/editor-film-and-tv-drama/",
+      "titulo": "Editor in Film and TV Drama · What does an editor do?",
+      "pasaje": "El editor reúne el material filmado, que normalmente no se rueda en orden narrativo.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-32": {
+      "url_fuente": "https://science.nasa.gov/venus/venus-facts/",
+      "titulo": "Venus: Facts · Size and Distance / Orbit and Rotation",
+      "pasaje": "Venus tarda 243 días terrestres en rotar y unos 225 en completar su órbita.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-33": {
+      "url_fuente": "https://oceanservice.noaa.gov/education/tutorial_tides/media/supp_tide02.html",
+      "titulo": "NOAA · What Causes Tides? · Solar versus lunar tidal force",
+      "pasaje": "La fuerza generadora de mareas del Sol es aproximadamente la mitad de la lunar.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-34": {
+      "url_fuente": "https://science.nasa.gov/jupiter/jupiter-facts/",
+      "titulo": "Jupiter: Facts · Introduction / Atmosphere",
+      "pasaje": "La Gran Mancha Roja es una gran tormenta en Júpiter.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-35": {
+      "url_fuente": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth?qt-science_center_objects=0",
+      "titulo": "How Much Water is There on Earth? · USGS",
+      "pasaje": "Aproximadamente el 71 % de la superficie terrestre está cubierta por agua.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q01-36": {
+      "url_fuente": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "titulo": "Titan: Facts · Introduction",
+      "pasaje": "Titán es la luna de mayor tamaño de Saturno y posee una atmósfera densa.",
+      "fecha_consulta": "2026-12-15",
+      "estado": "verificado"
+    },
+    "Q02-01": {
+      "url_fuente": "https://science.nasa.gov/moon/moonlight/",
+      "titulo": "Moonlight — NASA Science",
+      "pasaje": "Introducción: el brillo lunar procede de la luz solar reflejada.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-02": {
+      "url_fuente": "https://science.nasa.gov/earth/facts/",
+      "titulo": "Facts About Earth — NASA Science",
+      "pasaje": "Párrafo inicial sobre el nombre y Formation: la Tierra es el tercer planeta contado desde el Sol.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-03": {
+      "url_fuente": "https://science.nasa.gov/sun/facts/",
+      "titulo": "Our Sun: Facts — NASA Science",
+      "pasaje": "Párrafo introductorio: el Sol es una estrella enana amarilla y la única estrella del sistema solar.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-04": {
+      "url_fuente": "https://science.nasa.gov/mars/facts/",
+      "titulo": "Mars: Facts — NASA Science",
+      "pasaje": "Surface: antiguos valles fluviales y lechos lacustres; la atmósfera moderna es demasiado tenue para que dure el agua líquida superficial.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-05": {
+      "url_fuente": "https://science.nasa.gov/mission/cassini/faq/",
+      "titulo": "FAQ — Cassini, NASA Science",
+      "pasaje": "Bloque de preguntas sobre anillos: Júpiter, Urano y Neptuno también tienen anillos.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-06": {
+      "url_fuente": "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle",
+      "titulo": "Evaporation and the Water Cycle — USGS",
+      "pasaje": "Definición y ejemplos: la evaporación convierte agua líquida en vapor, también desde superficies de agua.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-07": {
+      "url_fuente": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+      "titulo": "Condensation and the Water Cycle — USGS",
+      "pasaje": "Introducción: la condensación es el paso de vapor de agua del aire a agua líquida.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-08": {
+      "url_fuente": "https://science.nasa.gov/mercury/facts/",
+      "titulo": "Mercury: Facts — NASA Science",
+      "pasaje": "Orbit and Rotation: un año en Mercurio dura 88 días terrestres.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-09": {
+      "url_fuente": "https://science.nasa.gov/neptune/neptune-facts/",
+      "titulo": "Neptune: Facts — NASA Science",
+      "pasaje": "Introducción y Size and Distance: Neptuno es el octavo planeta y se sitúa a unas 30 unidades astronómicas.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-10": {
+      "url_fuente": "https://science.nasa.gov/venus/venus-facts/",
+      "titulo": "Venus: Facts — NASA Science",
+      "pasaje": "Atmosphere: predomina el dióxido de carbono; la atmósfera espesa retiene calor por efecto invernadero.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-11": {
+      "url_fuente": "https://science.nasa.gov/uranus/facts/",
+      "titulo": "Uranus: Facts — NASA Science",
+      "pasaje": "Orbit and Rotation: inclinación axial de 97.77 grados.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-12": {
+      "url_fuente": "https://whc.unesco.org/en/documents/9434",
+      "titulo": "NHK World Heritage 100 Series: Historic Sanctuary of Machu Picchu — UNESCO World Heritage Centre",
+      "pasaje": "Descripción del documento (línea 92): ciudadela inca en una cresta de los Andes peruanos, a unos 2,400 metros.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-13": {
+      "url_fuente": "https://lugares.inah.gob.mx/es/node/6131",
+      "titulo": "Ciudad prehispánica de Chichén-Itzá — INAH",
+      "pasaje": "Descripción (línea 174): combinación de técnicas mayas y del centro de México, visible en el Templo de los Guerreros.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-14": {
+      "url_fuente": "https://asi.nic.in/pages/WorldHeritageAgra",
+      "titulo": "World Heritage: Taj Mahal, Agra — Archaeological Survey of India",
+      "pasaje": "Descripción del Taj Mahal (líneas 26–29): Shah Jahan lo construyó en memoria de Mumtaz Mahal y el complejo incluye su mausoleo.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-15": {
+      "url_fuente": "https://international.visitjordan.com/wheretogo/petra/",
+      "titulo": "Petra, Jordan | Trails, Petra by Night & UNESCO Wonder — Jordan Tourism Board",
+      "pasaje": "Main Trail (línea 143): el recorrido incluye un teatro excavado directamente en la roca y las tumbas reales talladas.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-16": {
+      "url_fuente": "https://www.metmuseum.org/perspectives/materials-and-techniques-drawing-watercolor",
+      "titulo": "Watercolor — The Metropolitan Museum of Art",
+      "pasaje": "Introducción: medio en agua, normalmente sobre papel blanco, apreciado por la luminosidad de sus colores transparentes.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-17": {
+      "url_fuente": "https://www.getty.edu/art/exhibitions/roman_mosaics/",
+      "titulo": "Roman Mosaics across the Empire — Getty Museum",
+      "pasaje": "Introducción de la exposición: las teselas son piezas de piedra o vidrio con las que se componen escenas y patrones.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-18": {
+      "url_fuente": "https://www.yamaha.com/en/musical_instrument_guide/violin/mechanism/mechanism004.html",
+      "titulo": "The Structure of the Violin: How sound is produced — Yamaha",
+      "pasaje": "Inicio y descripción acústica: la cuerda frotada vibra y el puente comunica la vibración al cuerpo.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-19": {
+      "url_fuente": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism002.html",
+      "titulo": "The Structure of the Piano: The Sound-Producing Mechanism — Yamaha",
+      "pasaje": "Primer bloque de mecanismo: al presionar la tecla, un martillo golpea las cuerdas.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-20": {
+      "url_fuente": "https://www.adobe.com/creativecloud/video/hub/guides/guide-to-sequence-shots-in-film.html",
+      "titulo": "Sequence shots in film and how to use them — Adobe",
+      "pasaje": "Párrafo sobre storyboard: ayuda como mapa plano por plano para organizar el rodaje.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-21": {
+      "url_fuente": "https://www.w3.org/TR/media-accessibility-reqs/",
+      "titulo": "Media Accessibility User Requirements — W3C",
+      "pasaje": "Bloque de captions y subtítulos: se presentan como texto, separado del audio principal y sincronizado con la reproducción.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-22": {
+      "url_fuente": "https://science.nasa.gov/moon/top-moon-questions/",
+      "titulo": "Top Moon Questions — NASA Science",
+      "pasaje": "Pregunta sobre el lado oscuro: la cara lejana recibe luz solar; de forma general, la luz y la oscuridad alternan en ambas caras.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-23": {
+      "url_fuente": "https://science.nasa.gov/jupiter/jupiter-facts/",
+      "titulo": "Jupiter Facts — NASA Science",
+      "pasaje": "Orbit and Rotation: Júpiter tiene el día más corto; una rotación tarda unas 9.9 horas.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q02-24": {
+      "url_fuente": "https://www.usgs.gov/water-science-school/water-cycle",
+      "titulo": "Water cycle — USGS",
+      "pasaje": "Bloque sobre depósitos o pools: el agua de acuíferos está en grietas y poros de la roca.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "verificado"
+    },
+    "Q01-I03-guitar": {
+      "url_fuente": "https://www.metmuseum.org/es/essays/the-guitar",
+      "titulo": "The Guitar · The Met",
+      "pasaje": "La guitarra es un instrumento de cuerdas pulsadas.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "fuente_primaria_adicional"
+    },
+    "Q01-E01": {
+      "url_fuente": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth?qt-science_center_objects=0",
+      "titulo": "Reto de sobremesa · fuentes verificables",
+      "pasaje": "Cerca del 71 % de la superficie terrestre está cubierta por agua. La mayor parte es océano.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "fuentes_base_Dot_v17"
+    },
+    "Q01-E02": {
+      "url_fuente": "https://whc.unesco.org/en/list/829",
+      "titulo": "Reto de sobremesa · fuentes verificables",
+      "pasaje": "La erupción del Vesubio ocurrió en el año 79 de nuestra era.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "fuentes_base_Dot_v17"
+    },
+    "Q01-E03": {
+      "url_fuente": "https://www.metmuseum.org/art/collection/search/504918",
+      "titulo": "Reto de sobremesa · fuentes verificables",
+      "pasaje": "El violín convencional tiene cuatro cuerdas, afinadas en sol, re, la y mi.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "fuentes_base_Dot_v17"
+    },
+    "Q01-I01": {
+      "url_fuente": "https://science.nasa.gov/sun/facts/",
+      "titulo": "Reto de sobremesa · fuentes verificables",
+      "pasaje": "El Sol es una estrella. Marte, Venus y Saturno son planetas del sistema solar.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "fuentes_base_Dot_v17"
+    },
+    "Q01-I02": {
+      "url_fuente": "https://science.nasa.gov/resource/earths-moon-poster-version-c/",
+      "titulo": "Reto de sobremesa · fuentes verificables",
+      "pasaje": "La Luna es el satélite natural de la Tierra. Los otros tres son planetas.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "fuentes_base_Dot_v17"
+    },
+    "Q01-I03": {
+      "url_fuente": "https://www.metmuseum.org/perspectives/meet-musical-instruments-galleries-families",
+      "titulo": "Reto de sobremesa · fuentes verificables",
+      "pasaje": "El clarinete es de viento y usa una lengüeta. El violín y la guitarra tienen cuerdas; en el piano acústico las teclas accionan martillos que golpean cuerdas.",
+      "fecha_consulta": "2026-12-16",
+      "estado": "fuentes_base_Dot_v17"
+    },
+    "Q02-25": {
+      "url_fuente": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+      "titulo": "Smithsonian — What Is an Insect?",
+      "pasaje": "Distingue a los insectos y las arañas por sus seis y ocho patas.",
+      "fecha_consulta": "2026-12-18",
+      "estado": "verificado"
+    },
+    "Q02-26": {
+      "url_fuente": "https://oceanservice.noaa.gov/facts/dolphin.html",
+      "titulo": "NOAA — Are dolphins fish?",
+      "pasaje": "Los delfines respiran aire mediante pulmones.",
+      "fecha_consulta": "2026-12-18",
+      "estado": "verificado"
+    },
+    "Q02-27": {
+      "url_fuente": "https://www.noaa.gov/stories/love-is-in-air-and-sea-5-facts-about-affections-of-marine-creatures",
+      "titulo": "NOAA — Marine creature facts",
+      "pasaje": "Describe los tres corazones y sus funciones.",
+      "fecha_consulta": "2026-12-18",
+      "estado": "verificado"
+    },
+    "Q02-28": {
+      "url_fuente": "https://animals.sandiegozoo.org/animals/flamingo",
+      "titulo": "San Diego Zoo — Flamingo",
+      "pasaje": "La dieta aporta los pigmentos carotenoides del plumaje.",
+      "fecha_consulta": "2026-12-18",
+      "estado": "verificado"
+    },
+    "Q02-29": {
+      "url_fuente": "https://sanctuaries.noaa.gov/magazine/4/sharks-in-sanctuaries/",
+      "titulo": "NOAA — Sharks in your national marine sanctuaries",
+      "pasaje": "El esqueleto de los tiburones es de cartílago.",
+      "fecha_consulta": "2026-12-18",
+      "estado": "verificado"
+    },
+    "Q02-30": {
+      "url_fuente": "https://www.usgs.gov/water-science-school/science/el-ciclo-del-agua-water-cycle-schools-spanish",
+      "titulo": "USGS — El ciclo del agua",
+      "pasaje": "Explica la condensación y el agua presente en nubes.",
+      "fecha_consulta": "2026-12-18",
+      "estado": "verificado"
+    },
+    "Q02-31": {
+      "url_fuente": "https://www.usgs.gov/water-science-school/science/el-ciclo-del-agua-water-cycle-schools-spanish",
+      "titulo": "USGS — El ciclo del agua",
+      "pasaje": "Describe la sublimación sin fase líquida.",
+      "fecha_consulta": "2026-12-18",
+      "estado": "verificado"
+    },
+    "Q02-32": {
+      "url_fuente": "https://www.olympics.com/ioc/faq/olympic-symbol-and-identity/what-is-the-meaning-of-the-olympic-rings",
+      "titulo": "Comité Olímpico Internacional — Olympic rings",
+      "pasaje": "La FAQ aclara que no hay correspondencia individual color-continente.",
+      "fecha_consulta": "2026-12-18",
+      "estado": "verificado"
+    },
+    "Q02-33": {
+      "url_fuente": "https://blogs.loc.gov/now-see-hear/2014/06/the-sound-of-silents/",
+      "titulo": "Library of Congress — The Sound of Silents",
+      "pasaje": "Describe el acompañamiento musical de las primeras proyecciones.",
+      "fecha_consulta": "2026-12-18",
+      "estado": "verificado"
+    },
+    "Q02-34": {
+      "url_fuente": "https://www.metmuseum.org/essays/papyrus-in-ancient-egypt",
+      "titulo": "The Met — Papyrus in Ancient Egypt",
+      "pasaje": "Presenta los usos del papiro en Egipto antiguo.",
+      "fecha_consulta": "2026-12-18",
+      "estado": "verificado"
+    },
+    "Q02-35": {
+      "url_fuente": "https://dmbotanicalgarden.com/wp-content/uploads/2024/07/Plants-in-the-Pantry.pdf#page=5",
+      "titulo": "Greater Des Moines Botanical Garden — Chocolate Chat",
+      "pasaje": "El chocolate se fabrica a partir de las semillas del cacao.",
+      "fecha_consulta": "2026-12-18",
+      "estado": "verificado"
+    },
+    "Q02-36": {
+      "url_fuente": "https://oceanservice.noaa.gov/facts/dolphin.html",
+      "titulo": "NOAA — Are dolphins fish?",
+      "pasaje": "Las madres alimentan a sus crías con leche.",
+      "fecha_consulta": "2026-12-18",
+      "estado": "verificado"
+    }
+  }
+}
