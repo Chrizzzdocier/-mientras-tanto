@@ -1,0 +1,383 @@
+{
+  "version": "1.4",
+  "workTarget": "3.2.0",
+  "coordinates": "percent viewBox; HTML renders labeled evidence controls; proofs and logic remain official",
+  "scenes": [
+    {
+      "caseId": "A06",
+      "sceneId": "biblioteca",
+      "src": "recursos/a06/biblioteca.svg",
+      "workPath": "./assets/a06/sala.svg",
+      "requiresSceneArtDeclaration": false,
+      "viewBox": [
+        0,
+        0,
+        360,
+        640
+      ],
+      "layers": [
+        "ambiente",
+        "mobiliario",
+        "luz-local",
+        "interactivos",
+        "acabado"
+      ],
+      "hotspots": [
+        {
+          "evidenceId": "plan-riel",
+          "x": 20,
+          "y": 44
+        },
+        {
+          "evidenceId": "registro-carro",
+          "x": 72,
+          "y": 70
+        }
+      ],
+      "stateAssets": {
+        "01": "recursos/a06/biblioteca-01.svg",
+        "10": "recursos/a06/biblioteca-10.svg",
+        "11": "recursos/a06/biblioteca-11.svg"
+      },
+      "workArtCandidate": {
+        "src": "./assets/a06/sala.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "plan-riel",
+          "registro-carro"
+        ],
+        "variants": {
+          "01": "./assets/a06/sala-01.svg",
+          "10": "./assets/a06/sala-10.svg",
+          "11": "./assets/a06/sala-11.svg"
+        }
+      }
+    },
+    {
+      "caseId": "A06",
+      "sceneId": "deposito",
+      "src": "recursos/a06/deposito.svg",
+      "workPath": "./assets/a06/deposito.svg",
+      "requiresSceneArtDeclaration": true,
+      "viewBox": [
+        0,
+        0,
+        360,
+        640
+      ],
+      "layers": [
+        "ambiente",
+        "mobiliario",
+        "luz-local",
+        "interactivos",
+        "acabado"
+      ],
+      "hotspots": [
+        {
+          "evidenceId": "salida-segura",
+          "x": 54,
+          "y": 54
+        }
+      ],
+      "stateAssets": {
+        "1": "recursos/a06/deposito-1.svg"
+      },
+      "workArtCandidate": {
+        "src": "./assets/a06/deposito.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "salida-segura"
+        ],
+        "variants": {
+          "1": "./assets/a06/deposito-1.svg"
+        }
+      }
+    },
+    {
+      "caseId": "ER05",
+      "sceneId": "camarin",
+      "src": "recursos/er05/camarin.svg",
+      "workPath": "./assets/er05/camarin.svg",
+      "requiresSceneArtDeclaration": false,
+      "viewBox": [
+        0,
+        0,
+        360,
+        640
+      ],
+      "layers": [
+        "ambiente",
+        "mobiliario",
+        "luz-local",
+        "interactivos",
+        "acabado"
+      ],
+      "hotspots": [
+        {
+          "evidenceId": "persiana-plano",
+          "x": 25,
+          "y": 69
+        },
+        {
+          "evidenceId": "sello-fecha",
+          "x": 74,
+          "y": 58
+        }
+      ],
+      "stateAssets": {
+        "01": "recursos/er05/camarin-01.svg",
+        "10": "recursos/er05/camarin-10.svg",
+        "11": "recursos/er05/camarin-11.svg"
+      },
+      "workArtCandidate": {
+        "src": "./assets/er05/camarin.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "persiana-plano",
+          "sello-fecha"
+        ],
+        "variants": {
+          "01": "./assets/er05/camarin-01.svg",
+          "10": "./assets/er05/camarin-10.svg",
+          "11": "./assets/er05/camarin-11.svg"
+        }
+      }
+    },
+    {
+      "caseId": "ER05",
+      "sceneId": "ventana",
+      "src": "recursos/er05/ventana.svg",
+      "workPath": "./assets/er05/ventana.svg",
+      "requiresSceneArtDeclaration": false,
+      "viewBox": [
+        0,
+        0,
+        360,
+        640
+      ],
+      "layers": [
+        "ambiente",
+        "mobiliario",
+        "luz-local",
+        "interactivos",
+        "acabado"
+      ],
+      "hotspots": [
+        {
+          "evidenceId": "guia_actual",
+          "x": 30,
+          "y": 57
+        },
+        {
+          "evidenceId": "guia_vieja",
+          "x": 73,
+          "y": 69
+        }
+      ],
+      "stateAssets": {
+        "01": "recursos/er05/ventana-01.svg",
+        "10": "recursos/er05/ventana-10.svg",
+        "11": "recursos/er05/ventana-11.svg"
+      },
+      "workArtCandidate": {
+        "src": "./assets/er05/ventana.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "guia_actual",
+          "guia_vieja"
+        ],
+        "variants": {
+          "01": "./assets/er05/ventana-01.svg",
+          "10": "./assets/er05/ventana-10.svg",
+          "11": "./assets/er05/ventana-11.svg"
+        }
+      }
+    },
+    {
+      "caseId": "ER05",
+      "sceneId": "prensa",
+      "src": "recursos/er05/prensa.svg",
+      "workPath": "./assets/er05/prensa.svg",
+      "requiresSceneArtDeclaration": false,
+      "viewBox": [
+        0,
+        0,
+        360,
+        640
+      ],
+      "layers": [
+        "ambiente",
+        "mobiliario",
+        "luz-local",
+        "interactivos",
+        "acabado"
+      ],
+      "hotspots": [
+        {
+          "evidenceId": "registro_capas",
+          "x": 41,
+          "y": 64
+        },
+        {
+          "evidenceId": "matriz",
+          "x": 74,
+          "y": 52
+        }
+      ],
+      "stateAssets": {
+        "01": "recursos/er05/prensa-01.svg",
+        "10": "recursos/er05/prensa-10.svg",
+        "11": "recursos/er05/prensa-11.svg"
+      },
+      "workArtCandidate": {
+        "src": "./assets/er05/prensa.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "registro_capas",
+          "matriz"
+        ],
+        "variants": {
+          "01": "./assets/er05/prensa-01.svg",
+          "10": "./assets/er05/prensa-10.svg",
+          "11": "./assets/er05/prensa-11.svg"
+        }
+      }
+    }
+  ],
+  "objects": [
+    {
+      "caseId": "A06",
+      "sceneId": "biblioteca",
+      "objectId": "plano",
+      "title": "Plano plegado",
+      "states": {
+        "cerrado": "recursos/a06/objetos/plano-cerrado.svg",
+        "abierto": "recursos/a06/objetos/plano-abierto.svg"
+      },
+      "renderOnly": true
+    },
+    {
+      "caseId": "A06",
+      "sceneId": "biblioteca",
+      "objectId": "tarjeta",
+      "title": "Tarjeta de rieles",
+      "states": {
+        "suelta": "recursos/a06/objetos/tarjeta-suelta.svg",
+        "guardada": "recursos/a06/objetos/tarjeta-guardada.svg"
+      },
+      "renderOnly": true
+    },
+    {
+      "caseId": "A06",
+      "sceneId": "deposito",
+      "objectId": "marcador",
+      "title": "Marcador de salida",
+      "states": {
+        "suelto": "recursos/a06/objetos/marcador-suelto.svg",
+        "guardado": "recursos/a06/objetos/marcador-guardado.svg"
+      },
+      "renderOnly": true
+    },
+    {
+      "caseId": "A06",
+      "sceneId": "biblioteca",
+      "objectId": "guia",
+      "title": "Guía plegable",
+      "states": {
+        "ausente": "recursos/a06/objetos/guia-ausente.svg",
+        "ensamblado": "recursos/a06/objetos/guia-ensamblado.svg"
+      },
+      "renderOnly": true
+    },
+    {
+      "caseId": "ER05",
+      "sceneId": "camarin",
+      "objectId": "persiana",
+      "title": "Persiana de papel",
+      "states": {
+        "suelta": "recursos/er05/objetos/persiana-suelta.svg",
+        "recogido": "recursos/er05/objetos/persiana-recogido.svg"
+      },
+      "renderOnly": true
+    },
+    {
+      "caseId": "ER05",
+      "sceneId": "ventana",
+      "objectId": "soporte",
+      "title": "Soporte de ventana",
+      "states": {
+        "suelto": "recursos/er05/objetos/soporte-suelto.svg",
+        "recogido": "recursos/er05/objetos/soporte-recogido.svg"
+      },
+      "renderOnly": true
+    },
+    {
+      "caseId": "ER05",
+      "sceneId": "ventana",
+      "objectId": "visor",
+      "title": "Visor montado",
+      "states": {
+        "ausente": "recursos/er05/objetos/visor-ausente.svg",
+        "ensamblado": "recursos/er05/objetos/visor-ensamblado.svg"
+      },
+      "renderOnly": true
+    }
+  ],
+  "pieces": [
+    {
+      "caseId": "A06",
+      "pieceId": "persona",
+      "src": "recursos/a06/fichas/persona.svg",
+      "workPath": "./assets/a06/persona.svg"
+    },
+    {
+      "caseId": "A06",
+      "pieceId": "carro",
+      "src": "recursos/a06/fichas/carro.svg",
+      "workPath": "./assets/a06/carro.svg"
+    },
+    {
+      "caseId": "A06",
+      "pieceId": "S2",
+      "src": "recursos/a06/fichas/S2.svg",
+      "workPath": "./assets/a06/estante-azul.svg"
+    },
+    {
+      "caseId": "A06",
+      "pieceId": "S3",
+      "src": "recursos/a06/fichas/S3.svg",
+      "workPath": "./assets/a06/estante-ocre.svg"
+    },
+    {
+      "caseId": "A06",
+      "pieceId": "caja",
+      "src": "recursos/a06/fichas/caja.svg",
+      "workPath": "./assets/a06/caja.svg"
+    }
+  ]
+}

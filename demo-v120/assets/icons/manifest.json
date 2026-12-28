@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "style": "Diorama de bolsillo · trazo claro sobre carbón",
+  "icons": [
+    {
+      "id": "receta-secreta",
+      "title": "El robo de la receta secreta",
+      "path": "./assets/icons/receta-secreta.svg",
+      "sha256": "a1a8cee39f239817c8e3c4d79be14291d7c63c36d1eb20153cf6499a074da45d",
+      "bytes": 292
+    },
+    {
+      "id": "C01",
+      "title": "El mural que cambió de acera",
+      "path": "./assets/icons/C01.svg",
+      "sha256": "24f432a67143df05c4a5497cdded5c063fedde73266e85416606ef61cee63f1d",
+      "bytes": 293
+    },
+    {
+      "id": "C07",
+      "title": "El menú del lunes imposible",
+      "path": "./assets/icons/C07.svg",
+      "sha256": "0c3cbdec4fc256722e7b95adc54e411c5309faecca4101844455ca37a24e248c",
+      "bytes": 296
+    },
+    {
+      "id": "A06",
+      "title": "Biblioteca sin pasillos",
+      "path": "./assets/icons/A06.svg",
+      "sha256": "56a43d09a83d1d06a8b349442d7fab108b269cb731cd271bfbb3d63e2d9fb990",
+      "bytes": 332
+    },
+    {
+      "id": "ER05",
+      "title": "Cámara de niebla de papel",
+      "path": "./assets/icons/ER05.svg",
+      "sha256": "4eaab24793e972e24390d5347a55d0aff5423434e1aad1c5dd91953052c0f1a5",
+      "bytes": 285
+    },
+    {
+      "id": "S01",
+      "title": "La primera sobremesa",
+      "path": "./assets/icons/S01.svg",
+      "sha256": "54e2c1a3fc59a80bac177d401c1efa11e8eb3082d6cba1c6d423975397fef3f0",
+      "bytes": 360
+    },
+    {
+      "id": "S02",
+      "title": "Nuestro pequeño equipo",
+      "path": "./assets/icons/S02.svg",
+      "sha256": "aaea30525a37230c6f8b1f33da119a774547ff267d4f5a3956b54ab2c81a24fd",
+      "bytes": 282
+    },
+    {
+      "id": "S03",
+      "title": "¿Lo cuentas o lo inventas?",
+      "path": "./assets/icons/S03.svg",
+      "sha256": "559745d9c23ebf76a32d2206cfb3a3e68aa7db66c929693c0dee0eeed19e2696",
+      "bytes": 285
+    },
+    {
+      "id": "S04",
+      "title": "Ese papel te queda",
+      "path": "./assets/icons/S04.svg",
+      "sha256": "b0b845b6529c07cad8fe133f104cc6e23679d0542069e77b0f766f66c0a3b728",
+      "bytes": 388
+    },
+    {
+      "id": "S05",
+      "title": "Elige tu absurdo",
+      "path": "./assets/icons/S05.svg",
+      "sha256": "3a92a55e118205292ec20792094da61e9d587b980e8875150051cfbecf1c560f",
+      "bytes": 313
+    },
+    {
+      "id": "S06",
+      "title": "Misión entre platos",
+      "path": "./assets/icons/S06.svg",
+      "sha256": "e23f2b961e61eb141fdae81d62f43bb96b026aaaaca105dcb9770047f2aed962",
+      "bytes": 284
+    },
+    {
+      "id": "ME01",
+      "title": "La valija de la marea",
+      "path": "./assets/icons/ME01.svg",
+      "sha256": "1cae75d785abbe9d5ec990fc312ccd55e915b94bebeb5a1c73a82ae680ea6c19",
+      "bytes": 295
+    },
+    {
+      "id": "ME02",
+      "title": "El teatro de las sombras",
+      "path": "./assets/icons/ME02.svg",
+      "sha256": "a414daedaa3247d305f626784e7e118864e515f1136b803894d663ba0466dfb5",
+      "bytes": 287
+    }
+  ]
+}
