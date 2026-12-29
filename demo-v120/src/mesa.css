@@ -178,3 +178,9 @@ html,body{min-height:100%;background:#fff7ea;color-scheme:light}
  .mini-main .mesa-board .hint-btn{margin:2px auto}
  .mini-main .mesa-board .seat{padding:4px 10px}
 }
+/* Contraste de la portada de las aventuras sin tapar la parte superior del dibujo. */
+.hero>.art{filter:brightness(.91)}
+.hero:after{z-index:0;pointer-events:none;background:linear-gradient(to bottom,transparent 0,rgba(34,24,19,.08) 42px,rgba(30,21,19,.69) 114px,rgba(30,21,19,.78) 100%)}
+.hero .hero-text{z-index:1;color:#fffaf1;text-shadow:0 1px 3px #21161288}
+.hero .hero-text .eyebrow{color:#ffe0a4}
+.hero .hero-text h1,.hero .hero-text p{color:#fffaf1}
