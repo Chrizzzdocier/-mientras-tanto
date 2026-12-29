@@ -137,7 +137,7 @@ function walkView(s,b){
   if(!s.path.includes(i))return '<i aria-hidden="true"></i>';
   const live=enabled.includes(i),j=s.walk.indexOf(i);
   const symbol=here===i?'<svg viewBox="0 0 36 36" aria-hidden="true"><path d="M5 14h21v9a9 8 0 0 1-9 8h-3a9 8 0 0 1-9-8zM26 16c9-2 9 9 0 8M10 10Q6 7 10 3m6 7q-4-3 0-7m6 7q-4-3 0-7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>':i===goal?'Fin':j>=0?j+1:live?'✦':'';
-  const name=here===i?'Café':i===goal?'Salida':j>=0?'Visitada':'Mesa';
+  const name=here===i?'Café':i===goal?'Fin del recorrido':j>=0?'Visitada '+(j+1):'Mesa';
   return b('walk',symbol,i,'fx-cell'+(here===i?' here':i===goal?' goal':j>=0?' done':live?' live':'')+(i===hint?' hint':''),`aria-label="${name}, fila ${1+Math.floor(i/s.w)}, columna ${1+i%s.w}${i===hint?', pista':''}" ${live?'':'disabled'}`)
  }).join('');
  return `<section class="fx"><span class="fx-meta">Recorrido ${s.level+1} de 3 · ${s.walk.length}/${s.path.length}</span><h1>${s.ready?'¡Servicio completo!':hint>=0?'Sigue la mesa marcada':enabled.length?'De mesa en mesa':'Aquí se acaba el camino'}</h1><p>${s.ready?'La taza llegó sin dejar mesas pendientes.':hint>=0?'Si te habías atorado, ya regresaste al último cruce con salida.':enabled.length?'Avanza en línea recta una casilla por toque. Visita todas las mesas una vez y llega al fin.':'Retrocede o pide una pista para volver a una ruta posible.'}</p><div class="fx-walk w${s.w}">${html}</div>${s.ready?b('level','Siguiente recorrido','','primary full'):`<div class="fx-row">${b('back','Deshacer','','quiet',s.walk.length===1?'disabled':'')}${b('guide','Dame una pista')}</div>`}</section>`
