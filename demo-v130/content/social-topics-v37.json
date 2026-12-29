@@ -1,0 +1,1254 @@
+{
+  "schema": "MT-SOCIAL-TOPICS/1",
+  "contentVersion": "1.6.3-candidate",
+  "editorialVersion": "3.7.0-auto",
+  "cards": {
+    "S01-01": [
+      "preferences"
+    ],
+    "S01-02": [
+      "memories",
+      "life"
+    ],
+    "S01-03": [
+      "relationships",
+      "hobbies",
+      "preferences"
+    ],
+    "S01-04": [
+      "preferences"
+    ],
+    "S01-05": [
+      "memories"
+    ],
+    "S01-06": [
+      "preferences",
+      "relationships"
+    ],
+    "S01-07": [
+      "preferences"
+    ],
+    "S01-08": [
+      "memories",
+      "art"
+    ],
+    "S01-09": [
+      "preferences"
+    ],
+    "S01-10": [
+      "relationships"
+    ],
+    "S01-11": [
+      "preferences",
+      "life"
+    ],
+    "S01-12": [
+      "preferences"
+    ],
+    "S01-13": [
+      "preferences",
+      "relationships"
+    ],
+    "S01-14": [
+      "memories"
+    ],
+    "S01-15": [
+      "life"
+    ],
+    "S01-16": [
+      "hobbies",
+      "life",
+      "relationships"
+    ],
+    "S01-17": [
+      "memories",
+      "relationships",
+      "hobbies"
+    ],
+    "S01-18": [
+      "hobbies",
+      "preferences",
+      "memories"
+    ],
+    "S01-19": [
+      "memories",
+      "values",
+      "relationships"
+    ],
+    "S01-20": [
+      "hobbies",
+      "preferences",
+      "relationships"
+    ],
+    "S01-21": [
+      "memories",
+      "relationships",
+      "hobbies"
+    ],
+    "S01-22": [
+      "preferences"
+    ],
+    "S01-23": [
+      "dreams",
+      "hobbies",
+      "preferences"
+    ],
+    "S01-24": [
+      "values",
+      "life"
+    ],
+    "S01-25": [
+      "relationships"
+    ],
+    "S01-26": [
+      "relationships"
+    ],
+    "S01-27": [
+      "art",
+      "memories",
+      "relationships"
+    ],
+    "S01-28": [
+      "memories",
+      "life"
+    ],
+    "S01-29": [
+      "dreams",
+      "preferences",
+      "relationships"
+    ],
+    "S01-30": [
+      "preferences",
+      "memories"
+    ],
+    "R031": [
+      "art",
+      "memories",
+      "dreams"
+    ],
+    "R032": [
+      "relationships"
+    ],
+    "R033": [
+      "art",
+      "memories",
+      "relationships"
+    ],
+    "R034": [
+      "art",
+      "life",
+      "relationships"
+    ],
+    "R035": [
+      "life"
+    ],
+    "R036": [
+      "preferences",
+      "relationships"
+    ],
+    "R037": [
+      "life",
+      "relationships"
+    ],
+    "R038": [
+      "art",
+      "memories",
+      "relationships"
+    ],
+    "R039": [
+      "memories",
+      "dreams",
+      "hobbies"
+    ],
+    "R040": [
+      "preferences",
+      "memories"
+    ],
+    "R041": [
+      "memories",
+      "art"
+    ],
+    "R042": [
+      "memories",
+      "values",
+      "relationships"
+    ],
+    "R043": [
+      "memories",
+      "life"
+    ],
+    "R044": [
+      "values",
+      "relationships"
+    ],
+    "R045": [
+      "dreams",
+      "relationships",
+      "preferences"
+    ],
+    "R046": [
+      "relationships"
+    ],
+    "R047": [
+      "relationships"
+    ],
+    "R048": [
+      "preferences",
+      "life",
+      "relationships"
+    ],
+    "R049": [
+      "life"
+    ],
+    "R050": [
+      "art",
+      "memories",
+      "hobbies"
+    ],
+    "R051": [
+      "art",
+      "relationships",
+      "hobbies"
+    ],
+    "R052": [
+      "life",
+      "relationships"
+    ],
+    "R053": [
+      "dreams",
+      "memories",
+      "art"
+    ],
+    "R054": [
+      "art",
+      "life"
+    ],
+    "R055": [
+      "preferences",
+      "relationships"
+    ],
+    "R056": [
+      "dreams",
+      "relationships",
+      "hobbies"
+    ],
+    "R057": [
+      "hobbies",
+      "preferences",
+      "memories"
+    ],
+    "R058": [
+      "memories",
+      "hobbies",
+      "preferences"
+    ],
+    "R059": [
+      "memories",
+      "values",
+      "relationships"
+    ],
+    "R060": [
+      "dreams",
+      "preferences",
+      "relationships"
+    ],
+    "R091": [
+      "relationships"
+    ],
+    "R092": [
+      "preferences",
+      "memories",
+      "art"
+    ],
+    "R093": [
+      "art"
+    ],
+    "R094": [
+      "memories",
+      "relationships"
+    ],
+    "R096": [
+      "art",
+      "relationships",
+      "preferences"
+    ],
+    "R097": [
+      "hobbies",
+      "life",
+      "relationships"
+    ],
+    "R098": [
+      "art",
+      "dreams",
+      "relationships"
+    ],
+    "R101": [
+      "relationships"
+    ],
+    "R102": [
+      "memories"
+    ],
+    "R104": [
+      "preferences",
+      "values",
+      "relationships"
+    ],
+    "R105": [
+      "life"
+    ],
+    "R107": [
+      "art",
+      "memories",
+      "hobbies"
+    ],
+    "R109": [
+      "memories",
+      "relationships",
+      "hobbies"
+    ],
+    "R110": [
+      "preferences"
+    ],
+    "R111": [
+      "hobbies",
+      "art",
+      "relationships"
+    ],
+    "R112": [
+      "art",
+      "values",
+      "life"
+    ],
+    "R113": [
+      "preferences",
+      "memories"
+    ],
+    "R114": [
+      "dreams",
+      "hobbies",
+      "preferences"
+    ],
+    "R116": [
+      "hobbies",
+      "memories"
+    ],
+    "R117": [
+      "art",
+      "values",
+      "hobbies"
+    ],
+    "R119": [
+      "hobbies",
+      "preferences",
+      "relationships"
+    ],
+    "R120": [
+      "preferences"
+    ],
+    "R121": [
+      "dreams",
+      "preferences"
+    ],
+    "R124": [
+      "art",
+      "memories",
+      "relationships"
+    ],
+    "R125": [
+      "relationships",
+      "hobbies",
+      "preferences"
+    ],
+    "R128": [
+      "hobbies",
+      "memories"
+    ],
+    "R130": [
+      "preferences",
+      "memories",
+      "relationships"
+    ],
+    "R131": [
+      "preferences"
+    ],
+    "R134": [
+      "preferences",
+      "memories"
+    ],
+    "R136": [
+      "memories",
+      "dreams",
+      "relationships"
+    ],
+    "R137": [
+      "memories",
+      "life",
+      "relationships"
+    ],
+    "R139": [
+      "preferences",
+      "life",
+      "relationships"
+    ],
+    "R140": [
+      "dreams",
+      "memories"
+    ],
+    "R142": [
+      "life",
+      "relationships"
+    ],
+    "R143": [
+      "preferences",
+      "relationships"
+    ],
+    "R144": [
+      "art",
+      "dreams",
+      "relationships"
+    ],
+    "R146": [
+      "relationships"
+    ],
+    "R149": [
+      "dreams",
+      "relationships",
+      "hobbies"
+    ],
+    "R150": [
+      "art",
+      "memories",
+      "dreams"
+    ],
+    "R181": [
+      "art",
+      "memories",
+      "hobbies"
+    ],
+    "R182": [
+      "art",
+      "memories",
+      "dreams"
+    ],
+    "R183": [
+      "values",
+      "life"
+    ],
+    "R184": [
+      "art",
+      "memories",
+      "dreams"
+    ],
+    "R185": [
+      "memories",
+      "art"
+    ],
+    "R186": [
+      "hobbies",
+      "preferences",
+      "art"
+    ],
+    "R187": [
+      "memories",
+      "life",
+      "relationships"
+    ],
+    "R188": [
+      "values",
+      "life"
+    ],
+    "R189": [
+      "relationships"
+    ],
+    "R190": [
+      "dreams",
+      "preferences",
+      "relationships"
+    ],
+    "R191": [
+      "dreams",
+      "relationships",
+      "preferences"
+    ],
+    "R192": [
+      "memories",
+      "values"
+    ],
+    "R193": [
+      "memories",
+      "art",
+      "life"
+    ],
+    "R194": [
+      "dreams",
+      "relationships",
+      "hobbies"
+    ],
+    "R195": [
+      "dreams"
+    ],
+    "S02-01": [
+      "hobbies",
+      "memories",
+      "relationships"
+    ],
+    "S02-02": [
+      "relationships"
+    ],
+    "S02-03": [
+      "relationships"
+    ],
+    "S02-04": [
+      "memories",
+      "dreams",
+      "relationships"
+    ],
+    "S02-05": [
+      "relationships"
+    ],
+    "S02-06": [
+      "memories",
+      "relationships",
+      "hobbies"
+    ],
+    "S02-07": [
+      "memories"
+    ],
+    "S02-08": [
+      "dreams",
+      "relationships",
+      "preferences"
+    ],
+    "S02-09": [
+      "memories",
+      "relationships"
+    ],
+    "S02-10": [
+      "relationships"
+    ],
+    "S02-11": [
+      "preferences",
+      "relationships"
+    ],
+    "S02-12": [
+      "preferences",
+      "life"
+    ],
+    "S02-13": [
+      "preferences"
+    ],
+    "S02-14": [
+      "art",
+      "dreams",
+      "hobbies"
+    ],
+    "S02-15": [
+      "preferences",
+      "relationships"
+    ],
+    "S02-16": [
+      "life"
+    ],
+    "S02-17": [
+      "relationships",
+      "hobbies",
+      "preferences"
+    ],
+    "S02-18": [
+      "dreams",
+      "preferences"
+    ],
+    "S02-19": [
+      "memories",
+      "relationships",
+      "preferences"
+    ],
+    "S02-20": [
+      "memories",
+      "life",
+      "relationships"
+    ],
+    "S02-21": [
+      "preferences",
+      "memories",
+      "relationships"
+    ],
+    "S02-22": [
+      "relationships",
+      "hobbies",
+      "preferences"
+    ],
+    "S02-23": [
+      "memories",
+      "relationships",
+      "hobbies"
+    ],
+    "S02-24": [
+      "life"
+    ],
+    "S02-25": [
+      "values"
+    ],
+    "S02-26": [
+      "preferences",
+      "life",
+      "relationships"
+    ],
+    "S02-27": [
+      "preferences",
+      "values"
+    ],
+    "S02-28": [
+      "values",
+      "life"
+    ],
+    "S02-29": [
+      "life"
+    ],
+    "S02-30": [
+      "memories",
+      "relationships",
+      "hobbies"
+    ],
+    "R122": [
+      "preferences",
+      "relationships"
+    ],
+    "R127": [
+      "preferences",
+      "memories",
+      "relationships"
+    ],
+    "R133": [
+      "memories",
+      "relationships"
+    ],
+    "R145": [
+      "dreams",
+      "values"
+    ],
+    "S03-01": [
+      "life"
+    ],
+    "S03-02": [
+      "memories",
+      "relationships"
+    ],
+    "S03-03": [
+      "preferences"
+    ],
+    "S03-04": [
+      "hobbies",
+      "preferences",
+      "life"
+    ],
+    "S03-05": [
+      "relationships"
+    ],
+    "S03-06": [
+      "art",
+      "memories",
+      "hobbies"
+    ],
+    "S03-07": [
+      "relationships"
+    ],
+    "S03-08": [
+      "art"
+    ],
+    "S03-09": [
+      "hobbies",
+      "art",
+      "relationships"
+    ],
+    "S03-10": [
+      "art"
+    ],
+    "S03-11": [
+      "relationships"
+    ],
+    "S03-12": [
+      "preferences",
+      "relationships"
+    ],
+    "S03-13": [
+      "art"
+    ],
+    "S03-14": [
+      "relationships"
+    ],
+    "S03-15": [
+      "art"
+    ],
+    "S03-16": [
+      "relationships"
+    ],
+    "S03-17": [
+      "art",
+      "relationships"
+    ],
+    "S03-18": [
+      "relationships"
+    ],
+    "S03-19": [
+      "preferences",
+      "memories",
+      "life"
+    ],
+    "S03-20": [
+      "preferences",
+      "life"
+    ],
+    "S03-21": [
+      "dreams",
+      "hobbies",
+      "preferences"
+    ],
+    "S03-22": [
+      "art"
+    ],
+    "S03-23": [
+      "preferences"
+    ],
+    "S03-24": [
+      "dreams",
+      "hobbies",
+      "preferences"
+    ],
+    "S03-25": [
+      "art"
+    ],
+    "S03-26": [
+      "art"
+    ],
+    "S03-27": [
+      "relationships"
+    ],
+    "S03-28": [
+      "relationships"
+    ],
+    "S03-29": [
+      "life"
+    ],
+    "S03-30": [
+      "art"
+    ],
+    "S04-01": [
+      "preferences",
+      "memories"
+    ],
+    "S04-02": [
+      "art"
+    ],
+    "S04-03": [
+      "hobbies",
+      "art",
+      "relationships"
+    ],
+    "S04-04": [
+      "life",
+      "relationships"
+    ],
+    "S04-05": [
+      "art",
+      "relationships"
+    ],
+    "S04-06": [
+      "art"
+    ],
+    "S04-07": [
+      "relationships"
+    ],
+    "S04-08": [
+      "art"
+    ],
+    "S04-09": [
+      "relationships"
+    ],
+    "S04-10": [
+      "art"
+    ],
+    "S04-11": [
+      "preferences",
+      "relationships"
+    ],
+    "S04-12": [
+      "relationships"
+    ],
+    "S04-13": [
+      "preferences",
+      "memories"
+    ],
+    "S04-14": [
+      "dreams"
+    ],
+    "S04-15": [
+      "memories",
+      "values"
+    ],
+    "S04-16": [
+      "art"
+    ],
+    "S04-17": [
+      "art"
+    ],
+    "S04-18": [
+      "hobbies"
+    ],
+    "S04-19": [
+      "art"
+    ],
+    "S04-20": [
+      "hobbies"
+    ],
+    "S04-21": [
+      "art"
+    ],
+    "S04-22": [
+      "hobbies",
+      "relationships"
+    ],
+    "S04-23": [
+      "art"
+    ],
+    "S04-24": [
+      "relationships"
+    ],
+    "S04-25": [
+      "art"
+    ],
+    "S04-26": [
+      "values",
+      "relationships"
+    ],
+    "S04-27": [
+      "art"
+    ],
+    "S04-28": [
+      "life"
+    ],
+    "S04-29": [
+      "memories",
+      "dreams",
+      "relationships"
+    ],
+    "S04-30": [
+      "art",
+      "relationships"
+    ],
+    "S05-01": [
+      "preferences"
+    ],
+    "S05-02": [
+      "preferences"
+    ],
+    "S05-03": [
+      "preferences",
+      "life"
+    ],
+    "S05-04": [
+      "dreams",
+      "memories"
+    ],
+    "S05-05": [
+      "preferences"
+    ],
+    "S05-06": [
+      "hobbies",
+      "preferences",
+      "values"
+    ],
+    "S05-07": [
+      "preferences"
+    ],
+    "S05-08": [
+      "hobbies",
+      "preferences"
+    ],
+    "S05-09": [
+      "preferences"
+    ],
+    "S05-10": [
+      "dreams",
+      "preferences",
+      "memories"
+    ],
+    "S05-11": [
+      "preferences",
+      "life"
+    ],
+    "S05-12": [
+      "preferences"
+    ],
+    "S05-13": [
+      "preferences",
+      "relationships"
+    ],
+    "S05-14": [
+      "art",
+      "relationships"
+    ],
+    "S05-15": [
+      "life"
+    ],
+    "S05-16": [
+      "preferences",
+      "art"
+    ],
+    "S05-17": [
+      "memories",
+      "relationships",
+      "hobbies"
+    ],
+    "S05-18": [
+      "preferences"
+    ],
+    "S05-19": [
+      "art",
+      "relationships",
+      "hobbies"
+    ],
+    "S05-20": [
+      "art",
+      "life",
+      "relationships"
+    ],
+    "S05-21": [
+      "relationships",
+      "values",
+      "preferences"
+    ],
+    "S05-22": [
+      "preferences"
+    ],
+    "S05-23": [
+      "hobbies",
+      "preferences"
+    ],
+    "S05-24": [
+      "hobbies",
+      "preferences",
+      "relationships"
+    ],
+    "S05-25": [
+      "preferences",
+      "life"
+    ],
+    "S05-26": [
+      "dreams",
+      "relationships",
+      "preferences"
+    ],
+    "S05-27": [
+      "dreams",
+      "preferences"
+    ],
+    "S05-28": [
+      "preferences",
+      "art",
+      "life"
+    ],
+    "S05-29": [
+      "art",
+      "memories",
+      "preferences"
+    ],
+    "S05-30": [
+      "preferences",
+      "art"
+    ],
+    "R061": [
+      "preferences",
+      "life"
+    ],
+    "R062": [
+      "dreams",
+      "preferences",
+      "life"
+    ],
+    "R063": [
+      "art",
+      "relationships",
+      "preferences"
+    ],
+    "R064": [
+      "preferences",
+      "relationships"
+    ],
+    "R065": [
+      "preferences"
+    ],
+    "R066": [
+      "hobbies",
+      "preferences",
+      "memories"
+    ],
+    "R067": [
+      "preferences",
+      "art",
+      "values"
+    ],
+    "R068": [
+      "hobbies",
+      "preferences",
+      "relationships"
+    ],
+    "R069": [
+      "preferences",
+      "memories"
+    ],
+    "R070": [
+      "hobbies",
+      "relationships"
+    ],
+    "R071": [
+      "art",
+      "memories",
+      "hobbies"
+    ],
+    "R072": [
+      "memories",
+      "relationships"
+    ],
+    "R073": [
+      "preferences",
+      "memories"
+    ],
+    "R074": [
+      "hobbies",
+      "preferences"
+    ],
+    "R075": [
+      "art",
+      "relationships",
+      "hobbies"
+    ],
+    "R076": [
+      "preferences",
+      "values",
+      "relationships"
+    ],
+    "R077": [
+      "memories",
+      "dreams",
+      "hobbies"
+    ],
+    "R078": [
+      "preferences",
+      "relationships"
+    ],
+    "R079": [
+      "life",
+      "relationships"
+    ],
+    "R080": [
+      "preferences"
+    ],
+    "S06-01": [
+      "relationships"
+    ],
+    "S06-02": [
+      "relationships"
+    ],
+    "S06-03": [
+      "art",
+      "relationships"
+    ],
+    "S06-04": [
+      "art"
+    ],
+    "S06-05": [
+      "preferences",
+      "relationships"
+    ],
+    "S06-06": [
+      "art"
+    ],
+    "S06-07": [
+      "relationships"
+    ],
+    "S06-08": [
+      "hobbies",
+      "preferences",
+      "relationships"
+    ],
+    "S06-09": [
+      "art"
+    ],
+    "S06-10": [
+      "art"
+    ],
+    "S06-11": [
+      "art"
+    ],
+    "S06-12": [
+      "relationships"
+    ],
+    "S06-13": [
+      "relationships"
+    ],
+    "S06-14": [
+      "relationships"
+    ],
+    "S06-15": [
+      "relationships"
+    ],
+    "S06-16": [
+      "preferences",
+      "relationships"
+    ],
+    "S06-17": [
+      "preferences"
+    ],
+    "S06-18": [
+      "preferences",
+      "relationships"
+    ],
+    "S06-19": [
+      "hobbies",
+      "art"
+    ],
+    "S06-20": [
+      "values",
+      "life"
+    ],
+    "S06-21": [
+      "life"
+    ],
+    "S06-22": [
+      "life",
+      "relationships"
+    ],
+    "S06-23": [
+      "life",
+      "relationships"
+    ],
+    "S06-24": [
+      "relationships"
+    ],
+    "S06-25": [
+      "values",
+      "life",
+      "relationships"
+    ],
+    "S06-26": [
+      "art"
+    ],
+    "S06-27": [
+      "memories"
+    ],
+    "S06-28": [
+      "memories",
+      "relationships",
+      "values"
+    ],
+    "S06-29": [
+      "hobbies",
+      "life",
+      "relationships"
+    ],
+    "S06-30": [
+      "preferences",
+      "life",
+      "relationships"
+    ],
+    "R001": [
+      "preferences",
+      "relationships"
+    ],
+    "R002": [
+      "art"
+    ],
+    "R006": [
+      "preferences"
+    ],
+    "R007": [
+      "hobbies",
+      "memories",
+      "life"
+    ],
+    "R008": [
+      "preferences",
+      "relationships"
+    ],
+    "R010": [
+      "preferences",
+      "relationships"
+    ],
+    "R012": [
+      "preferences",
+      "art",
+      "relationships"
+    ],
+    "R013": [
+      "relationships"
+    ],
+    "R015": [
+      "memories",
+      "life"
+    ],
+    "R016": [
+      "preferences",
+      "memories",
+      "relationships"
+    ],
+    "R017": [
+      "memories"
+    ],
+    "R018": [
+      "memories",
+      "relationships"
+    ],
+    "R020": [
+      "relationships"
+    ],
+    "R021": [
+      "life"
+    ],
+    "R023": [
+      "relationships"
+    ],
+    "R024": [
+      "preferences",
+      "relationships"
+    ],
+    "R026": [
+      "relationships"
+    ],
+    "R028": [
+      "hobbies",
+      "life",
+      "relationships"
+    ],
+    "R151": [
+      "art",
+      "relationships"
+    ],
+    "R153": [
+      "relationships"
+    ],
+    "R156": [
+      "relationships"
+    ],
+    "R159": [
+      "dreams",
+      "preferences",
+      "relationships"
+    ],
+    "R161": [
+      "relationships"
+    ],
+    "R165": [
+      "relationships"
+    ],
+    "R173": [
+      "dreams",
+      "relationships"
+    ],
+    "R178": [
+      "preferences",
+      "memories",
+      "relationships"
+    ]
+  }
+}
