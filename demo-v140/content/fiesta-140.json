@@ -1,0 +1,4077 @@
+{
+  "modes": [
+    {
+      "id": "P10",
+      "name": "¿Qué suena?",
+      "desc": "Mira el dibujo a escondidas. Imita su sonido para que lo adivinen.",
+      "kind": "sound",
+      "roundLength": 10,
+      "cards": [
+        "Pollito",
+        "Perro",
+        "Gato",
+        "Rana",
+        "Pato",
+        "Vaca",
+        "Cerdito",
+        "León",
+        "Elefante",
+        "Oveja",
+        "Gallo",
+        "Caballo",
+        "Búho",
+        "Lobo",
+        "Abeja",
+        "Tren",
+        "Helicóptero",
+        "Coche de carreras",
+        "Ambulancia",
+        "Moto",
+        "Despertador",
+        "Tambor",
+        "Trompeta",
+        "Teléfono",
+        "Campana",
+        "Trueno",
+        "Gota de agua",
+        "Tetera",
+        "Loro",
+        "Mono",
+        "Burro",
+        "Mono",
+        "Guajolote",
+        "Ratón",
+        "Gato ronroneando",
+        "Pájaro carpintero",
+        "Foca",
+        "Mosquito",
+        "Cámara de fotos",
+        "Tetera silbando",
+        "Licuadora",
+        "Aspiradora"
+      ],
+      "cardIds": [
+        "P10-001",
+        "P10-002",
+        "P10-003",
+        "P10-004",
+        "P10-005",
+        "P10-006",
+        "P10-007",
+        "P10-008",
+        "P10-009",
+        "P10-010",
+        "P10-011",
+        "P10-012",
+        "P10-013",
+        "P10-014",
+        "P10-015",
+        "P10-016",
+        "P10-017",
+        "P10-018",
+        "P10-019",
+        "P10-020",
+        "P10-021",
+        "P10-022",
+        "P10-023",
+        "P10-024",
+        "P10-025",
+        "P10-026",
+        "P10-027",
+        "P10-028",
+        "P10-029",
+        "P10-030",
+        "P10-MT140-01",
+        "P10-MT140-02",
+        "P10-MT140-03",
+        "P10-MT140-04",
+        "P10-MT140-05",
+        "P10-MT140-06",
+        "P10-MT140-07",
+        "P10-MT140-08",
+        "P10-MT140-09",
+        "P10-MT140-10",
+        "P10-MT140-11",
+        "P10-MT140-12"
+      ],
+      "rotation": [
+        [
+          "P10-001",
+          "P10-002",
+          "P10-003",
+          "P10-004",
+          "P10-005",
+          "P10-006",
+          "P10-007",
+          "P10-008",
+          "P10-009",
+          "P10-010"
+        ],
+        [
+          "P10-011",
+          "P10-012",
+          "P10-013",
+          "P10-014",
+          "P10-015",
+          "P10-016",
+          "P10-017",
+          "P10-018",
+          "P10-019",
+          "P10-020"
+        ],
+        [
+          "P10-021",
+          "P10-022",
+          "P10-023",
+          "P10-024",
+          "P10-025",
+          "P10-026",
+          "P10-027",
+          "P10-028",
+          "P10-029",
+          "P10-030"
+        ],
+        [
+          "P10-MT140-01",
+          "P10-MT140-02",
+          "P10-MT140-03",
+          "P10-MT140-04",
+          "P10-MT140-05",
+          "P10-MT140-06",
+          "P10-MT140-07",
+          "P10-MT140-08",
+          "P10-MT140-09",
+          "P10-MT140-10"
+        ],
+        [
+          "P10-MT140-11",
+          "P10-MT140-12",
+          "P10-001",
+          "P10-002",
+          "P10-003",
+          "P10-004",
+          "P10-005",
+          "P10-006",
+          "P10-007",
+          "P10-008"
+        ]
+      ]
+    },
+    {
+      "id": "P11",
+      "name": "Puro teatro",
+      "desc": "Actúa sin hablar. ¿Adivinan qué te está pasando?",
+      "kind": "mime",
+      "roundLength": 10,
+      "cards": [
+        [
+          "Comes un taco que pica muchísimo.",
+          "Intentas disimularlo."
+        ],
+        [
+          "Se te cae el celular en la cara.",
+          "Estabas viendo videos en la cama."
+        ],
+        [
+          "Persigues un mosquito.",
+          "No puedes usar las manos."
+        ],
+        [
+          "Te tomas una selfie con viento.",
+          "Te haces un peinado nuevo con cada ráfaga."
+        ],
+        [
+          "Te subes a una montaña rusa.",
+          "Quieres salir bien en la foto."
+        ],
+        [
+          "Abres una bolsa de papas en silencio.",
+          "Estás en el cine."
+        ],
+        [
+          "Te pones unos jeans que ya no te quedan.",
+          "Haces hasta sentadillas para cerrarlos."
+        ],
+        [
+          "Se te acaba el agua en plena ducha.",
+          "Todavía tienes champú en la cabeza."
+        ],
+        [
+          "Caminas sobre arena muy caliente.",
+          "Llevas un helado en cada mano."
+        ],
+        [
+          "Sacas una araña de tu cuarto.",
+          "Le tienes más miedo al vaso que a la araña."
+        ],
+        [
+          "Te quedas dormido en el camión.",
+          "Te despiertas justo en tu parada."
+        ],
+        [
+          "Bailas frente al espejo.",
+          "Alguien te está viendo."
+        ],
+        [
+          "Te toca inflar un colchón.",
+          "Cada vez que paras se desinfla."
+        ],
+        [
+          "Estás aprendiendo a patinar.",
+          "Te aferras a una pared imaginaria."
+        ],
+        [
+          "Pelas una cebolla.",
+          "Parece el final de una telenovela."
+        ],
+        [
+          "Te persigue una abeja.",
+          "Intentas que nadie lo note."
+        ],
+        [
+          "Se te pega un chicle en el zapato.",
+          "Estás en una alfombra roja."
+        ],
+        [
+          "Un perro te saca a pasear.",
+          "Tú apenas le sigues el paso."
+        ],
+        [
+          "Tratas de meter una sábana en el colchón.",
+          "Se sale una esquina cada vez."
+        ],
+        [
+          "Haces una videollamada con mala señal.",
+          "Tu cara se congela en el peor momento."
+        ],
+        [
+          "Te cortas el fleco.",
+          "Cada lado te queda más corto que el otro."
+        ],
+        [
+          "Cantas en un concierto.",
+          "Se te olvida la letra del coro."
+        ],
+        [
+          "Recibes un regalo horrible.",
+          "Tienes que posar para la foto."
+        ],
+        [
+          "Ves un gol en el último minuto.",
+          "Hay un bebé dormido junto a ti."
+        ],
+        [
+          "Amasas una pizza.",
+          "La masa se te pega al techo."
+        ],
+        [
+          "Cargas todas las bolsas del súper.",
+          "No encuentras las llaves de tu casa."
+        ],
+        [
+          "Se te vuela el paraguas.",
+          "El viento cambia de dirección."
+        ],
+        [
+          "Intentas estornudar.",
+          "Cada vez que estás a punto, se te pasa."
+        ],
+        [
+          "Haces un truco de magia.",
+          "Desaparece algo que sí necesitabas."
+        ],
+        [
+          "Te pruebas unos lentes nuevos.",
+          "Por fin ves el precio."
+        ],
+        [
+          "Intentas abrir una bolsa de papitas sin que nadie te escuche.",
+          "Se rompe y todas salen volando."
+        ],
+        [
+          "Te queda el último taquito y alguien te pide una mordida.",
+          "Te haces el que no escuchó."
+        ],
+        [
+          "Te encuentras a alguien conocido pero olvidaste su nombre.",
+          "Lo saludas como si fueran mejores amigos."
+        ],
+        [
+          "Te tomas una foto en un lugar con mucho viento.",
+          "Tu cabello no coopera."
+        ],
+        [
+          "Te estás arreglando para salir y no encuentras el otro zapato.",
+          "Era el que traías puesto."
+        ],
+        [
+          "Das la primera mordida de una torta enorme.",
+          "Se te sale todo el relleno."
+        ],
+        [
+          "Ves un mensaje que llevas días esperando.",
+          "Resulta que era publicidad."
+        ],
+        [
+          "Entras a una tienda solo a ver.",
+          "Sales cargando seis bolsas imaginarias."
+        ],
+        [
+          "Intentas caminar con los pies mojados.",
+          "El piso está helado."
+        ],
+        [
+          "Te gana la risa en un momento serio.",
+          "Quieres disimular con una tos."
+        ],
+        [
+          "Tu café está demasiado caliente.",
+          "Quieres actuar como si nada."
+        ],
+        [
+          "Intentas darle una pastilla a un perro.",
+          "Se la traga y luego la escupe."
+        ],
+        [
+          "Estás en un concierto y no conoces la letra.",
+          "Cantas con toda la confianza."
+        ],
+        [
+          "Intentas quitarte un suéter atorado.",
+          "Al fin sales con el pelo de punta."
+        ],
+        [
+          "Tu alarma suena y te levantas.",
+          "Te das cuenta de que es domingo."
+        ],
+        [
+          "Te subes a un elevador.",
+          "Te separas del espejo cuando entra alguien."
+        ],
+        [
+          "Tratas de cargar todo el súper de un viaje.",
+          "Una bolsa empieza a resbalar."
+        ],
+        [
+          "Se te cae una moneda bajo la mesa.",
+          "Intentas recuperarla sin mover la silla."
+        ],
+        [
+          "Abres un regalo y no tienes idea de qué es.",
+          "Pones cara de que justo lo querías."
+        ],
+        [
+          "Te pones unos lentes imaginarios.",
+          "Todo se ve borroso."
+        ],
+        [
+          "Te llegan los tacos que pediste.",
+          "Descubres que cambiaron tu orden."
+        ],
+        [
+          "Haces como que entiendes un juego complicado.",
+          "Te toca explicar las reglas."
+        ],
+        [
+          "Quisiste abrir una puerta empujando.",
+          "El letrero decía jalar."
+        ],
+        [
+          "Te despiertas de una siesta desorientado.",
+          "No sabes si es de día o de noche."
+        ],
+        [
+          "Estás viendo una película de miedo.",
+          "Intentas no gritar."
+        ],
+        [
+          "Presumes que sabes bailar.",
+          "Se cambia la canción de golpe."
+        ],
+        [
+          "Intentas tomar una selfie discreta.",
+          "Se enciende el flash."
+        ],
+        [
+          "Pruebas una bebida muy ácida.",
+          "Finges una sonrisa."
+        ],
+        [
+          "Intentas atrapar una mosca imaginaria.",
+          "Siempre se te escapa."
+        ],
+        [
+          "Te encuentras un billete en un pantalón viejo.",
+          "Celebras como si ganaras la lotería."
+        ]
+      ],
+      "cardIds": [
+        "P11-001",
+        "P11-002",
+        "P11-003",
+        "P11-004",
+        "P11-005",
+        "P11-006",
+        "P11-007",
+        "P11-008",
+        "P11-009",
+        "P11-010",
+        "P11-011",
+        "P11-012",
+        "P11-013",
+        "P11-014",
+        "P11-015",
+        "P11-016",
+        "P11-017",
+        "P11-018",
+        "P11-019",
+        "P11-020",
+        "P11-021",
+        "P11-022",
+        "P11-023",
+        "P11-024",
+        "P11-025",
+        "P11-026",
+        "P11-027",
+        "P11-028",
+        "P11-029",
+        "P11-030",
+        "P11-MT140-01",
+        "P11-MT140-02",
+        "P11-MT140-03",
+        "P11-MT140-04",
+        "P11-MT140-05",
+        "P11-MT140-06",
+        "P11-MT140-07",
+        "P11-MT140-08",
+        "P11-MT140-09",
+        "P11-MT140-10",
+        "P11-MT140-11",
+        "P11-MT140-12",
+        "P11-MT140-13",
+        "P11-MT140-14",
+        "P11-MT140-15",
+        "P11-MT140-16",
+        "P11-MT140-17",
+        "P11-MT140-18",
+        "P11-MT140-19",
+        "P11-MT140-20",
+        "P11-MT140-21",
+        "P11-MT140-22",
+        "P11-MT140-23",
+        "P11-MT140-24",
+        "P11-MT140-25",
+        "P11-MT140-26",
+        "P11-MT140-27",
+        "P11-MT140-28",
+        "P11-MT140-29",
+        "P11-MT140-30"
+      ],
+      "rotation": [
+        [
+          "P11-001",
+          "P11-002",
+          "P11-003",
+          "P11-004",
+          "P11-005",
+          "P11-006",
+          "P11-007",
+          "P11-008",
+          "P11-009",
+          "P11-010"
+        ],
+        [
+          "P11-011",
+          "P11-012",
+          "P11-013",
+          "P11-014",
+          "P11-015",
+          "P11-016",
+          "P11-017",
+          "P11-018",
+          "P11-019",
+          "P11-020"
+        ],
+        [
+          "P11-021",
+          "P11-022",
+          "P11-023",
+          "P11-024",
+          "P11-025",
+          "P11-026",
+          "P11-027",
+          "P11-028",
+          "P11-029",
+          "P11-030"
+        ],
+        [
+          "P11-MT140-01",
+          "P11-MT140-02",
+          "P11-MT140-03",
+          "P11-MT140-04",
+          "P11-MT140-05",
+          "P11-MT140-06",
+          "P11-MT140-07",
+          "P11-MT140-08",
+          "P11-MT140-09",
+          "P11-MT140-10"
+        ],
+        [
+          "P11-MT140-11",
+          "P11-MT140-12",
+          "P11-MT140-13",
+          "P11-MT140-14",
+          "P11-MT140-15",
+          "P11-MT140-16",
+          "P11-MT140-17",
+          "P11-MT140-18",
+          "P11-MT140-19",
+          "P11-MT140-20"
+        ],
+        [
+          "P11-MT140-21",
+          "P11-MT140-22",
+          "P11-MT140-23",
+          "P11-MT140-24",
+          "P11-MT140-25",
+          "P11-MT140-26",
+          "P11-MT140-27",
+          "P11-MT140-28",
+          "P11-MT140-29",
+          "P11-MT140-30"
+        ]
+      ]
+    },
+    {
+      "id": "P12",
+      "name": "¿Me lees la mente?",
+      "desc": "Elige en secreto. Alguien más intenta adivinar tu respuesta.",
+      "kind": "match",
+      "roundLength": 10,
+      "cards": [
+        [
+          "¿Qué plan rescata tu domingo?",
+          "Un almuerzo largo",
+          "Una tarde de pelis",
+          "Una vuelta sin rumbo"
+        ],
+        [
+          "¿Cuál sería tu primer concierto ideal?",
+          "En primera fila",
+          "Un acústico en un café",
+          "Un festival con amigos"
+        ],
+        [
+          "¿Qué te alegra más recibir?",
+          "Una carta a mano",
+          "Un meme muy tuyo",
+          "Tu postre favorito"
+        ],
+        [
+          "¿Qué parte del viaje te emociona más?",
+          "Armar el plan",
+          "Llegar a un lugar nuevo",
+          "Contar las anécdotas"
+        ],
+        [
+          "¿Qué habilidad estrenarías mañana?",
+          "Tocar la batería",
+          "Hablar japonés",
+          "Dibujar retratos"
+        ],
+        [
+          "¿Qué guardarías de una amistad de infancia?",
+          "Una foto",
+          "Una frase que solo entendían ustedes",
+          "Un juguete"
+        ],
+        [
+          "¿Qué haces si te sobra una hora?",
+          "Una siesta",
+          "Salgo a caminar",
+          "Hablo con alguien"
+        ],
+        [
+          "¿Qué te cuesta más tirar?",
+          "Una playera vieja",
+          "Boletos de conciertos",
+          "Cajas bonitas"
+        ],
+        [
+          "¿Qué te haría cambiar de ciudad?",
+          "Un sueño pendiente",
+          "Estar cerca de mi gente",
+          "Vivir junto al mar"
+        ],
+        [
+          "¿Dónde pondrías un negocio?",
+          "En un mercado",
+          "En internet",
+          "En una casa antigua"
+        ],
+        [
+          "¿Qué superpoder te vendría bien hoy?",
+          "Pausar el tiempo",
+          "Teletransportarme",
+          "Dormir a voluntad"
+        ],
+        [
+          "¿Qué prefieres que te enseñen?",
+          "Una receta familiar",
+          "Un baile",
+          "Una canción en guitarra"
+        ],
+        [
+          "¿Cuál es tu forma de consentirte?",
+          "Comprar algo chiquito",
+          "Pedir comida rica",
+          "Cancelar planes"
+        ],
+        [
+          "¿Qué extrañarías más sin internet?",
+          "Los chats",
+          "La música en línea",
+          "Los mapas"
+        ],
+        [
+          "¿Qué te da más risa?",
+          "Imitaciones",
+          "Chistes malos",
+          "El chisme bien contado"
+        ],
+        [
+          "¿Qué tipo de foto tomas más?",
+          "De mi gente",
+          "Del cielo",
+          "De cosas raras que encuentro"
+        ],
+        [
+          "¿Cómo festejarías un gran logro?",
+          "Cena tranquila",
+          "Fiesta hasta tarde",
+          "Escapada de fin de semana"
+        ],
+        [
+          "¿Qué disfrutarías hacer sin cobrar?",
+          "Cuidar animales",
+          "Enseñar algo",
+          "Organizar eventos"
+        ],
+        [
+          "¿Qué prefieres en un lugar nuevo?",
+          "Buena vista",
+          "Buena comida",
+          "Buena música"
+        ],
+        [
+          "¿Qué te da más pena?",
+          "Equivocarme de nombre",
+          "Saludar a quien no era",
+          "Mandar un audio al chat equivocado"
+        ],
+        [
+          "¿Qué elegirías para tu casa?",
+          "Una terraza",
+          "Un cuarto para crear",
+          "Una cocina enorme"
+        ],
+        [
+          "¿Qué te da más nostalgia?",
+          "Una caricatura",
+          "El recreo",
+          "Una comida casera"
+        ],
+        [
+          "¿Quién serías en una banda?",
+          "La voz",
+          "Quien toca el bajo",
+          "Quien escribe las letras"
+        ],
+        [
+          "¿Qué disfrutas de un día de lluvia?",
+          "El olor a tierra",
+          "Dormir con el ruido",
+          "Salir a mojarme"
+        ],
+        [
+          "¿Qué te engancha en una serie?",
+          "Un buen misterio",
+          "Sus personajes",
+          "El sentido del humor"
+        ],
+        [
+          "¿Qué escogerías aprender en un taller?",
+          "Cerámica",
+          "Carpintería",
+          "Fotografía"
+        ],
+        [
+          "¿Qué te hace sentir en casa?",
+          "Una voz conocida",
+          "Mi cama",
+          "El olor de la cocina"
+        ],
+        [
+          "¿Qué harías con un año libre?",
+          "Viajar con mochila",
+          "Terminar un proyecto",
+          "Pasarlo con mi familia"
+        ],
+        [
+          "¿Cómo te gustaría que te recordaran?",
+          "Por hacer reír",
+          "Por escuchar",
+          "Por atreverme a hacer cosas"
+        ],
+        [
+          "¿Qué prefieres cuando traes un problema?",
+          "Que me escuchen",
+          "Que me den ideas",
+          "Que me distraigan"
+        ],
+        [
+          "¿Qué preferirías aprender este año?",
+          "Tocar un instrumento",
+          "Cocinar un platillo nuevo",
+          "Hablar otro idioma"
+        ],
+        [
+          "¿Qué te gustaría recibir de cumpleaños?",
+          "Una sorpresa hecha a mano",
+          "Un concierto",
+          "Una salida a comer"
+        ],
+        [
+          "Si pudieras viajar mañana, ¿qué elegirías?",
+          "Playa",
+          "Montaña",
+          "Una ciudad enorme"
+        ],
+        [
+          "¿Qué guardarías de un viaje inolvidable?",
+          "Una foto impresa",
+          "Un boleto o recuerdo",
+          "Una playlist"
+        ],
+        [
+          "¿Qué actividad te relaja más?",
+          "Caminar",
+          "Escuchar música",
+          "Preparar algo rico"
+        ],
+        [
+          "¿Qué harías con una tarde sin pendientes?",
+          "Dormir una siesta",
+          "Salir con alguien",
+          "Ver una película"
+        ],
+        [
+          "¿Qué lugar disfrutas más para platicar?",
+          "Una cafetería",
+          "Una banca al aire libre",
+          "La sala de casa"
+        ],
+        [
+          "¿Qué tocarías en una banda?",
+          "Guitarra",
+          "Batería",
+          "Teclado"
+        ],
+        [
+          "¿Qué te da más nostalgia?",
+          "Fotos viejas",
+          "Canciones de la infancia",
+          "Comida de casa"
+        ],
+        [
+          "¿Qué te gustaría tener en tu cuarto?",
+          "Una ventana enorme",
+          "Una biblioteca",
+          "Una pantalla de cine"
+        ],
+        [
+          "¿Qué plan escogerías un viernes?",
+          "Una reunión en casa",
+          "Ir a un concierto",
+          "Salir a cenar"
+        ],
+        [
+          "¿Qué te gustaría saber preparar?",
+          "Pan recién hecho",
+          "Tacos",
+          "Un postre"
+        ],
+        [
+          "¿Qué mascota elegirías si pudieras cuidarla bien?",
+          "Perro",
+          "Gato",
+          "Conejo"
+        ],
+        [
+          "¿Qué te cuesta más decidir?",
+          "Qué comer",
+          "Qué ponerte",
+          "Qué ver"
+        ],
+        [
+          "¿Qué prefieres en una película?",
+          "Un final inesperado",
+          "Personajes entrañables",
+          "Una buena historia de misterio"
+        ],
+        [
+          "¿Qué tipo de fotos sueles tomar?",
+          "Comida",
+          "Paisajes",
+          "Personas"
+        ],
+        [
+          "¿Qué disfrutas más en un viaje?",
+          "Probar comida",
+          "Conocer lugares",
+          "Platicar con gente"
+        ],
+        [
+          "¿Qué harías con un día sin internet?",
+          "Salir a caminar",
+          "Leer",
+          "Jugar en compañía"
+        ],
+        [
+          "¿Qué guardarías de tu infancia?",
+          "Un juguete",
+          "Un dibujo",
+          "Una foto"
+        ],
+        [
+          "¿Qué te gustaría que te recomendaran?",
+          "Una canción",
+          "Una película",
+          "Un lugar para comer"
+        ],
+        [
+          "¿Qué comprarías para un día de lluvia?",
+          "Chocolate caliente",
+          "Papas y botanas",
+          "Ingredientes para hornear"
+        ],
+        [
+          "¿Qué ambiente eliges para estudiar o trabajar?",
+          "Música suave",
+          "Silencio",
+          "Ruido de cafetería"
+        ],
+        [
+          "¿Qué habilidad admiras más?",
+          "Dibujar",
+          "Cantar",
+          "Arreglar cosas"
+        ],
+        [
+          "¿Qué te gusta más recordar de una fiesta?",
+          "Las pláticas",
+          "La música",
+          "La comida"
+        ],
+        [
+          "¿Qué harías en una pijamada?",
+          "Jugar",
+          "Contar historias",
+          "Ver películas"
+        ],
+        [
+          "¿Qué te gustaría visitar?",
+          "Un museo",
+          "Un parque temático",
+          "Un acuario"
+        ],
+        [
+          "¿Qué llevarías a una reunión?",
+          "Postre",
+          "Un juego",
+          "Una bocina"
+        ],
+        [
+          "¿Qué prefieres celebrar?",
+          "Tu cumpleaños",
+          "Un logro",
+          "Una fecha con significado"
+        ],
+        [
+          "¿Qué harías con una cámara instantánea?",
+          "Retratar amistades",
+          "Guardar paisajes",
+          "Fotografiar momentos cotidianos"
+        ],
+        [
+          "¿Qué detalle valoras más de alguien?",
+          "Que recuerde algo que dijiste",
+          "Que escuche con atención",
+          "Que te acompañe cuando lo necesitas"
+        ]
+      ],
+      "cardIds": [
+        "P12-001",
+        "P12-002",
+        "P12-003",
+        "P12-004",
+        "P12-005",
+        "P12-006",
+        "P12-007",
+        "P12-008",
+        "P12-009",
+        "P12-010",
+        "P12-011",
+        "P12-012",
+        "P12-013",
+        "P12-014",
+        "P12-015",
+        "P12-016",
+        "P12-017",
+        "P12-018",
+        "P12-019",
+        "P12-020",
+        "P12-021",
+        "P12-022",
+        "P12-023",
+        "P12-024",
+        "P12-025",
+        "P12-026",
+        "P12-027",
+        "P12-028",
+        "P12-029",
+        "P12-030",
+        "P12-MT140-01",
+        "P12-MT140-02",
+        "P12-MT140-03",
+        "P12-MT140-04",
+        "P12-MT140-05",
+        "P12-MT140-06",
+        "P12-MT140-07",
+        "P12-MT140-08",
+        "P12-MT140-09",
+        "P12-MT140-10",
+        "P12-MT140-11",
+        "P12-MT140-12",
+        "P12-MT140-13",
+        "P12-MT140-14",
+        "P12-MT140-15",
+        "P12-MT140-16",
+        "P12-MT140-17",
+        "P12-MT140-18",
+        "P12-MT140-19",
+        "P12-MT140-20",
+        "P12-MT140-21",
+        "P12-MT140-22",
+        "P12-MT140-23",
+        "P12-MT140-24",
+        "P12-MT140-25",
+        "P12-MT140-26",
+        "P12-MT140-27",
+        "P12-MT140-28",
+        "P12-MT140-29",
+        "P12-MT140-30"
+      ],
+      "rotation": [
+        [
+          "P12-001",
+          "P12-002",
+          "P12-003",
+          "P12-004",
+          "P12-005",
+          "P12-006",
+          "P12-007",
+          "P12-008",
+          "P12-009",
+          "P12-010"
+        ],
+        [
+          "P12-011",
+          "P12-012",
+          "P12-013",
+          "P12-014",
+          "P12-015",
+          "P12-016",
+          "P12-017",
+          "P12-018",
+          "P12-019",
+          "P12-020"
+        ],
+        [
+          "P12-021",
+          "P12-022",
+          "P12-023",
+          "P12-024",
+          "P12-025",
+          "P12-026",
+          "P12-027",
+          "P12-028",
+          "P12-029",
+          "P12-030"
+        ],
+        [
+          "P12-MT140-01",
+          "P12-MT140-02",
+          "P12-MT140-03",
+          "P12-MT140-04",
+          "P12-MT140-05",
+          "P12-MT140-06",
+          "P12-MT140-07",
+          "P12-MT140-08",
+          "P12-MT140-09",
+          "P12-MT140-10"
+        ],
+        [
+          "P12-MT140-11",
+          "P12-MT140-12",
+          "P12-MT140-13",
+          "P12-MT140-14",
+          "P12-MT140-15",
+          "P12-MT140-16",
+          "P12-MT140-17",
+          "P12-MT140-18",
+          "P12-MT140-19",
+          "P12-MT140-20"
+        ],
+        [
+          "P12-MT140-21",
+          "P12-MT140-22",
+          "P12-MT140-23",
+          "P12-MT140-24",
+          "P12-MT140-25",
+          "P12-MT140-26",
+          "P12-MT140-27",
+          "P12-MT140-28",
+          "P12-MT140-29",
+          "P12-MT140-30"
+        ]
+      ]
+    },
+    {
+      "id": "P13",
+      "name": "¿Te animas?",
+      "desc": "Elige una verdad o un reto. El giro se revela después.",
+      "kind": "dare",
+      "roundLength": 10,
+      "cards": [
+        [
+          "¿Qué canción te sabes completa aunque te dé pena?",
+          "Presenta tu vaso como si acabara de ganar un premio."
+        ],
+        [
+          "¿Cuál es tu peor excusa para llegar tarde?",
+          "Inventa una excusa para llegar tres años tarde."
+        ],
+        [
+          "¿Qué compraste por moda y casi no usaste?",
+          "Véndenos una cuchara que solo sirve los martes."
+        ],
+        [
+          "¿Qué apodo te da risa todavía?",
+          "Invéntate un nombre artístico y firma en el aire."
+        ],
+        [
+          "¿Cuál es el peor corte de pelo que has tenido?",
+          "Peina a un león imaginario sin despertarlo."
+        ],
+        [
+          "¿Qué chisme de tu propia vida contarías en un podcast?",
+          "Narra cómo llegó tu bebida como si fuera noticia de última hora."
+        ],
+        [
+          "¿Qué mensaje te ha dado más pena mandar por error?",
+          "Graba un audio imaginario pidiéndole perdón a un taco."
+        ],
+        [
+          "¿Qué se te antoja cuando nadie quiere cocinar?",
+          "Haz un comercial de cinco segundos de tu antojo favorito."
+        ],
+        [
+          "¿Cuándo fue la última vez que fingiste entender un chiste?",
+          "Ríete como villano que se acordó de que está en una biblioteca."
+        ],
+        [
+          "¿Qué plan cancelado te dio gusto?",
+          "Celebra en cámara lenta que mañana no hay alarma."
+        ],
+        [
+          "¿Qué cosa de tu infancia todavía te da miedo?",
+          "Pide la cuenta como si hubiera un fantasma debajo de la mesa."
+        ],
+        [
+          "¿Qué película fingiste haber visto?",
+          "Resume una película solo con gestos."
+        ],
+        [
+          "¿En qué juego te pones demasiado competitivo?",
+          "Festeja en silencio el campeonato mundial de piedra, papel o tijera."
+        ],
+        [
+          "¿Qué manía tuya ya conoce todo el mundo?",
+          "Haz tu rutina de mañana en diez segundos."
+        ],
+        [
+          "¿Qué sueles dejar para el último minuto?",
+          "Da un discurso de graduación en ocho palabras."
+        ],
+        [
+          "¿Qué cosa te sale fatal aunque la practiques?",
+          "Explica cómo volar con mucha seguridad."
+        ],
+        [
+          "¿Qué foto tuya te da risa cada vez que la ves?",
+          "Posa para tu foto de identificación de otra galaxia."
+        ],
+        [
+          "¿Cuándo te ganó la risa en un momento serio?",
+          "Haz tres caras de sorpresa sin mover la boca."
+        ],
+        [
+          "¿En qué te gastaste tus primeros ahorros?",
+          "Pide un préstamo de tres papas a la francesa como si fuera una fortuna."
+        ],
+        [
+          "¿Qué te da flojera admitir que te encanta?",
+          "Defiende una combinación de comida rarísima."
+        ],
+        [
+          "¿Qué promesa de Año Nuevo te duró menos?",
+          "Haz un juramento solemne a tu postre favorito."
+        ],
+        [
+          "¿Qué palabra has usado mal durante años?",
+          "Inventa una palabra para el sueño después de comer y úsala en una frase."
+        ],
+        [
+          "¿Qué te da más nervios hacer en público?",
+          "Saluda como si acabaras de pisar la Luna."
+        ],
+        [
+          "¿Qué objeto pierdes a cada rato?",
+          "Entrevista a un calcetín que acaba de perder a su compañero."
+        ],
+        [
+          "¿Qué pequeña mentira contabas de niño?",
+          "Inventa una historia de terror de dos frases sobre un refrigerador."
+        ],
+        [
+          "¿Qué tarea de casa cambiarías por cualquier otra?",
+          "Actúa como un robot que intenta doblar ropa por primera vez."
+        ],
+        [
+          "¿Qué canción te levanta el ánimo al instante?",
+          "Marca un ritmo con dos dedos y la otra mano de directora de orquesta."
+        ],
+        [
+          "¿Qué es lo más raro que llevas en tu mochila o bolsa?",
+          "Adivina el futuro usando tu mano como bola de cristal."
+        ],
+        [
+          "¿De qué tema hablas aunque nadie te haya preguntado?",
+          "Haz un tutorial para abrir una puerta usando solo tres palabras."
+        ],
+        [
+          "¿Qué error de cocina aún recuerdas?",
+          "Da un reporte del clima desde adentro de un horno."
+        ],
+        [
+          "¿Qué antojo podrías comer tres días seguidos?",
+          "Vende una servilleta como si fuera de lujo."
+        ],
+        [
+          "¿Qué personaje de ficción te cae muy bien?",
+          "Haz una pose de portada de disco durante cinco segundos."
+        ],
+        [
+          "¿Qué canción te pone de buenas?",
+          "Imita tu cara cuando ves que ya llegó la comida."
+        ],
+        [
+          "¿Qué te daba miedo de pequeño?",
+          "Actúa como si tu vaso te acabara de contar un secreto."
+        ],
+        [
+          "¿Qué cosa se te olvida siempre?",
+          "Haz una reseña dramática del aire de este lugar."
+        ],
+        [
+          "¿Qué hábito ajeno te da risa?",
+          "Imita a un robot que se quedó sin batería."
+        ],
+        [
+          "¿Qué compra pequeña te ha hecho feliz?",
+          "Haz de narrador de la llegada de un taco imaginario."
+        ],
+        [
+          "¿Qué juego disfrutabas de niño?",
+          "Inventa un saludo con dos movimientos."
+        ],
+        [
+          "¿Qué te gustaría aprender aunque fueras principiante?",
+          "Haz una cara distinta para tres sabores: limón, chile y chocolate."
+        ],
+        [
+          "¿Qué película te gustaría volver a ver por primera vez?",
+          "Describe cómo caminaría una tortuga con prisa."
+        ],
+        [
+          "¿Qué palabra usas demasiado?",
+          "Inventa un nombre de superhéroe para ti."
+        ],
+        [
+          "¿Qué sueño de infancia todavía te gusta?",
+          "Haz como que encuentras un tesoro en tu bolsillo."
+        ],
+        [
+          "¿Qué detalle te hace sentir en casa?",
+          "Dibuja un corazón en el aire con el codo."
+        ],
+        [
+          "¿Qué has aprendido por puro gusto?",
+          "Haz un anuncio de un restaurante para gatos, en voz baja."
+        ],
+        [
+          "¿Qué comida te recuerda a alguien?",
+          "Imita a una persona que camina sobre hielo."
+        ],
+        [
+          "¿Qué momento del día te gusta más?",
+          "Pronuncia tu nombre como si presentaras un concurso."
+        ],
+        [
+          "¿Qué canción cantas cuando nadie te oye?",
+          "Actúa como si un taco fuera demasiado pesado para levantarlo."
+        ],
+        [
+          "¿Qué personaje sería tu amigo si existiera?",
+          "Haz como si abriste un paraguas que se voló."
+        ],
+        [
+          "¿Qué libro o película te hizo pensar mucho?",
+          "Inventa un título para la película de tu semana."
+        ],
+        [
+          "¿Qué lugar te da paz?",
+          "Representa un caracol llegando tarde."
+        ],
+        [
+          "¿Qué platillo aprendiste a pedir por recomendación?",
+          "Haz cara de sorpresa, sospecha y alivio, sin hablar."
+        ],
+        [
+          "¿Qué costumbre tuya disfrutas?",
+          "Cuenta hasta cinco como villano de caricatura."
+        ],
+        [
+          "¿Qué te gustaría hacer antes de que termine el año?",
+          "Interpreta a alguien que ganó un premio por hacer nada."
+        ],
+        [
+          "¿Qué etapa de tu vida recuerdas con cariño?",
+          "Haz de mimo abriendo una caja imaginaria."
+        ],
+        [
+          "¿Qué actividad no sabías que te iba a gustar?",
+          "Imita a una computadora que está reiniciando."
+        ],
+        [
+          "¿Qué disfrutas aunque no seas bueno en ello?",
+          "Presenta tu silla como si fuera una nave espacial."
+        ],
+        [
+          "¿Qué regalo recuerdas con cariño?",
+          "Haz un gesto que signifique «ya tengo hambre»."
+        ],
+        [
+          "¿Qué tema podría entretenerte horas?",
+          "Inventa una frase corta de una galleta de la fortuna."
+        ],
+        [
+          "¿Qué habilidad te gustaría enseñar a alguien?",
+          "Imita a alguien buscando desesperadamente sus lentes."
+        ],
+        [
+          "¿Qué consejo sencillo te ha servido?",
+          "Actúa cinco segundos como un gato muy elegante."
+        ]
+      ],
+      "cardIds": [
+        "P13-001",
+        "P13-002",
+        "P13-003",
+        "P13-004",
+        "P13-005",
+        "P13-006",
+        "P13-007",
+        "P13-008",
+        "P13-009",
+        "P13-010",
+        "P13-011",
+        "P13-012",
+        "P13-013",
+        "P13-014",
+        "P13-015",
+        "P13-016",
+        "P13-017",
+        "P13-018",
+        "P13-019",
+        "P13-020",
+        "P13-021",
+        "P13-022",
+        "P13-023",
+        "P13-024",
+        "P13-025",
+        "P13-026",
+        "P13-027",
+        "P13-028",
+        "P13-029",
+        "P13-030",
+        "P13-MT140-01",
+        "P13-MT140-02",
+        "P13-MT140-03",
+        "P13-MT140-04",
+        "P13-MT140-05",
+        "P13-MT140-06",
+        "P13-MT140-07",
+        "P13-MT140-08",
+        "P13-MT140-09",
+        "P13-MT140-10",
+        "P13-MT140-11",
+        "P13-MT140-12",
+        "P13-MT140-13",
+        "P13-MT140-14",
+        "P13-MT140-15",
+        "P13-MT140-16",
+        "P13-MT140-17",
+        "P13-MT140-18",
+        "P13-MT140-19",
+        "P13-MT140-20",
+        "P13-MT140-21",
+        "P13-MT140-22",
+        "P13-MT140-23",
+        "P13-MT140-24",
+        "P13-MT140-25",
+        "P13-MT140-26",
+        "P13-MT140-27",
+        "P13-MT140-28",
+        "P13-MT140-29",
+        "P13-MT140-30"
+      ],
+      "rotation": [
+        [
+          "P13-001",
+          "P13-002",
+          "P13-003",
+          "P13-004",
+          "P13-005",
+          "P13-006",
+          "P13-007",
+          "P13-008",
+          "P13-009",
+          "P13-010"
+        ],
+        [
+          "P13-011",
+          "P13-012",
+          "P13-013",
+          "P13-014",
+          "P13-015",
+          "P13-016",
+          "P13-017",
+          "P13-018",
+          "P13-019",
+          "P13-020"
+        ],
+        [
+          "P13-021",
+          "P13-022",
+          "P13-023",
+          "P13-024",
+          "P13-025",
+          "P13-026",
+          "P13-027",
+          "P13-028",
+          "P13-029",
+          "P13-030"
+        ],
+        [
+          "P13-MT140-01",
+          "P13-MT140-02",
+          "P13-MT140-03",
+          "P13-MT140-04",
+          "P13-MT140-05",
+          "P13-MT140-06",
+          "P13-MT140-07",
+          "P13-MT140-08",
+          "P13-MT140-09",
+          "P13-MT140-10"
+        ],
+        [
+          "P13-MT140-11",
+          "P13-MT140-12",
+          "P13-MT140-13",
+          "P13-MT140-14",
+          "P13-MT140-15",
+          "P13-MT140-16",
+          "P13-MT140-17",
+          "P13-MT140-18",
+          "P13-MT140-19",
+          "P13-MT140-20"
+        ],
+        [
+          "P13-MT140-21",
+          "P13-MT140-22",
+          "P13-MT140-23",
+          "P13-MT140-24",
+          "P13-MT140-25",
+          "P13-MT140-26",
+          "P13-MT140-27",
+          "P13-MT140-28",
+          "P13-MT140-29",
+          "P13-MT140-30"
+        ]
+      ]
+    },
+    {
+      "id": "P14",
+      "name": "Pasaporte en pistas",
+      "desc": "Adivina el país. Cada pista que guardes suma un punto extra.",
+      "kind": "atlas",
+      "roundLength": 10,
+      "cards": [
+        [
+          "México",
+          "Perú",
+          "Cuba",
+          "Mi bandera lleva un águila.",
+          "Mi moneda es el peso.",
+          "Aquí está Chichén Itzá."
+        ],
+        [
+          "Italia",
+          "Grecia",
+          "Portugal",
+          "En mis costas se encuentra la isla de Sicilia.",
+          "En el mapa parezco una bota.",
+          "Mi capital es Roma."
+        ],
+        [
+          "Canadá",
+          "Suecia",
+          "Finlandia",
+          "Mi ciudad más poblada es Toronto.",
+          "Mis idiomas oficiales federales son inglés y francés.",
+          "Mi bandera tiene una hoja de maple."
+        ],
+        [
+          "Japón",
+          "China",
+          "Corea del Sur",
+          "Soy un archipiélago donde se practica el sumo.",
+          "Mis trenes bala son famosos.",
+          "En mi capital, Tokio, se cruza la calle en Shibuya."
+        ],
+        [
+          "Brasil",
+          "Argentina",
+          "Colombia",
+          "El Amazonas llega al océano en mi territorio.",
+          "Aquí se habla portugués.",
+          "En Río de Janeiro se baila samba."
+        ],
+        [
+          "Egipto",
+          "Marruecos",
+          "Turquía",
+          "Mi canal de Suez une dos mares.",
+          "El Nilo me atraviesa.",
+          "Muy cerca de mi capital hay pirámides y una gran esfinge."
+        ],
+        [
+          "Australia",
+          "Nueva Zelanda",
+          "Indonesia",
+          "En mi costa está la Gran Barrera de Coral.",
+          "En una de mis ciudades hay una ópera con forma de velas.",
+          "Soy la tierra de los canguros y los koalas."
+        ],
+        [
+          "Francia",
+          "Bélgica",
+          "Suiza",
+          "Mi costa sur tiene ciudades como Niza y Marsella.",
+          "El Sena cruza mi capital.",
+          "Aquí está la Torre Eiffel."
+        ],
+        [
+          "India",
+          "Pakistán",
+          "Nepal",
+          "Jaipur, la ciudad rosa, está en mi territorio.",
+          "Aquí se filmaron muchas películas de Bollywood.",
+          "El Taj Mahal está en Agra."
+        ],
+        [
+          "Argentina",
+          "Chile",
+          "Uruguay",
+          "Aquí está la ciudad de Rosario, donde nació Messi.",
+          "Comparto la Patagonia con otro país.",
+          "Mi capital es Buenos Aires."
+        ],
+        [
+          "España",
+          "Portugal",
+          "Italia",
+          "La Alhambra está en una de mis ciudades.",
+          "Aquí nació la paella.",
+          "En mi capital juegan el Real y el Atlético de Madrid."
+        ],
+        [
+          "Perú",
+          "Ecuador",
+          "Bolivia",
+          "Aquí se dibujaron las líneas de Nazca.",
+          "Mi moneda se llama sol.",
+          "Aquí se puede visitar Machu Picchu."
+        ],
+        [
+          "China",
+          "Japón",
+          "Vietnam",
+          "Aquí se encuentra la Ciudad Prohibida.",
+          "En mis montañas viven pandas gigantes en libertad.",
+          "A lo largo del norte se extiende la Gran Muralla."
+        ],
+        [
+          "Grecia",
+          "Italia",
+          "Croacia",
+          "Creta es una de mis islas.",
+          "Aquí nacieron los Juegos Olímpicos de la antigüedad.",
+          "El Partenón está en Atenas."
+        ],
+        [
+          "Chile",
+          "Perú",
+          "Argentina",
+          "Mi territorio continental es una franja larguísima y estrecha.",
+          "Al norte tengo el desierto de Atacama.",
+          "Mi capital es Santiago."
+        ],
+        [
+          "Colombia",
+          "Venezuela",
+          "Costa Rica",
+          "En mi territorio está Medellín.",
+          "Tengo costas en el Caribe y el Pacífico.",
+          "Bogotá es mi capital."
+        ],
+        [
+          "Alemania",
+          "Austria",
+          "Suiza",
+          "Tengo salida al mar Báltico.",
+          "Por mis carreteras circulan autos fabricados en Múnich.",
+          "Mi capital estuvo dividida por un muro hasta 1989."
+        ],
+        [
+          "Reino Unido",
+          "Irlanda",
+          "Dinamarca",
+          "Mi bandera combina varias cruces sobre un fondo azul.",
+          "Una de mis naciones es Escocia.",
+          "Londres es mi capital."
+        ],
+        [
+          "Portugal",
+          "España",
+          "Francia",
+          "Solo comparto frontera terrestre con España.",
+          "Mi idioma también se habla en Brasil.",
+          "Mi capital es Lisboa."
+        ],
+        [
+          "Cuba",
+          "Puerto Rico",
+          "Jamaica",
+          "Soy la isla más grande del Caribe.",
+          "En mis calles se oye hablar español.",
+          "Mi capital es La Habana."
+        ],
+        [
+          "Países Bajos",
+          "Bélgica",
+          "Dinamarca",
+          "Aquí está el puerto de Róterdam.",
+          "Soy famoso por mis molinos y tulipanes.",
+          "Ámsterdam es mi capital."
+        ],
+        [
+          "Estados Unidos",
+          "Canadá",
+          "México",
+          "En mi bandera hay cincuenta estrellas.",
+          "Aquí se encuentra el Gran Cañón del Colorado.",
+          "Nueva York es una de mis ciudades."
+        ],
+        [
+          "Costa Rica",
+          "Honduras",
+          "Panamá",
+          "Tamarindo es una de mis playas del Pacífico.",
+          "Mi moneda es el colón.",
+          "Mi capital es San José y aquí se dice «pura vida»."
+        ],
+        [
+          "Ecuador",
+          "Colombia",
+          "Perú",
+          "Quito es mi capital.",
+          "Las islas Galápagos son parte de mi territorio.",
+          "Llevo el nombre de una línea imaginaria."
+        ],
+        [
+          "Marruecos",
+          "Túnez",
+          "Egipto",
+          "Aquí está Marrakech.",
+          "Desde mis costas se ve España al otro lado del estrecho de Gibraltar.",
+          "Una de mis ciudades es Casablanca."
+        ],
+        [
+          "Corea del Sur",
+          "Tailandia",
+          "Japón",
+          "Comparto una península con mi vecino del norte.",
+          "Aquí nacieron muchos grupos de K-pop.",
+          "Mi capital es Seúl."
+        ],
+        [
+          "Islandia",
+          "Noruega",
+          "Irlanda",
+          "Mi territorio insular está entre Groenlandia y Europa.",
+          "Soy una isla con glaciares y volcanes.",
+          "Mi capital es Reikiavik."
+        ],
+        [
+          "Jamaica",
+          "Cuba",
+          "Bahamas",
+          "Kingston es mi capital.",
+          "Tengo una bandera verde, negra y dorada.",
+          "Aquí nació el reggae."
+        ],
+        [
+          "Suiza",
+          "Francia",
+          "Austria",
+          "En mi territorio se hablan alemán, francés, italiano y romanche.",
+          "Mi bandera lleva una cruz blanca en fondo rojo.",
+          "Aquí están Ginebra y Zúrich."
+        ],
+        [
+          "Panamá",
+          "Nicaragua",
+          "Guatemala",
+          "Mi frontera suroriental es con Colombia.",
+          "Los barcos pueden cruzar de un lado al otro por un canal.",
+          "Mi capital se llama como el país."
+        ]
+      ],
+      "cardIds": [
+        "P14-001",
+        "P14-002",
+        "P14-003",
+        "P14-004",
+        "P14-005",
+        "P14-006",
+        "P14-007",
+        "P14-008",
+        "P14-009",
+        "P14-010",
+        "P14-011",
+        "P14-012",
+        "P14-013",
+        "P14-014",
+        "P14-015",
+        "P14-016",
+        "P14-017",
+        "P14-018",
+        "P14-019",
+        "P14-020",
+        "P14-021",
+        "P14-022",
+        "P14-023",
+        "P14-024",
+        "P14-025",
+        "P14-026",
+        "P14-027",
+        "P14-028",
+        "P14-029",
+        "P14-030"
+      ],
+      "rotation": [
+        [
+          "P14-001",
+          "P14-002",
+          "P14-003",
+          "P14-004",
+          "P14-005",
+          "P14-006",
+          "P14-007",
+          "P14-008",
+          "P14-009",
+          "P14-010"
+        ],
+        [
+          "P14-011",
+          "P14-012",
+          "P14-013",
+          "P14-014",
+          "P14-015",
+          "P14-016",
+          "P14-017",
+          "P14-018",
+          "P14-019",
+          "P14-020"
+        ],
+        [
+          "P14-021",
+          "P14-022",
+          "P14-023",
+          "P14-024",
+          "P14-025",
+          "P14-026",
+          "P14-027",
+          "P14-028",
+          "P14-029",
+          "P14-030"
+        ]
+      ]
+    },
+    {
+      "id": "P15",
+      "name": "La cuenta, porfa",
+      "desc": "Reparte una pizza, calcula cambios y rescata el pedido.",
+      "kind": "cafe",
+      "roundLength": 10,
+      "cards": [
+        [
+          "La cuenta es de $180 y pagan entre tres por igual. ¿Cuánto toca?",
+          "$60",
+          "$90",
+          "$45",
+          "180 entre 3 da 60."
+        ],
+        [
+          "Un jugo de $40 tiene 25 % de descuento. ¿Cuánto pagas?",
+          "$30",
+          "$15",
+          "$25",
+          "Una cuarta parte de 40 son 10 de descuento."
+        ],
+        [
+          "Son las 6:50 y el pan tarda 25 minutos. ¿A qué hora sale?",
+          "7:15",
+          "7:25",
+          "7:05",
+          "Diez minutos hasta las siete y otros quince."
+        ],
+        [
+          "La pizza tiene 12 rebanadas. Se comen un tercio. ¿Cuántas quedan?",
+          "8",
+          "4",
+          "9",
+          "Un tercio son 4. Quedan 8."
+        ],
+        [
+          "Con $100 pagas dos tacos de $27 y un agua de $18. ¿Cuánto te devuelven?",
+          "$28",
+          "$45",
+          "$38",
+          "Gastaste 54 más 18, o sea 72."
+        ],
+        [
+          "Una jarra de litro y medio llena vasos de 250 ml. ¿Cuántos salen?",
+          "6",
+          "5",
+          "8",
+          "1,500 dividido entre 250 da 6."
+        ],
+        [
+          "Hay 9 mesas de cuatro y llegan 37 personas. ¿Cuántos lugares faltan?",
+          "1",
+          "3",
+          "2",
+          "Hay 36 lugares."
+        ],
+        [
+          "Seis amigos piden dos enchiladas cada uno. Cada orden trae tres. ¿Cuántas órdenes necesitan?",
+          "4",
+          "6",
+          "3",
+          "Son 12 enchiladas en grupos de 3."
+        ],
+        [
+          "¿Cuánto es el 10 % de una cuenta de $350?",
+          "$35",
+          "$3.50",
+          "$50",
+          "Divide el total entre diez."
+        ],
+        [
+          "Un pan y un té cuestan $55. El té cuesta $15 más que el pan. ¿Cuánto vale el pan?",
+          "$20",
+          "$25",
+          "$40",
+          "20 de pan y 35 de té suman 55."
+        ],
+        [
+          "El desayuno se sirve de 8:30 a 12:00. ¿Cuánto dura ese horario?",
+          "3 h 30 min",
+          "4 h 30 min",
+          "3 h",
+          "De 8:30 a 11:30 van tres horas. Falta media."
+        ],
+        [
+          "Cada una de las cuatro mesas pide medio pollo. ¿Cuántos pollos completos son?",
+          "2",
+          "4",
+          "8",
+          "Dos mitades hacen un pollo."
+        ],
+        [
+          "Si hay 3 sabores de agua y 2 tamaños, ¿cuántas combinaciones de sabor y tamaño hay?",
+          "6",
+          "5",
+          "9",
+          "Cada sabor se puede pedir en dos tamaños."
+        ],
+        [
+          "Una promo de 3 por 2 aplica a seis cafés iguales. ¿Cuántos te cobran?",
+          "4",
+          "3",
+          "5",
+          "Son dos grupos de tres. Pagas dos por grupo."
+        ],
+        [
+          "La receta pide 600 g de harina para 12 panes. ¿Cuánto usas para 6 iguales?",
+          "300 g",
+          "200 g",
+          "150 g",
+          "La mitad de panes lleva la mitad de harina."
+        ],
+        [
+          "De 24 donas, 6 son de chocolate. ¿Qué parte es de chocolate?",
+          "Un cuarto",
+          "Un tercio",
+          "La mitad",
+          "Cuatro grupos de 6 hacen 24."
+        ],
+        [
+          "Una mesa gastó $275 y otra $125. ¿Cuánto suman?",
+          "$400",
+          "$390",
+          "$410",
+          "275 más 100 más 25 da 400."
+        ],
+        [
+          "Tienes tres monedas de $10 y cinco de $2. ¿Cuánto juntas?",
+          "$40",
+          "$35",
+          "$50",
+          "Son 30 más 10."
+        ],
+        [
+          "Llegaste a las 2:48 y tu mesa estuvo lista a las 3:05. ¿Cuánto esperaste?",
+          "17 min",
+          "23 min",
+          "13 min",
+          "Doce minutos hasta las tres y cinco más."
+        ],
+        [
+          "¿Para cuántos desayunos de dos huevos alcanza una docena?",
+          "6",
+          "8",
+          "4",
+          "Una docena son 12."
+        ],
+        [
+          "Las fresas cuestan $80 el kilo. ¿Cuánto sale un cuarto de kilo?",
+          "$20",
+          "$40",
+          "$25",
+          "Divide 80 entre cuatro."
+        ],
+        [
+          "Si cada hamburguesa lleva dos rebanadas de queso, ¿cuántas completas haces con 15 rebanadas?",
+          "7",
+          "8",
+          "6",
+          "Usas 14 y sobra una."
+        ],
+        [
+          "Compras cuatro conchas a $12 cada una. ¿Te alcanza con $50?",
+          "Sí, sobran $2",
+          "Justo",
+          "Faltan $2",
+          "Cuatro por doce da 48."
+        ],
+        [
+          "El horno acepta dos pizzas a la vez. ¿Cuántas tandas hacen falta para cinco pizzas?",
+          "3",
+          "2",
+          "4",
+          "Dos, dos y una."
+        ],
+        [
+          "El menú cuesta $120 antes de una rebaja del 50 %. ¿Cuánto pagas por dos menús rebajados?",
+          "$120",
+          "$60",
+          "$180",
+          "Cada uno queda en 60."
+        ],
+        [
+          "Hay ocho mesas. Tres están ocupadas y dos reservadas sin clientes. ¿Cuántas están libres para llegar sin reserva?",
+          "3",
+          "5",
+          "6",
+          "Hay cinco que no puedes ocupar."
+        ],
+        [
+          "El café cuesta $32. ¿Cuántos puedes comprar con $100?",
+          "3",
+          "4",
+          "2",
+          "Tres cuestan 96 y cuatro costarían 128."
+        ],
+        [
+          "Llenaste 4 botellas de 750 ml. ¿Cuántos litros necesitaste?",
+          "3",
+          "2.5",
+          "4",
+          "Son 3,000 ml en total."
+        ],
+        [
+          "Hay una fila de 10 personas. Eres la cuarta. ¿Cuántas tienes detrás?",
+          "6",
+          "7",
+          "5",
+          "Las posiciones de la quinta a la décima."
+        ],
+        [
+          "Piden 5 órdenes de 4 tacos. Si se comen 17 tacos, ¿cuántos quedan?",
+          "3",
+          "2",
+          "4",
+          "Cinco por cuatro son 20. Quedan tres."
+        ]
+      ],
+      "cardIds": [
+        "P15-001",
+        "P15-002",
+        "P15-003",
+        "P15-004",
+        "P15-005",
+        "P15-006",
+        "P15-007",
+        "P15-008",
+        "P15-009",
+        "P15-010",
+        "P15-011",
+        "P15-012",
+        "P15-013",
+        "P15-014",
+        "P15-015",
+        "P15-016",
+        "P15-017",
+        "P15-018",
+        "P15-019",
+        "P15-020",
+        "P15-021",
+        "P15-022",
+        "P15-023",
+        "P15-024",
+        "P15-025",
+        "P15-026",
+        "P15-027",
+        "P15-028",
+        "P15-029",
+        "P15-030"
+      ],
+      "rotation": [
+        [
+          "P15-001",
+          "P15-002",
+          "P15-003",
+          "P15-004",
+          "P15-005",
+          "P15-006",
+          "P15-007",
+          "P15-008",
+          "P15-009",
+          "P15-010"
+        ],
+        [
+          "P15-011",
+          "P15-012",
+          "P15-013",
+          "P15-014",
+          "P15-015",
+          "P15-016",
+          "P15-017",
+          "P15-018",
+          "P15-019",
+          "P15-020"
+        ],
+        [
+          "P15-021",
+          "P15-022",
+          "P15-023",
+          "P15-024",
+          "P15-025",
+          "P15-026",
+          "P15-027",
+          "P15-028",
+          "P15-029",
+          "P15-030"
+        ]
+      ]
+    },
+    {
+      "id": "P16",
+      "name": "El detalle delator",
+      "desc": "Lee la escena. Encuentra la única explicación que encaja.",
+      "kind": "detective",
+      "roundLength": 10,
+      "cards": [
+        [
+          "Robaron el pan entre las 3 y las 4. La cámara solo grabó una entrada en esa hora. ¿Qué registro revisas?",
+          "3:42",
+          "2:57",
+          "4:03",
+          "Solo las 3:42 caen dentro del intervalo."
+        ],
+        [
+          "El gato dejó huellas de harina hasta la ventana y de lodo de regreso. ¿Qué pisó primero?",
+          "Harina",
+          "Lodo",
+          "Los dos a la vez",
+          "El rastro de ida era blanco."
+        ],
+        [
+          "Ana acabó antes que Beto. Caro llegó después de Beto. ¿Quién quedó en medio?",
+          "Beto",
+          "Caro",
+          "Ana",
+          "El orden fue Ana, Beto y Caro."
+        ],
+        [
+          "Son tres llaves. La buena tiene dientes y no lleva cinta. ¿Cuál abre?",
+          "Dentada con aro",
+          "Lisa con aro",
+          "Dentada con cinta",
+          "La lisa queda fuera y la cinta descarta la otra."
+        ],
+        [
+          "Solo una de las tres bebidas se pidió sin hielo y sin azúcar. ¿Cuál es?",
+          "Café negro caliente sin azúcar",
+          "Limonada con hielo",
+          "Té dulce caliente",
+          "El hielo descarta la limonada y el azúcar descarta el té."
+        ],
+        [
+          "La caja abre con un número par cuyas cifras suman 9. ¿Cuál es?",
+          "54",
+          "45",
+          "62",
+          "54 es par y 5 más 4 da 9."
+        ],
+        [
+          "Una nota dice «la pista está en el libro entre el rojo y el azul». ¿Qué orden sirve si buscas el verde?",
+          "Rojo, verde, azul",
+          "Verde, rojo, azul",
+          "Azul, rojo, verde",
+          "El verde debe quedar al centro."
+        ],
+        [
+          "El reloj del testigo adelanta 15 minutos. Marcaba 9:10 cuando sonó el timbre. ¿A qué hora fue?",
+          "8:55",
+          "9:25",
+          "9:10",
+          "Hay que restar los 15 minutos de adelanto."
+        ],
+        [
+          "Un mensaje llegó ayer. Se leerá mañana, que será viernes. ¿Qué día llegó?",
+          "Miércoles",
+          "Jueves",
+          "Martes",
+          "Hoy es jueves, así que ayer fue miércoles."
+        ],
+        [
+          "Solo entró alguien con botas. Dani llevaba tenis y Cris sandalias. ¿Quién fue de los tres?",
+          "Luz",
+          "Cris",
+          "Dani",
+          "Luz es la única persona que queda."
+        ],
+        [
+          "La maleta perdida es pequeña y tiene ruedas. ¿Cuál reclamas?",
+          "La de cabina con ruedas",
+          "La grande con ruedas",
+          "La mochila sin ruedas",
+          "La de cabina es la única que cumple las dos pistas."
+        ],
+        [
+          "El tren recorre Sol, Pino y Lago en ese orden. Alguien subió después de Sol y bajó en Lago. ¿Dónde subió?",
+          "Pino",
+          "Sol",
+          "Lago",
+          "Es la única parada entre ambas."
+        ],
+        [
+          "La placa acaba en dos dígitos iguales y empieza con M. ¿Qué auto buscas?",
+          "MT77",
+          "TM77",
+          "MT78",
+          "Uno falla por la inicial y el otro por la última cifra."
+        ],
+        [
+          "El único sello auténtico tiene una luna dentro de un círculo. ¿Qué carta guardas?",
+          "Luna en círculo",
+          "Estrella en círculo",
+          "Luna en cuadrado",
+          "La figura interior y el marco deben coincidir."
+        ],
+        [
+          "Se fue la luz a las 8. El pastel entró al horno diez minutos antes y salió cinco después del apagón. ¿Cuánto estuvo dentro?",
+          "15 minutos",
+          "5 minutos",
+          "10 minutos",
+          "Desde las 7:50 hasta las 8:05."
+        ],
+        [
+          "Un ascensor parte del piso 2, sube tres y baja uno. ¿En qué piso se abre?",
+          "4",
+          "3",
+          "5",
+          "Pasa por el quinto y regresa al cuarto."
+        ],
+        [
+          "El paquete de Sol pesa más que el de Ana, pero menos que el de Omar. ¿Cuál pesa más?",
+          "El de Omar",
+          "El de Ana",
+          "El de Sol",
+          "De menor a mayor van Ana, Sol y Omar."
+        ],
+        [
+          "La contraseña se lee de derecha a izquierda. En el espejo anotaron 5072. ¿Qué tecleas al invertir el orden?",
+          "2705",
+          "2507",
+          "7052",
+          "Empieza en 2 y termina en 5."
+        ],
+        [
+          "Falta el único boleto que no era para sábado ni domingo. ¿De qué función era?",
+          "Viernes a mediodía",
+          "Sábado a las seis",
+          "Domingo por la tarde",
+          "El viernes es el único día fuera del sábado y domingo."
+        ],
+        [
+          "Hay tres puertas. La salida no es la primera ni está al lado de la primera. Están en fila. ¿Cuál abres?",
+          "La tercera",
+          "La primera",
+          "La segunda",
+          "La segunda está pegada a la primera."
+        ],
+        [
+          "El testigo vio un paraguas con franjas, pero sin rojo. ¿Cuál identifica?",
+          "Rayas azules y blancas",
+          "Lunares azules",
+          "Rayas rojas y negras",
+          "Los lunares no son franjas."
+        ],
+        [
+          "Una cámara toma fotos cada cinco minutos desde las 10:02. ¿Qué foto sí existe?",
+          "10:17",
+          "10:15",
+          "10:20",
+          "La serie pasa por 02, 07, 12 y 17."
+        ],
+        [
+          "El camarero dejó la cuenta bajo el único plato vacío. En el azul hay pan y en el verde hay arroz. ¿Dónde está?",
+          "Bajo el blanco",
+          "Bajo el verde",
+          "Bajo el azul",
+          "Los otros dos aún tienen comida."
+        ],
+        [
+          "Las iniciales de «Mira Entre Sillas Altas» forman la clave. ¿Cuál es?",
+          "MESA",
+          "MASA",
+          "SEMA",
+          "Toma la primera letra de cada palabra en orden."
+        ],
+        [
+          "El ladrón salió hacia el norte y dobló a su derecha. ¿Hacia dónde siguió?",
+          "Este",
+          "Oeste",
+          "Sur",
+          "Mirando al norte, el este queda a la derecha."
+        ],
+        [
+          "La nota verdadera usa una sola vocal distinta. ¿Qué palabra trae?",
+          "Mapa",
+          "Llave",
+          "Cofre",
+          "En mapa solo aparece la a."
+        ],
+        [
+          "La única bici que se usó tiene lodo en ambas ruedas. ¿Qué bici fue?",
+          "La de dos ruedas sucias",
+          "La de una rueda sucia",
+          "La de ruedas limpias",
+          "La pista exige lodo adelante y atrás."
+        ],
+        [
+          "La última pieza cabe en un hueco de cuatro lados iguales y cuatro ángulos rectos. ¿Qué forma tiene?",
+          "Cuadrado",
+          "Triángulo",
+          "Pentágono",
+          "El cuadrado tiene los cuatro lados y ángulos indicados."
+        ],
+        [
+          "Entre tres sobres, el premio lleva una fecha anterior al 3 de mayo del mismo año. ¿Qué sobre abres?",
+          "30 de abril",
+          "3 de mayo",
+          "10 de mayo",
+          "Abril va antes de mayo."
+        ],
+        [
+          "Un recibo marca dos boletos de $40 y un cargo extra. Total, $95. ¿Cuál fue el cargo?",
+          "$15",
+          "$25",
+          "$5",
+          "Al quitar los 80 de los boletos quedan 15."
+        ]
+      ],
+      "cardIds": [
+        "P16-001",
+        "P16-002",
+        "P16-003",
+        "P16-004",
+        "P16-005",
+        "P16-006",
+        "P16-007",
+        "P16-008",
+        "P16-009",
+        "P16-010",
+        "P16-011",
+        "P16-012",
+        "P16-013",
+        "P16-014",
+        "P16-015",
+        "P16-016",
+        "P16-017",
+        "P16-018",
+        "P16-019",
+        "P16-020",
+        "P16-021",
+        "P16-022",
+        "P16-023",
+        "P16-024",
+        "P16-025",
+        "P16-026",
+        "P16-027",
+        "P16-028",
+        "P16-029",
+        "P16-030"
+      ],
+      "rotation": [
+        [
+          "P16-001",
+          "P16-002",
+          "P16-003",
+          "P16-004",
+          "P16-005",
+          "P16-006",
+          "P16-007",
+          "P16-008",
+          "P16-009",
+          "P16-010"
+        ],
+        [
+          "P16-011",
+          "P16-012",
+          "P16-013",
+          "P16-014",
+          "P16-015",
+          "P16-016",
+          "P16-017",
+          "P16-018",
+          "P16-019",
+          "P16-020"
+        ],
+        [
+          "P16-021",
+          "P16-022",
+          "P16-023",
+          "P16-024",
+          "P16-025",
+          "P16-026",
+          "P16-027",
+          "P16-028",
+          "P16-029",
+          "P16-030"
+        ]
+      ]
+    },
+    {
+      "id": "P17",
+      "name": "¿Qué desapareció?",
+      "desc": "Mira la bandeja. Cúbrela y encuentra el dibujo que falta.",
+      "kind": "missing",
+      "roundLength": 10,
+      "cards": [
+        [
+          16,
+          13,
+          8,
+          25,
+          23,
+          21
+        ],
+        [
+          25,
+          14,
+          20,
+          28,
+          0,
+          11
+        ],
+        [
+          7,
+          18,
+          10,
+          29,
+          27,
+          21
+        ],
+        [
+          16,
+          28,
+          21,
+          23,
+          3,
+          17
+        ],
+        [
+          21,
+          20,
+          6,
+          26,
+          11,
+          0
+        ],
+        [
+          13,
+          0,
+          24,
+          11,
+          4,
+          28
+        ],
+        [
+          20,
+          26,
+          15,
+          13,
+          10,
+          27
+        ],
+        [
+          23,
+          12,
+          25,
+          28,
+          2,
+          21
+        ],
+        [
+          1,
+          17,
+          25,
+          28,
+          16,
+          26
+        ],
+        [
+          20,
+          27,
+          4,
+          16,
+          22,
+          28
+        ],
+        [
+          19,
+          27,
+          9,
+          3,
+          4,
+          25
+        ],
+        [
+          25,
+          2,
+          29,
+          14,
+          12,
+          3
+        ],
+        [
+          9,
+          13,
+          24,
+          28,
+          2,
+          11
+        ],
+        [
+          24,
+          27,
+          16,
+          25,
+          5,
+          4
+        ],
+        [
+          10,
+          3,
+          8,
+          13,
+          17,
+          19
+        ],
+        [
+          29,
+          12,
+          5,
+          22,
+          13,
+          8
+        ],
+        [
+          13,
+          20,
+          24,
+          7,
+          6,
+          4
+        ],
+        [
+          4,
+          16,
+          10,
+          24,
+          17,
+          14
+        ],
+        [
+          23,
+          19,
+          29,
+          7,
+          25,
+          16
+        ],
+        [
+          25,
+          4,
+          29,
+          18,
+          9,
+          1
+        ],
+        [
+          25,
+          11,
+          16,
+          1,
+          26,
+          19
+        ],
+        [
+          13,
+          10,
+          15,
+          14,
+          17,
+          2
+        ],
+        [
+          18,
+          21,
+          3,
+          8,
+          1,
+          11
+        ],
+        [
+          14,
+          8,
+          5,
+          11,
+          15,
+          27
+        ],
+        [
+          18,
+          7,
+          12,
+          4,
+          5,
+          11
+        ],
+        [
+          27,
+          28,
+          5,
+          25,
+          11,
+          2
+        ],
+        [
+          18,
+          12,
+          5,
+          27,
+          9,
+          8
+        ],
+        [
+          9,
+          28,
+          6,
+          21,
+          20,
+          17
+        ],
+        [
+          2,
+          5,
+          6,
+          26,
+          23,
+          13
+        ],
+        [
+          9,
+          13,
+          3,
+          14,
+          10,
+          20
+        ]
+      ],
+      "cardIds": [
+        "P17-001",
+        "P17-002",
+        "P17-003",
+        "P17-004",
+        "P17-005",
+        "P17-006",
+        "P17-007",
+        "P17-008",
+        "P17-009",
+        "P17-010",
+        "P17-011",
+        "P17-012",
+        "P17-013",
+        "P17-014",
+        "P17-015",
+        "P17-016",
+        "P17-017",
+        "P17-018",
+        "P17-019",
+        "P17-020",
+        "P17-021",
+        "P17-022",
+        "P17-023",
+        "P17-024",
+        "P17-025",
+        "P17-026",
+        "P17-027",
+        "P17-028",
+        "P17-029",
+        "P17-030"
+      ],
+      "rotation": [
+        [
+          "P17-001",
+          "P17-002",
+          "P17-003",
+          "P17-004",
+          "P17-005",
+          "P17-006",
+          "P17-007",
+          "P17-008",
+          "P17-009",
+          "P17-010"
+        ],
+        [
+          "P17-011",
+          "P17-012",
+          "P17-013",
+          "P17-014",
+          "P17-015",
+          "P17-016",
+          "P17-017",
+          "P17-018",
+          "P17-019",
+          "P17-020"
+        ],
+        [
+          "P17-021",
+          "P17-022",
+          "P17-023",
+          "P17-024",
+          "P17-025",
+          "P17-026",
+          "P17-027",
+          "P17-028",
+          "P17-029",
+          "P17-030"
+        ]
+      ],
+      "names": [
+        "Pollito",
+        "Perro",
+        "Gato",
+        "Rana",
+        "Pato",
+        "Vaca",
+        "Cerdito",
+        "León",
+        "Elefante",
+        "Oveja",
+        "Gallo",
+        "Caballo",
+        "Búho",
+        "Lobo",
+        "Abeja",
+        "Tren",
+        "Helicóptero",
+        "Coche de carreras",
+        "Ambulancia",
+        "Moto",
+        "Despertador",
+        "Tambor",
+        "Trompeta",
+        "Teléfono",
+        "Campana",
+        "Trueno",
+        "Gota de agua",
+        "Tetera",
+        "Loro",
+        "Mono"
+      ]
+    },
+    {
+      "id": "P18",
+      "name": "Letras al vuelo",
+      "desc": "Toca las letras para descubrir la palabra escondida.",
+      "kind": "spell",
+      "roundLength": 10,
+      "cards": [
+        [
+          "TAMAL",
+          "Antojo que se desenvuelve antes de comer."
+        ],
+        [
+          "LUNA",
+          "A veces parece una uña en el cielo."
+        ],
+        [
+          "NIEVE",
+          "Cae en copos o se pide en un cono."
+        ],
+        [
+          "GLOBO",
+          "Lo inflas para una fiesta."
+        ],
+        [
+          "SALSA",
+          "La bailas o se la echas a los tacos."
+        ],
+        [
+          "PLAYA",
+          "Lugar de arena, olas y castillos."
+        ],
+        [
+          "NUBE",
+          "En el cielo o para guardar tus archivos."
+        ],
+        [
+          "LIMÓN",
+          "Ácido y compañero del taco."
+        ],
+        [
+          "GUITARRA",
+          "Instrumento de seis cuerdas que puedes llevar a una fogata."
+        ],
+        [
+          "COLIBRÍ",
+          "Ave diminuta que bebe néctar."
+        ],
+        [
+          "BOLETO",
+          "Lo compras para entrar al cine."
+        ],
+        [
+          "CAFÉ",
+          "Bebida que sale de granos tostados."
+        ],
+        [
+          "MANGO",
+          "Fruta amarilla o parte de una sartén."
+        ],
+        [
+          "TEATRO",
+          "Lugar de butacas, telón y escenario."
+        ],
+        [
+          "GALLETA",
+          "La puedes remojar en leche."
+        ],
+        [
+          "PAPEL",
+          "Aquí puedes escribir o hacer un avión."
+        ],
+        [
+          "SOMBRA",
+          "Te sigue cuando hay sol."
+        ],
+        [
+          "QUESO",
+          "Se derrite sobre la pizza."
+        ],
+        [
+          "MONEDA",
+          "Tiene cara y cruz."
+        ],
+        [
+          "HELADO",
+          "Se te derrite en la mano."
+        ],
+        [
+          "TORNADO",
+          "Remolino de aire en forma de embudo."
+        ],
+        [
+          "BOSQUE",
+          "Lugar lleno de árboles."
+        ],
+        [
+          "PALOMA",
+          "Ave que suele visitar las plazas."
+        ],
+        [
+          "PLANETA",
+          "La Tierra es uno."
+        ],
+        [
+          "PUENTE",
+          "Te lleva a la otra orilla."
+        ],
+        [
+          "RELOJ",
+          "Tiene manecillas y da la hora."
+        ],
+        [
+          "SEMILLA",
+          "De aquí puede crecer una planta."
+        ],
+        [
+          "CANELA",
+          "Especia en rama para el arroz con leche."
+        ],
+        [
+          "MOCHILA",
+          "La cargas en la espalda para ir a clases."
+        ],
+        [
+          "BICICLETA",
+          "Dos ruedas y pedales."
+        ]
+      ],
+      "cardIds": [
+        "P18-001",
+        "P18-002",
+        "P18-003",
+        "P18-004",
+        "P18-005",
+        "P18-006",
+        "P18-007",
+        "P18-008",
+        "P18-009",
+        "P18-010",
+        "P18-011",
+        "P18-012",
+        "P18-013",
+        "P18-014",
+        "P18-015",
+        "P18-016",
+        "P18-017",
+        "P18-018",
+        "P18-019",
+        "P18-020",
+        "P18-021",
+        "P18-022",
+        "P18-023",
+        "P18-024",
+        "P18-025",
+        "P18-026",
+        "P18-027",
+        "P18-028",
+        "P18-029",
+        "P18-030"
+      ],
+      "rotation": [
+        [
+          "P18-001",
+          "P18-002",
+          "P18-003",
+          "P18-004",
+          "P18-005",
+          "P18-006",
+          "P18-007",
+          "P18-008",
+          "P18-009",
+          "P18-010"
+        ],
+        [
+          "P18-011",
+          "P18-012",
+          "P18-013",
+          "P18-014",
+          "P18-015",
+          "P18-016",
+          "P18-017",
+          "P18-018",
+          "P18-019",
+          "P18-020"
+        ],
+        [
+          "P18-021",
+          "P18-022",
+          "P18-023",
+          "P18-024",
+          "P18-025",
+          "P18-026",
+          "P18-027",
+          "P18-028",
+          "P18-029",
+          "P18-030"
+        ]
+      ]
+    },
+    {
+      "id": "P19",
+      "name": "¿Dónde estamos?",
+      "desc": "Reconoce monumentos y lugares del mundo.",
+      "kind": "visual",
+      "roundLength": 10,
+      "cards": [
+        [
+          "¿En qué país está este monumento?",
+          "Francia",
+          "Italia",
+          "Bélgica",
+          "La torre Eiffel se encuentra en París.",
+          0
+        ],
+        [
+          "¿En qué país está este edificio?",
+          "India",
+          "Egipto",
+          "Turquía",
+          "El Taj Mahal está en Agra.",
+          1
+        ],
+        [
+          "¿En qué ciudad está este anfiteatro?",
+          "Roma",
+          "Atenas",
+          "Madrid",
+          "El Coliseo se encuentra en Roma.",
+          2
+        ],
+        [
+          "¿Dónde están estas pirámides?",
+          "Egipto",
+          "México",
+          "Grecia",
+          "Las pirámides de Guiza están cerca de El Cairo.",
+          3
+        ],
+        [
+          "¿En qué país está esta torre inclinada?",
+          "Italia",
+          "España",
+          "Austria",
+          "La torre de Pisa está en la región de Toscana.",
+          4
+        ],
+        [
+          "¿En qué país está esta muralla?",
+          "China",
+          "Japón",
+          "Corea del Sur",
+          "La Gran Muralla cruza regiones de China.",
+          5
+        ],
+        [
+          "¿En qué estado de México está esta pirámide?",
+          "Yucatán",
+          "Oaxaca",
+          "Chiapas",
+          "El Castillo de Chichén Itzá está en Yucatán.",
+          6
+        ],
+        [
+          "¿En qué ciudad está este reloj?",
+          "Londres",
+          "Dublín",
+          "Edimburgo",
+          "La torre Elizabeth aloja la campana conocida como Big Ben.",
+          7
+        ],
+        [
+          "¿En qué país está esta ópera?",
+          "Australia",
+          "Nueva Zelanda",
+          "Canadá",
+          "La Ópera de Sídney está junto a su puerto.",
+          8
+        ],
+        [
+          "¿En qué ciudad está esta estatua?",
+          "Nueva York",
+          "Chicago",
+          "Boston",
+          "La Estatua de la Libertad está en el puerto de Nueva York.",
+          9
+        ],
+        [
+          "¿En qué país están estas ruinas?",
+          "Perú",
+          "Bolivia",
+          "Colombia",
+          "Machu Picchu es un sitio inca en los Andes peruanos.",
+          10
+        ],
+        [
+          "¿En qué ciudad está este monumento?",
+          "Río de Janeiro",
+          "Buenos Aires",
+          "Lima",
+          "El Cristo Redentor se eleva sobre Río de Janeiro.",
+          11
+        ],
+        [
+          "¿Qué país tiene forma de bota en el mapa?",
+          "Italia",
+          "Grecia",
+          "Portugal",
+          "La península italiana parece una bota."
+        ],
+        [
+          "¿Qué océano baña las costas de Baja California?",
+          "Pacífico",
+          "Atlántico",
+          "Índico",
+          "La costa occidental peninsular da al Pacífico."
+        ],
+        [
+          "¿Qué país comparte frontera terrestre con España y también con Francia?",
+          "Andorra",
+          "Bélgica",
+          "Irlanda",
+          "Andorra está en los Pirineos."
+        ],
+        [
+          "¿Qué continente tiene la selva amazónica?",
+          "América del Sur",
+          "Asia",
+          "África",
+          "La Amazonia atraviesa varios países sudamericanos."
+        ],
+        [
+          "¿Qué ciudad es la capital de Argentina?",
+          "Buenos Aires",
+          "Córdoba",
+          "Rosario",
+          "Buenos Aires es la capital nacional."
+        ],
+        [
+          "¿Dónde está el desierto del Sahara?",
+          "África",
+          "Australia",
+          "Asia",
+          "El Sahara ocupa buena parte del norte de África."
+        ],
+        [
+          "¿Qué país tiene como capital a Ottawa?",
+          "Canadá",
+          "Australia",
+          "Estados Unidos",
+          "Ottawa es la capital canadiense."
+        ],
+        [
+          "¿Qué ciudad mexicana es famosa por el mariachi de Jalisco?",
+          "Guadalajara",
+          "Mérida",
+          "Puebla",
+          "Guadalajara es la capital de Jalisco."
+        ],
+        [
+          "¿Qué país tiene forma de una franja larga entre los Andes y el Pacífico?",
+          "Chile",
+          "Uruguay",
+          "Ecuador",
+          "Chile se extiende de norte a sur."
+        ],
+        [
+          "¿Qué isla está al este de la costa de Mozambique?",
+          "Madagascar",
+          "Cuba",
+          "Islandia",
+          "Madagascar está en el océano Índico."
+        ],
+        [
+          "¿En qué país está Kioto?",
+          "Japón",
+          "China",
+          "Vietnam",
+          "Kioto fue capital imperial de Japón."
+        ],
+        [
+          "¿Qué país tiene la ciudad de Marrakech?",
+          "Marruecos",
+          "Egipto",
+          "Túnez",
+          "Marrakech está al pie del Atlas."
+        ],
+        [
+          "¿Qué océano está entre América y Europa?",
+          "Atlántico",
+          "Pacífico",
+          "Ártico",
+          "El Atlántico separa ambas masas terrestres."
+        ],
+        [
+          "¿En qué país está la ciudad de Estambul?",
+          "Turquía",
+          "Grecia",
+          "Bulgaria",
+          "Estambul conecta Europa y Asia."
+        ],
+        [
+          "¿Qué país tiene las islas Galápagos?",
+          "Ecuador",
+          "Perú",
+          "Panamá",
+          "El archipiélago pertenece a Ecuador."
+        ],
+        [
+          "¿Qué ciudad es famosa por sus canales y góndolas?",
+          "Venecia",
+          "Milán",
+          "Florencia",
+          "Venecia se construyó sobre islas de una laguna."
+        ],
+        [
+          "¿Qué país tiene como capital a Lisboa?",
+          "Portugal",
+          "España",
+          "Francia",
+          "Lisboa se encuentra junto al río Tajo."
+        ],
+        [
+          "¿Qué estado mexicano tiene la ciudad de Monterrey?",
+          "Nuevo León",
+          "Coahuila",
+          "Tamaulipas",
+          "Monterrey es la capital de Nuevo León."
+        ]
+      ],
+      "cardIds": [
+        "P19-MT140-01",
+        "P19-MT140-02",
+        "P19-MT140-03",
+        "P19-MT140-04",
+        "P19-MT140-05",
+        "P19-MT140-06",
+        "P19-MT140-07",
+        "P19-MT140-08",
+        "P19-MT140-09",
+        "P19-MT140-10",
+        "P19-MT140-11",
+        "P19-MT140-12",
+        "P19-MT140-13",
+        "P19-MT140-14",
+        "P19-MT140-15",
+        "P19-MT140-16",
+        "P19-MT140-17",
+        "P19-MT140-18",
+        "P19-MT140-19",
+        "P19-MT140-20",
+        "P19-MT140-21",
+        "P19-MT140-22",
+        "P19-MT140-23",
+        "P19-MT140-24",
+        "P19-MT140-25",
+        "P19-MT140-26",
+        "P19-MT140-27",
+        "P19-MT140-28",
+        "P19-MT140-29",
+        "P19-MT140-30"
+      ],
+      "rotation": [
+        [
+          "P19-MT140-01",
+          "P19-MT140-02",
+          "P19-MT140-03",
+          "P19-MT140-04",
+          "P19-MT140-05",
+          "P19-MT140-06",
+          "P19-MT140-07",
+          "P19-MT140-08",
+          "P19-MT140-09",
+          "P19-MT140-10"
+        ],
+        [
+          "P19-MT140-11",
+          "P19-MT140-12",
+          "P19-MT140-13",
+          "P19-MT140-14",
+          "P19-MT140-15",
+          "P19-MT140-16",
+          "P19-MT140-17",
+          "P19-MT140-18",
+          "P19-MT140-19",
+          "P19-MT140-20"
+        ],
+        [
+          "P19-MT140-21",
+          "P19-MT140-22",
+          "P19-MT140-23",
+          "P19-MT140-24",
+          "P19-MT140-25",
+          "P19-MT140-26",
+          "P19-MT140-27",
+          "P19-MT140-28",
+          "P19-MT140-29",
+          "P19-MT140-30"
+        ]
+      ]
+    },
+    {
+      "id": "P21",
+      "name": "Sabores del mundo",
+      "desc": "Reconoce platillos y descubre qué llevan.",
+      "kind": "visual",
+      "roundLength": 10,
+      "cards": [
+        [
+          "¿Con qué país se relaciona este platillo?",
+          "México",
+          "Chile",
+          "España",
+          "La tortilla es la base de muchos tacos mexicanos.",
+          12
+        ],
+        [
+          "¿Con qué cocina se relaciona este platillo?",
+          "Japón",
+          "Tailandia",
+          "India",
+          "El sushi incluye arroz sazonado y distintos ingredientes.",
+          13
+        ],
+        [
+          "¿Qué platillo ves?",
+          "Pizza margarita",
+          "Quiche",
+          "Tarta de manzana",
+          "Tomate, mozzarella y albahaca son sus ingredientes clásicos.",
+          14
+        ],
+        [
+          "¿Qué pan ves?",
+          "Croissant",
+          "Baguette",
+          "Churro",
+          "El croissant es un bollo de masa laminada.",
+          15
+        ],
+        [
+          "¿Qué platillo ves?",
+          "Paella",
+          "Risotto",
+          "Cuscús",
+          "La paella es un plato de arroz de origen valenciano.",
+          16
+        ],
+        [
+          "¿Con qué cocina se relaciona este platillo?",
+          "Griega",
+          "Danesa",
+          "Mexicana",
+          "El souvlaki suele servirse con carne en brochetas.",
+          17
+        ],
+        [
+          "¿Qué nombre tienen estas empanaditas triangulares?",
+          "Samosas",
+          "Gyozas",
+          "Pierogi",
+          "Las samosas son populares en el sur de Asia.",
+          18
+        ],
+        [
+          "¿Con qué país se relaciona el bibimbap de la imagen?",
+          "Corea del Sur",
+          "México",
+          "Italia",
+          "Bibimbap significa arroz mezclado y lleva distintos acompañamientos.",
+          19
+        ],
+        [
+          "¿Qué sopa de fideos aparece aquí?",
+          "Pho",
+          "Minestrone",
+          "Pozole",
+          "El pho es una sopa vietnamita.",
+          20
+        ],
+        [
+          "¿Qué postre de capas y frutos secos ves?",
+          "Baklava",
+          "Flan",
+          "Tiramisú",
+          "El baklava se prepara con capas finas de masa, frutos secos y almíbar.",
+          21
+        ],
+        [
+          "¿Qué nombre tienen estos panecillos brasileños?",
+          "Pão de queijo",
+          "Bao",
+          "Bagels",
+          "El pão de queijo lleva queso y almidón de mandioca.",
+          22
+        ],
+        [
+          "¿Qué platillo de pescado marinado aparece en la imagen?",
+          "Ceviche",
+          "Tartar de res",
+          "Hamburguesa",
+          "El ceviche suele prepararse con cítricos.",
+          23
+        ],
+        [
+          "¿Cuál es el ingrediente base del guacamole?",
+          "Aguacate",
+          "Pepino",
+          "Calabaza",
+          "El aguacate le da su textura cremosa."
+        ],
+        [
+          "¿Qué legumbre se usa habitualmente para preparar hummus?",
+          "Garbanzo",
+          "Frijol negro",
+          "Lenteja",
+          "El hummus clásico lleva garbanzos y tahini."
+        ],
+        [
+          "¿Con qué se prepara tradicionalmente el pesto genovés?",
+          "Albahaca",
+          "Cilantro",
+          "Perejil",
+          "La salsa incluye albahaca, aceite y queso."
+        ],
+        [
+          "¿De qué alimento se obtiene el yogur tradicional?",
+          "Leche",
+          "Harina",
+          "Jugo de naranja",
+          "El yogur se obtiene por fermentación láctica."
+        ],
+        [
+          "¿Qué país se asocia con el plato llamado fish and chips?",
+          "Reino Unido",
+          "Italia",
+          "Portugal",
+          "Combina pescado rebozado y papas fritas."
+        ],
+        [
+          "¿Qué cereal se usa principalmente para preparar tortillas mexicanas nixtamalizadas?",
+          "Maíz",
+          "Arroz",
+          "Avena",
+          "La nixtamalización trata el maíz con agua y cal."
+        ],
+        [
+          "¿Qué fruta se usa para hacer el dulce de membrillo?",
+          "Membrillo",
+          "Mango",
+          "Pera",
+          "El dulce se cuece con azúcar."
+        ],
+        [
+          "¿Qué queso se usa de manera clásica en una ensalada caprese?",
+          "Mozzarella",
+          "Roquefort",
+          "Cheddar",
+          "La caprese combina tomate, mozzarella y albahaca."
+        ],
+        [
+          "¿Qué condimento amarillo se obtiene de estigmas de una flor?",
+          "Azafrán",
+          "Canela",
+          "Comino",
+          "El azafrán se obtiene de Crocus sativus."
+        ],
+        [
+          "¿Qué alimento da base al pozole?",
+          "Maíz cacahuazintle",
+          "Arroz",
+          "Pasta",
+          "El caldo se sirve con granos grandes de maíz."
+        ],
+        [
+          "¿Qué fruta se seca para hacer pasas tradicionales?",
+          "Uva",
+          "Ciruela",
+          "Manzana",
+          "Las pasas son uvas deshidratadas."
+        ],
+        [
+          "¿De qué se hace el chocolate?",
+          "Cacao",
+          "Café",
+          "Algarroba",
+          "Las semillas de cacao se procesan para obtener chocolate."
+        ],
+        [
+          "¿Qué ingrediente suele formar las láminas de una lasaña?",
+          "Pasta",
+          "Tortilla de maíz",
+          "Papel de arroz",
+          "La lasaña alterna pasta y relleno."
+        ],
+        [
+          "¿Qué alimento es el edamame?",
+          "Soya verde",
+          "Chícharo seco",
+          "Arroz inflado",
+          "Son vainas de soya cosechadas tiernas."
+        ],
+        [
+          "¿Qué infusión lleva hojas de Camellia sinensis?",
+          "Té",
+          "Manzanilla",
+          "Menta",
+          "Té verde y negro vienen de la misma especie."
+        ],
+        [
+          "¿Qué se usa tradicionalmente para fabricar tofu?",
+          "Soya",
+          "Trigo",
+          "Maíz",
+          "Se coagula bebida de soya para obtener tofu."
+        ],
+        [
+          "¿Qué fruta se asocia al platillo dulce de plátanos fritos?",
+          "Plátano",
+          "Pera",
+          "Durazno",
+          "Los plátanos maduros se caramelizan al cocinar."
+        ],
+        [
+          "¿Qué ingrediente le da color rojo al pimentón?",
+          "Pimiento seco",
+          "Remolacha",
+          "Jitomate fresco",
+          "El pimentón es pimiento seco molido."
+        ]
+      ],
+      "cardIds": [
+        "P21-MT140-01",
+        "P21-MT140-02",
+        "P21-MT140-03",
+        "P21-MT140-04",
+        "P21-MT140-05",
+        "P21-MT140-06",
+        "P21-MT140-07",
+        "P21-MT140-08",
+        "P21-MT140-09",
+        "P21-MT140-10",
+        "P21-MT140-11",
+        "P21-MT140-12",
+        "P21-MT140-13",
+        "P21-MT140-14",
+        "P21-MT140-15",
+        "P21-MT140-16",
+        "P21-MT140-17",
+        "P21-MT140-18",
+        "P21-MT140-19",
+        "P21-MT140-20",
+        "P21-MT140-21",
+        "P21-MT140-22",
+        "P21-MT140-23",
+        "P21-MT140-24",
+        "P21-MT140-25",
+        "P21-MT140-26",
+        "P21-MT140-27",
+        "P21-MT140-28",
+        "P21-MT140-29",
+        "P21-MT140-30"
+      ],
+      "rotation": [
+        [
+          "P21-MT140-01",
+          "P21-MT140-02",
+          "P21-MT140-03",
+          "P21-MT140-04",
+          "P21-MT140-05",
+          "P21-MT140-06",
+          "P21-MT140-07",
+          "P21-MT140-08",
+          "P21-MT140-09",
+          "P21-MT140-10"
+        ],
+        [
+          "P21-MT140-11",
+          "P21-MT140-12",
+          "P21-MT140-13",
+          "P21-MT140-14",
+          "P21-MT140-15",
+          "P21-MT140-16",
+          "P21-MT140-17",
+          "P21-MT140-18",
+          "P21-MT140-19",
+          "P21-MT140-20"
+        ],
+        [
+          "P21-MT140-21",
+          "P21-MT140-22",
+          "P21-MT140-23",
+          "P21-MT140-24",
+          "P21-MT140-25",
+          "P21-MT140-26",
+          "P21-MT140-27",
+          "P21-MT140-28",
+          "P21-MT140-29",
+          "P21-MT140-30"
+        ]
+      ]
+    },
+    {
+      "id": "P20",
+      "name": "¿Qué llegó primero?",
+      "desc": "Ordena tres momentos de la historia, del más antiguo al más reciente.",
+      "kind": "timeline",
+      "roundLength": 10,
+      "cards": [
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inicio de la Revolución francesa",
+          "Primeros Juegos Olímpicos modernos",
+          "Estreno de la primera película de Star Wars",
+          "Inicio de la Revolución francesa: 1789 · Primeros Juegos Olímpicos modernos: 1896 · Estreno de la primera película de Star Wars: 1977"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inicio de la Independencia de México",
+          "Primer vuelo motorizado de los hermanos Wright",
+          "Presentación del primer iPhone",
+          "Inicio de la Independencia de México: 1810 · Primer vuelo motorizado de los hermanos Wright: 1903 · Presentación del primer iPhone: 2007"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Publicación de El origen de las especies",
+          "Creación de la ONU",
+          "Publicación de la primera novela de Harry Potter",
+          "Publicación de El origen de las especies: 1859 · Creación de la ONU: 1945 · Publicación de la primera novela de Harry Potter: 1997"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inauguración de la torre Eiffel",
+          "Lanzamiento del Sputnik 1",
+          "Primera imagen de un agujero negro publicada",
+          "Inauguración de la torre Eiffel: 1889 · Lanzamiento del Sputnik 1: 1957 · Primera imagen de un agujero negro publicada: 2019"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Primeros Juegos Olímpicos modernos",
+          "Llegada del Apolo 11 a la Luna",
+          "Lanzamiento de Wikipedia",
+          "Primeros Juegos Olímpicos modernos: 1896 · Llegada del Apolo 11 a la Luna: 1969 · Lanzamiento de Wikipedia: 2001"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Primer vuelo motorizado de los hermanos Wright",
+          "Estreno de la primera película de Star Wars",
+          "Primera imagen de un agujero negro publicada",
+          "Primer vuelo motorizado de los hermanos Wright: 1903 · Estreno de la primera película de Star Wars: 1977 · Primera imagen de un agujero negro publicada: 2019"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inicio de la Revolución francesa",
+          "Hundimiento del Titanic",
+          "Caída del Muro de Berlín",
+          "Inicio de la Revolución francesa: 1789 · Hundimiento del Titanic: 1912 · Caída del Muro de Berlín: 1989"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inicio de la Independencia de México",
+          "Creación de la ONU",
+          "Lanzamiento de Wikipedia",
+          "Inicio de la Independencia de México: 1810 · Creación de la ONU: 1945 · Lanzamiento de Wikipedia: 2001"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Publicación de El origen de las especies",
+          "Lanzamiento del Sputnik 1",
+          "Presentación del primer iPhone",
+          "Publicación de El origen de las especies: 1859 · Lanzamiento del Sputnik 1: 1957 · Presentación del primer iPhone: 2007"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inauguración de la torre Eiffel",
+          "Llegada del Apolo 11 a la Luna",
+          "Publicación de la primera novela de Harry Potter",
+          "Inauguración de la torre Eiffel: 1889 · Llegada del Apolo 11 a la Luna: 1969 · Publicación de la primera novela de Harry Potter: 1997"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Primeros Juegos Olímpicos modernos",
+          "Estreno de la primera película de Star Wars",
+          "Presentación del primer iPhone",
+          "Primeros Juegos Olímpicos modernos: 1896 · Estreno de la primera película de Star Wars: 1977 · Presentación del primer iPhone: 2007"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Primer vuelo motorizado de los hermanos Wright",
+          "Caída del Muro de Berlín",
+          "Lanzamiento de Wikipedia",
+          "Primer vuelo motorizado de los hermanos Wright: 1903 · Caída del Muro de Berlín: 1989 · Lanzamiento de Wikipedia: 2001"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inicio de la Revolución francesa",
+          "Creación de la ONU",
+          "Primera imagen de un agujero negro publicada",
+          "Inicio de la Revolución francesa: 1789 · Creación de la ONU: 1945 · Primera imagen de un agujero negro publicada: 2019"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inicio de la Independencia de México",
+          "Lanzamiento del Sputnik 1",
+          "Publicación de la primera novela de Harry Potter",
+          "Inicio de la Independencia de México: 1810 · Lanzamiento del Sputnik 1: 1957 · Publicación de la primera novela de Harry Potter: 1997"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Publicación de El origen de las especies",
+          "Llegada del Apolo 11 a la Luna",
+          "Lanzamiento de Wikipedia",
+          "Publicación de El origen de las especies: 1859 · Llegada del Apolo 11 a la Luna: 1969 · Lanzamiento de Wikipedia: 2001"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inauguración de la torre Eiffel",
+          "Estreno de la primera película de Star Wars",
+          "Primera imagen de un agujero negro publicada",
+          "Inauguración de la torre Eiffel: 1889 · Estreno de la primera película de Star Wars: 1977 · Primera imagen de un agujero negro publicada: 2019"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Primeros Juegos Olímpicos modernos",
+          "Hundimiento del Titanic",
+          "Publicación de la primera novela de Harry Potter",
+          "Primeros Juegos Olímpicos modernos: 1896 · Hundimiento del Titanic: 1912 · Publicación de la primera novela de Harry Potter: 1997"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Primer vuelo motorizado de los hermanos Wright",
+          "Creación de la ONU",
+          "Presentación del primer iPhone",
+          "Primer vuelo motorizado de los hermanos Wright: 1903 · Creación de la ONU: 1945 · Presentación del primer iPhone: 2007"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inicio de la Revolución francesa",
+          "Lanzamiento del Sputnik 1",
+          "Lanzamiento de Wikipedia",
+          "Inicio de la Revolución francesa: 1789 · Lanzamiento del Sputnik 1: 1957 · Lanzamiento de Wikipedia: 2001"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inicio de la Independencia de México",
+          "Llegada del Apolo 11 a la Luna",
+          "Primera imagen de un agujero negro publicada",
+          "Inicio de la Independencia de México: 1810 · Llegada del Apolo 11 a la Luna: 1969 · Primera imagen de un agujero negro publicada: 2019"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Publicación de El origen de las especies",
+          "Estreno de la primera película de Star Wars",
+          "Publicación de la primera novela de Harry Potter",
+          "Publicación de El origen de las especies: 1859 · Estreno de la primera película de Star Wars: 1977 · Publicación de la primera novela de Harry Potter: 1997"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inauguración de la torre Eiffel",
+          "Primer vuelo motorizado de los hermanos Wright",
+          "Lanzamiento de Wikipedia",
+          "Inauguración de la torre Eiffel: 1889 · Primer vuelo motorizado de los hermanos Wright: 1903 · Lanzamiento de Wikipedia: 2001"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Primeros Juegos Olímpicos modernos",
+          "Caída del Muro de Berlín",
+          "Primera imagen de un agujero negro publicada",
+          "Primeros Juegos Olímpicos modernos: 1896 · Caída del Muro de Berlín: 1989 · Primera imagen de un agujero negro publicada: 2019"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inicio de la Revolución francesa",
+          "Primer vuelo motorizado de los hermanos Wright",
+          "Publicación de la primera novela de Harry Potter",
+          "Inicio de la Revolución francesa: 1789 · Primer vuelo motorizado de los hermanos Wright: 1903 · Publicación de la primera novela de Harry Potter: 1997"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inicio de la Independencia de México",
+          "Hundimiento del Titanic",
+          "Presentación del primer iPhone",
+          "Inicio de la Independencia de México: 1810 · Hundimiento del Titanic: 1912 · Presentación del primer iPhone: 2007"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Publicación de El origen de las especies",
+          "Caída del Muro de Berlín",
+          "Primera imagen de un agujero negro publicada",
+          "Publicación de El origen de las especies: 1859 · Caída del Muro de Berlín: 1989 · Primera imagen de un agujero negro publicada: 2019"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Inauguración de la torre Eiffel",
+          "Creación de la ONU",
+          "Lanzamiento de Wikipedia",
+          "Inauguración de la torre Eiffel: 1889 · Creación de la ONU: 1945 · Lanzamiento de Wikipedia: 2001"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Primeros Juegos Olímpicos modernos",
+          "Lanzamiento del Sputnik 1",
+          "Publicación de la primera novela de Harry Potter",
+          "Primeros Juegos Olímpicos modernos: 1896 · Lanzamiento del Sputnik 1: 1957 · Publicación de la primera novela de Harry Potter: 1997"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Primer vuelo motorizado de los hermanos Wright",
+          "Llegada del Apolo 11 a la Luna",
+          "Presentación del primer iPhone",
+          "Primer vuelo motorizado de los hermanos Wright: 1903 · Llegada del Apolo 11 a la Luna: 1969 · Presentación del primer iPhone: 2007"
+        ],
+        [
+          "Ordena del más antiguo al más reciente.",
+          "Hundimiento del Titanic",
+          "Estreno de la primera película de Star Wars",
+          "Primera imagen de un agujero negro publicada",
+          "Hundimiento del Titanic: 1912 · Estreno de la primera película de Star Wars: 1977 · Primera imagen de un agujero negro publicada: 2019"
+        ]
+      ],
+      "cardIds": [
+        "P20-MT140-01",
+        "P20-MT140-02",
+        "P20-MT140-03",
+        "P20-MT140-04",
+        "P20-MT140-05",
+        "P20-MT140-06",
+        "P20-MT140-07",
+        "P20-MT140-08",
+        "P20-MT140-09",
+        "P20-MT140-10",
+        "P20-MT140-11",
+        "P20-MT140-12",
+        "P20-MT140-13",
+        "P20-MT140-14",
+        "P20-MT140-15",
+        "P20-MT140-16",
+        "P20-MT140-17",
+        "P20-MT140-18",
+        "P20-MT140-19",
+        "P20-MT140-20",
+        "P20-MT140-21",
+        "P20-MT140-22",
+        "P20-MT140-23",
+        "P20-MT140-24",
+        "P20-MT140-25",
+        "P20-MT140-26",
+        "P20-MT140-27",
+        "P20-MT140-28",
+        "P20-MT140-29",
+        "P20-MT140-30"
+      ],
+      "rotation": [
+        [
+          "P20-MT140-01",
+          "P20-MT140-02",
+          "P20-MT140-03",
+          "P20-MT140-04",
+          "P20-MT140-05",
+          "P20-MT140-06",
+          "P20-MT140-07",
+          "P20-MT140-08",
+          "P20-MT140-09",
+          "P20-MT140-10"
+        ],
+        [
+          "P20-MT140-11",
+          "P20-MT140-12",
+          "P20-MT140-13",
+          "P20-MT140-14",
+          "P20-MT140-15",
+          "P20-MT140-16",
+          "P20-MT140-17",
+          "P20-MT140-18",
+          "P20-MT140-19",
+          "P20-MT140-20"
+        ],
+        [
+          "P20-MT140-21",
+          "P20-MT140-22",
+          "P20-MT140-23",
+          "P20-MT140-24",
+          "P20-MT140-25",
+          "P20-MT140-26",
+          "P20-MT140-27",
+          "P20-MT140-28",
+          "P20-MT140-29",
+          "P20-MT140-30"
+        ]
+      ]
+    },
+    {
+      "id": "P22",
+      "name": "Aunque no lo creas",
+      "desc": "Descubre explicaciones sorprendentes de cosas cotidianas.",
+      "kind": "curiosity",
+      "roundLength": 10,
+      "cards": [
+        [
+          "¿Cuántos corazones tiene un pulpo?",
+          "Tres",
+          "Uno",
+          "Dos",
+          "Dos envían sangre a las branquias y otro al resto del cuerpo."
+        ],
+        [
+          "¿Qué puede hacer que una playa se vea iluminada de azul por la noche?",
+          "Organismos diminutos que producen luz",
+          "Reflejos de arena metálica",
+          "Sal que arde",
+          "Algunos organismos marinos producen luz mediante reacciones químicas."
+        ],
+        [
+          "¿De qué está hecho principalmente el tejido vivo de un coral?",
+          "Pequeños animales",
+          "Raíces de plantas",
+          "Pedacitos de roca",
+          "Los pólipos son animales; muchos viven en asociación con algas."
+        ],
+        [
+          "¿Qué metal es líquido cerca de los 20 °C?",
+          "Mercurio",
+          "Aluminio",
+          "Hierro",
+          "El mercurio tiene un punto de fusión menor que la temperatura ambiente."
+        ],
+        [
+          "¿Qué tipo de animal es una medusa?",
+          "Invertebrado",
+          "Pez",
+          "Anfibio",
+          "Es un cnidario sin columna vertebral."
+        ],
+        [
+          "¿Cómo llegan las semillas de un diente de león a otros lugares?",
+          "Por viento",
+          "Solo por debajo del suelo",
+          "Caminan",
+          "Sus estructuras ligeras permiten que el viento las arrastre."
+        ],
+        [
+          "¿Qué animal puede cambiar de color para camuflarse?",
+          "Pulpo",
+          "Caballo",
+          "Gallina",
+          "Los pulpos modifican el color con células de su piel."
+        ],
+        [
+          "¿Por qué pueden durar muchísimos años las huellas de los astronautas en la Luna?",
+          "No hay viento ni lluvia como en la Tierra",
+          "El polvo se convierte en cemento",
+          "Las huellas están bajo el agua",
+          "La superficie lunar no tiene el clima atmosférico terrestre."
+        ],
+        [
+          "¿De qué color puede ser la sangre de los pulpos?",
+          "Azul",
+          "Roja",
+          "Verde",
+          "Transportan oxígeno mediante una proteína que contiene cobre."
+        ],
+        [
+          "¿Qué tipo de roca puede flotar gracias a sus poros?",
+          "Piedra pómez",
+          "Granito",
+          "Mármol",
+          "La piedra pómez puede retener aire en sus numerosas cavidades."
+        ],
+        [
+          "¿Qué hace que el pan suba con levadura?",
+          "Dióxido de carbono",
+          "Sal que se expande",
+          "Agua congelada",
+          "La fermentación libera gas que forma burbujas en la masa."
+        ],
+        [
+          "¿Qué parte del ojo cambia de tamaño para regular la entrada de luz?",
+          "Pupila",
+          "Párpado",
+          "Pestaña",
+          "El iris controla la abertura de la pupila."
+        ],
+        [
+          "¿Por qué se empaña un vaso con agua fría?",
+          "El vapor de agua del aire se condensa",
+          "El vidrio produce agua",
+          "Sale sal del vaso",
+          "El aire húmedo se enfría junto al vidrio."
+        ],
+        [
+          "¿Qué animal es capaz de orientarse por ecolocalización?",
+          "Murciélago",
+          "Jirafa",
+          "Avestruz",
+          "Muchas especies usan los ecos de sus sonidos."
+        ],
+        [
+          "¿Qué parte de una planta suele realizar la mayor parte de la fotosíntesis?",
+          "Hojas",
+          "Raíces",
+          "Semillas",
+          "Las hojas captan luz gracias a pigmentos como la clorofila."
+        ],
+        [
+          "¿Qué origina el color rojo de muchos atardeceres?",
+          "Dispersión de la luz en la atmósfera",
+          "El Sol cambia de color",
+          "Nubes pintadas de rojo",
+          "La luz recorre más atmósfera al ponerse el Sol."
+        ],
+        [
+          "¿Qué le pasa al agua dulce pura al congelarse?",
+          "Se expande",
+          "Se vuelve aceite",
+          "Desaparece",
+          "El hielo ocupa más volumen que el agua líquida a igual masa."
+        ],
+        [
+          "¿Qué tipo de animal es un ajolote?",
+          "Anfibio",
+          "Reptil",
+          "Pez",
+          "Es una salamandra que conserva rasgos larvarios."
+        ],
+        [
+          "¿Qué invento de Edison permitía escuchar la voz grabada?",
+          "Fonógrafo",
+          "Telescopio",
+          "Máquina de escribir",
+          "El fonógrafo grababa vibraciones en un cilindro."
+        ],
+        [
+          "¿Qué es el relámpago?",
+          "Descarga eléctrica",
+          "Un reflejo de la Luna",
+          "Una estrella fugaz",
+          "Las diferencias de carga provocan descargas eléctricas."
+        ],
+        [
+          "¿Qué artista japonés es conocido por la estampa de una gran ola?",
+          "Hokusai",
+          "Monet",
+          "Dalí",
+          "La Gran Ola muestra el monte Fuji a lo lejos."
+        ],
+        [
+          "¿Cuántos puntos tiene la celda clásica del sistema braille?",
+          "Seis",
+          "Cuatro",
+          "Ocho",
+          "Las combinaciones de seis puntos elevados permiten leer y escribir."
+        ],
+        [
+          "¿Cuál es el principal gas del aire que respiramos?",
+          "Nitrógeno",
+          "Oxígeno",
+          "Helio",
+          "El nitrógeno constituye cerca del 78 % de la atmósfera seca."
+        ],
+        [
+          "¿Cuántos aros tiene el símbolo olímpico?",
+          "Cinco",
+          "Seis",
+          "Cuatro",
+          "Representan la unión de las cinco partes del mundo del movimiento olímpico."
+        ],
+        [
+          "¿Qué llega primero desde una tormenta lejana?",
+          "La luz del relámpago",
+          "El sonido del trueno",
+          "Siempre llegan juntos",
+          "La luz viaja mucho más rápido que el sonido."
+        ],
+        [
+          "¿Por qué el aceite y el agua tienden a separarse?",
+          "Tienen propiedades químicas distintas",
+          "El agua es magnética",
+          "El aceite se vuelve sólido",
+          "El agua es polar y el aceite no se mezcla bien con ella."
+        ],
+        [
+          "¿Qué hace que un globo con helio suba?",
+          "Es menos denso que el aire circundante",
+          "La electricidad",
+          "El color del globo",
+          "El conjunto puede tener menor densidad que el aire desplazado."
+        ],
+        [
+          "¿Qué mide un sismógrafo?",
+          "Movimientos del suelo",
+          "Velocidad del viento",
+          "Humedad",
+          "Registra vibraciones del terreno."
+        ],
+        [
+          "¿Qué encuentras dentro de muchas conchas de caracol?",
+          "Un molusco",
+          "Una semilla",
+          "Un insecto",
+          "El caracol pertenece a los moluscos."
+        ],
+        [
+          "¿Qué sucede con una sombra al acercar el objeto a una lámpara pequeña?",
+          "Tiende a verse más grande",
+          "Desaparece siempre",
+          "Se vuelve luminosa",
+          "La geometría de la iluminación cambia el tamaño de la sombra."
+        ]
+      ],
+      "cardIds": [
+        "P22-MT140-01",
+        "P22-MT140-02",
+        "P22-MT140-03",
+        "P22-MT140-04",
+        "P22-MT140-05",
+        "P22-MT140-06",
+        "P22-MT140-07",
+        "P22-MT140-08",
+        "P22-MT140-09",
+        "P22-MT140-10",
+        "P22-MT140-11",
+        "P22-MT140-12",
+        "P22-MT140-13",
+        "P22-MT140-14",
+        "P22-MT140-15",
+        "P22-MT140-16",
+        "P22-MT140-17",
+        "P22-MT140-18",
+        "P22-MT140-19",
+        "P22-MT140-20",
+        "P22-MT140-21",
+        "P22-MT140-22",
+        "P22-MT140-23",
+        "P22-MT140-24",
+        "P22-MT140-25",
+        "P22-MT140-26",
+        "P22-MT140-27",
+        "P22-MT140-28",
+        "P22-MT140-29",
+        "P22-MT140-30"
+      ],
+      "rotation": [
+        [
+          "P22-MT140-01",
+          "P22-MT140-02",
+          "P22-MT140-03",
+          "P22-MT140-04",
+          "P22-MT140-05",
+          "P22-MT140-06",
+          "P22-MT140-07",
+          "P22-MT140-08",
+          "P22-MT140-09",
+          "P22-MT140-10"
+        ],
+        [
+          "P22-MT140-11",
+          "P22-MT140-12",
+          "P22-MT140-13",
+          "P22-MT140-14",
+          "P22-MT140-15",
+          "P22-MT140-16",
+          "P22-MT140-17",
+          "P22-MT140-18",
+          "P22-MT140-19",
+          "P22-MT140-20"
+        ],
+        [
+          "P22-MT140-21",
+          "P22-MT140-22",
+          "P22-MT140-23",
+          "P22-MT140-24",
+          "P22-MT140-25",
+          "P22-MT140-26",
+          "P22-MT140-27",
+          "P22-MT140-28",
+          "P22-MT140-29",
+          "P22-MT140-30"
+        ]
+      ],
+      "sources": {
+        "P22-MT140-01": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+        "P22-MT140-02": "https://oceanservice.noaa.gov/facts/biolum.html",
+        "P22-MT140-03": "https://oceanservice.noaa.gov/facts/coral.html",
+        "P22-MT140-08": "https://science.nasa.gov/solar-system/moon/10-cool-things-nasas-lunar-reconnaissance-orbiter-is-teaching-us-about-the-moon/",
+        "P22-MT140-09": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+        "P22-MT140-19": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+        "P22-MT140-21": "https://www.metmuseum.org/art/collection/search/39799",
+        "P22-MT140-22": "https://www.loc.gov/exhibits/louis-braille/overview.html",
+        "P22-MT140-24": "https://www.olympics.com/ioc/faq/olympic-symbol-and-identity/what-is-the-meaning-of-the-olympic-rings"
+      }
+    }
+  ],
+  "boards": [
+    "B06"
+  ]
+}

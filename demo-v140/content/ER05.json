@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "id": "ER05",
+  "catalogId": "ER05",
+  "contentVersion": "3.3.0",
+  "type": "escape",
+  "family": "escape room de luz y reflexión",
+  "mechanicIds": [
+    "M06",
+    "M19",
+    "M24"
+  ],
+  "title": "Cámara de niebla de papel",
+  "tagline": "Una ilustración desapareció de la carta. Recupera su matriz orientando las capas sin deslumbrar el papel.",
+  "scenes": [
+    {
+      "id": "camarin",
+      "title": "Camarín de papel",
+      "theme": "office",
+      "art": {
+        "src": "./assets/v14/er05/camarin.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "persiana-plano",
+          "sello-fecha"
+        ],
+        "variants": {
+          "01": "./assets/v14/er05/camarin-01.svg",
+          "10": "./assets/v14/er05/camarin-10.svg",
+          "11": "./assets/v14/er05/camarin-11.svg"
+        }
+      },
+      "objects": [
+        {
+          "evidenceId": "persiana-plano",
+          "x": 25,
+          "y": 69
+        },
+        {
+          "evidenceId": "sello-fecha",
+          "x": 74,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "id": "ventana",
+      "title": "Ventana de luz",
+      "theme": "entry",
+      "art": {
+        "src": "./assets/v14/er05/ventana.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "guia_actual",
+          "guia_vieja"
+        ],
+        "variants": {
+          "01": "./assets/v14/er05/ventana-01.svg",
+          "10": "./assets/v14/er05/ventana-10.svg",
+          "11": "./assets/v14/er05/ventana-11.svg"
+        }
+      },
+      "objects": [
+        {
+          "evidenceId": "guia_actual",
+          "x": 30,
+          "y": 57
+        },
+        {
+          "evidenceId": "guia_vieja",
+          "x": 73,
+          "y": 69
+        }
+      ]
+    },
+    {
+      "id": "prensa",
+      "title": "Prensa de impresión",
+      "theme": "kitchen",
+      "art": {
+        "src": "./assets/v14/er05/prensa.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "registro_capas",
+          "matriz"
+        ],
+        "variants": {
+          "01": "./assets/v14/er05/prensa-01.svg",
+          "10": "./assets/v14/er05/prensa-10.svg",
+          "11": "./assets/v14/er05/prensa-11.svg"
+        }
+      },
+      "objects": [
+        {
+          "evidenceId": "registro_capas",
+          "x": 41,
+          "y": 64
+        },
+        {
+          "evidenceId": "matriz",
+          "x": 74,
+          "y": 52
+        }
+      ]
+    }
+  ],
+  "characters": [],
+  "evidence": [
+    {
+      "id": "persiana-plano",
+      "title": "Instrucción de persiana",
+      "summary": "La ventana debe quedar cubierta para leer los registros.",
+      "detail": "El soporte y la persiana forman un visor que evita el brillo directo. Es una preparación, no una clave numérica.",
+      "sceneId": "camarin"
+    },
+    {
+      "id": "sello-fecha",
+      "title": "Fecha de la matriz",
+      "summary": "La impresión nueva lleva dos muescas desiguales.",
+      "detail": "La hoja vigente tiene muesca triangular arriba y dos marcas de longitudes distintas. El dibujo anterior usaba una marca centrada.",
+      "sceneId": "camarin"
+    },
+    {
+      "id": "guia_actual",
+      "title": "Guía de registro vigente",
+      "summary": "Tres capas: negro, azul y dorado.",
+      "detail": "NEGRO: muesca norte y copa a la derecha (sin giro). AZUL: la firma se lee al reflejar horizontalmente, sin girar. DORADO: las dos marcas desiguales encajan después de media vuelta (180°).",
+      "sceneId": "ventana"
+    },
+    {
+      "id": "guia_vieja",
+      "title": "Guía de una tirada anterior",
+      "summary": "La fecha anterior muestra marcas centradas.",
+      "detail": "La guía antigua sugiere girar la capa azul 90°. Su sello y muesca centrada no corresponden a la matriz vigente.",
+      "sceneId": "ventana"
+    },
+    {
+      "id": "registro_capas",
+      "title": "Negativo de capas",
+      "summary": "Los bordes llevan marcas táctiles además de color.",
+      "detail": "Copa derecha con triángulo = NEGRO; firma invertida = AZUL; doble muesca desigual = DORADO. Los nombres y formas permiten resolver sin distinguir tintas.",
+      "sceneId": "prensa"
+    },
+    {
+      "id": "matriz",
+      "title": "Cajetín de la matriz",
+      "summary": "La prensa abre cuando las capas registradas coinciden.",
+      "detail": "No hace falta adivinar el nombre de la ilustración. La prensa reconoce las muescas registradas.",
+      "sceneId": "prensa"
+    }
+  ],
+  "objects": [
+    {
+      "id": "persiana",
+      "title": "Persiana de papel",
+      "sceneId": "camarin",
+      "initialState": "suelta",
+      "collectible": true,
+      "requires": [
+        "persiana-plano"
+      ],
+      "stateArt": {
+        "suelta": "./assets/v14/er05/objetos/persiana-suelta.svg",
+        "recogido": "./assets/v14/er05/objetos/persiana-recogido.svg"
+      }
+    },
+    {
+      "id": "soporte",
+      "title": "Soporte de ventana",
+      "sceneId": "ventana",
+      "initialState": "suelto",
+      "collectible": true,
+      "requires": [
+        "guia_actual"
+      ],
+      "stateArt": {
+        "suelto": "./assets/v14/er05/objetos/soporte-suelto.svg",
+        "recogido": "./assets/v14/er05/objetos/soporte-recogido.svg"
+      }
+    },
+    {
+      "id": "visor",
+      "title": "Visor montado",
+      "sceneId": "ventana",
+      "initialState": "ausente",
+      "collectible": false,
+      "stateArt": {
+        "ausente": "./assets/v14/er05/objetos/visor-ausente.svg",
+        "ensamblado": "./assets/v14/er05/objetos/visor-ensamblado.svg"
+      }
+    }
+  ],
+  "recipes": [
+    {
+      "id": "visor-ventana",
+      "inputs": [
+        "persiana",
+        "soporte"
+      ],
+      "output": "visor",
+      "feedback": "El visor encaja en la ventana; ya puedes ensayar las capas."
+    }
+  ],
+  "mechanics": [],
+  "comparisons": [
+    {
+      "id": "guia-vigente",
+      "left": "sello-fecha",
+      "right": "guia_vieja",
+      "relations": [
+        {
+          "id": "vigente",
+          "label": "La marca centrada es de una tirada anterior"
+        },
+        {
+          "id": "igual",
+          "label": "Ambas guías son de la misma tirada"
+        }
+      ],
+      "correctRelation": "vigente",
+      "explanation": "La matriz actual tiene dos muescas distintas. La guía centrada pertenece a la tirada anterior."
+    }
+  ],
+  "claims": [],
+  "escape": {
+    "kind": "layers",
+    "installObject": "visor",
+    "layers": [
+      {
+        "id": "negro",
+        "title": "Negro · copa derecha",
+        "mark": "▲ COPA",
+        "target": {
+          "rotation": 0,
+          "flipped": false
+        }
+      },
+      {
+        "id": "azul",
+        "title": "Azul · firma invertida",
+        "mark": "↶ FIRMA",
+        "target": {
+          "rotation": 0,
+          "flipped": true
+        }
+      },
+      {
+        "id": "dorado",
+        "title": "Dorado · doble muesca",
+        "mark": "◁ ▷",
+        "target": {
+          "rotation": 2,
+          "flipped": false
+        }
+      }
+    ],
+    "variants": {
+      "casual": {
+        "layers": [
+          "azul",
+          "dorado"
+        ],
+        "hints": [
+          "Monta el visor para eliminar el brillo.",
+          "La firma de la capa azul necesita reflejo.",
+          "Gira dos cuartos de vuelta la capa dorada."
+        ]
+      },
+      "normal": {
+        "layers": [
+          "negro",
+          "azul",
+          "dorado"
+        ],
+        "hints": [
+          "Monta el visor; consulta las marcas en el cuaderno.",
+          "Negro conserva su muesca al norte y azul se refleja.",
+          "Dorado requiere media vuelta para encajar dos marcas desiguales."
+        ]
+      },
+      "expert": {
+        "layers": [
+          "negro",
+          "azul",
+          "dorado"
+        ],
+        "hints": [
+          "Compara la fecha del sello con la guía anterior.",
+          "La guía centrada pertenece a otra tirada; la azul se refleja.",
+          "Negro no gira; dorado gira 180° y la azul solo se refleja."
+        ]
+      }
+    }
+  },
+  "modes": {
+    "casual": {
+      "required": [
+        "guia_actual",
+        "registro_capas"
+      ],
+      "dialogue": [],
+      "objectives": []
+    },
+    "normal": {
+      "required": [
+        "guia_actual",
+        "registro_capas",
+        "sello-fecha"
+      ],
+      "dialogue": [],
+      "objectives": []
+    },
+    "expert": {
+      "required": [
+        "guia_actual",
+        "registro_capas",
+        "sello-fecha"
+      ],
+      "requiredInterpretations": [
+        "guia-vigente"
+      ],
+      "dialogue": [],
+      "objectives": []
+    }
+  },
+  "conclusion": {
+    "text": "La persiana protegió el papel. Las marcas registradas alinearon la matriz y la ilustración volvió a la carta."
+  },
+  "hints": [
+    "persiana-plano",
+    "guia_actual",
+    "registro_capas"
+  ]
+}

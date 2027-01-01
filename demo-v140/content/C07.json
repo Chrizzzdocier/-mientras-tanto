@@ -1,0 +1,774 @@
+{
+  "schemaVersion": 1,
+  "id": "C07",
+  "catalogId": "C07",
+  "contentVersion": "3.3.0",
+  "type": "mystery",
+  "family": "procedencia y alcance",
+  "mechanicIds": [
+    "M03",
+    "M10",
+    "M17",
+    "M28"
+  ],
+  "title": "El menú del lunes imposible",
+  "tagline": "Una foto recortada dice «CERRADO HOY». Descubre a qué parte del café se refiere antes de reenviarla.",
+  "scenes": [
+    {
+      "id": "mesa",
+      "title": "Mesa del café",
+      "theme": "diorama",
+      "objects": [
+        {
+          "evidenceId": "viral_crop",
+          "x": 66.39,
+          "y": 69.45,
+          "artId": "shared_crop",
+          "states": [
+            "reposo",
+            "inspeccion"
+          ]
+        }
+      ],
+      "art": {
+        "src": "./assets/c07/c07-terraza.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "viral_crop"
+        ],
+        "variants": {
+          "0": "./assets/c07/c07-terraza-0.svg",
+          "1": "./assets/c07/c07-terraza-1.svg"
+        }
+      }
+    },
+    {
+      "id": "archivo",
+      "title": "Archivo de avisos",
+      "theme": "office",
+      "objects": [
+        {
+          "evidenceId": "original_crop",
+          "x": 69.17,
+          "y": 69.14,
+          "artId": "original_crop",
+          "states": [
+            "reposo",
+            "inspeccion"
+          ]
+        },
+        {
+          "evidenceId": "cabecera-rota",
+          "x": 43,
+          "y": 39
+        },
+        {
+          "evidenceId": "archive_manifest",
+          "x": 25.28,
+          "y": 68.67,
+          "artId": "archive_manifest",
+          "states": [
+            "reposo",
+            "inspeccion"
+          ]
+        }
+      ],
+      "art": {
+        "src": "./assets/c07/c07-archivo.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "original_crop",
+          "archive_manifest"
+        ],
+        "variants": {
+          "00": "./assets/c07/c07-archivo-00.svg",
+          "01": "./assets/c07/c07-archivo-01.svg",
+          "10": "./assets/c07/c07-archivo-10.svg",
+          "11": "./assets/c07/c07-archivo-11.svg"
+        }
+      }
+    },
+    {
+      "id": "imprenta",
+      "title": "Imprenta",
+      "theme": "entry",
+      "objects": [
+        {
+          "evidenceId": "layout_proof",
+          "x": 26.25,
+          "y": 67.19,
+          "artId": "layout_proof",
+          "states": [
+            "reposo",
+            "inspeccion"
+          ]
+        },
+        {
+          "evidenceId": "source-sorter",
+          "x": 75,
+          "y": 30
+        },
+        {
+          "evidenceId": "dispatch_ledger",
+          "x": 72.92,
+          "y": 73.52,
+          "artId": "dispatch_ledger",
+          "states": [
+            "reposo",
+            "inspeccion"
+          ]
+        }
+      ],
+      "art": {
+        "src": "./assets/c07/c07-taller.svg",
+        "viewBox": [
+          0,
+          0,
+          360,
+          640
+        ],
+        "stateEvidence": [
+          "layout_proof",
+          "dispatch_ledger"
+        ],
+        "variants": {
+          "00": "./assets/c07/c07-taller-00.svg",
+          "01": "./assets/c07/c07-taller-01.svg",
+          "10": "./assets/c07/c07-taller-10.svg",
+          "11": "./assets/c07/c07-taller-11.svg"
+        }
+      }
+    },
+    {
+      "id": "comedor",
+      "title": "Comedor",
+      "theme": "dining",
+      "objects": [
+        {
+          "evidenceId": "comedor_ticket",
+          "x": 58,
+          "y": 58
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "ari",
+      "name": "Ari",
+      "role": "Diseño",
+      "appearance": {
+        "skin": "#d2a27d",
+        "hair": "#42363c",
+        "coat": "#98786c",
+        "accent": "#e7c690"
+      },
+      "dialogue": [
+        {
+          "id": "ari-1",
+          "topic": "Lo que vio",
+          "text": "Reconozco la tipografía, pero falta algo arriba de la foto.",
+          "expression": "concentracion",
+          "gesture": "leer"
+        }
+      ],
+      "portrait": "./assets/characters-v14/ari/"
+    },
+    {
+      "id": "juli",
+      "name": "Juli",
+      "role": "Caja",
+      "appearance": {
+        "skin": "#d2a27d",
+        "hair": "#42363c",
+        "coat": "#98786c",
+        "accent": "#e7c690"
+      },
+      "dialogue": [
+        {
+          "id": "juli-1",
+          "topic": "Lo que vio",
+          "text": "La mancha coincide. Una parte de la foto es auténtica.",
+          "expression": "alivio",
+          "gesture": "aliviarse"
+        }
+      ],
+      "portrait": "./assets/characters-v14/juli/"
+    },
+    {
+      "id": "yunes",
+      "name": "Yunes",
+      "role": "Reparto",
+      "appearance": {
+        "skin": "#d2a27d",
+        "hair": "#42363c",
+        "coat": "#98786c",
+        "accent": "#e7c690"
+      },
+      "dialogue": [
+        {
+          "id": "yunes-1",
+          "topic": "Lo que vio",
+          "text": "Una notificación no demuestra que el pedido saliera. Mira el registro final.",
+          "expression": "inquietud",
+          "gesture": "inquietarse"
+        }
+      ],
+      "portrait": "./assets/characters-v14/yunes/"
+    },
+    {
+      "id": "santi",
+      "name": "Santi",
+      "role": "Vecino",
+      "appearance": {
+        "skin": "#d2a27d",
+        "hair": "#42363c",
+        "coat": "#98786c",
+        "accent": "#e7c690"
+      },
+      "dialogue": [
+        {
+          "id": "santi-1",
+          "topic": "Lo que vio",
+          "text": "Reenvié solo lo que se veía. Quiero saber si cerró todo el café.",
+          "expression": "curiosidad",
+          "gesture": "curiosear"
+        }
+      ],
+      "portrait": "./assets/characters-v14/santi/"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "viral_crop",
+      "title": "Foto reenviada",
+      "summary": "Se ve «CERRADO HOY» y una mancha en un extremo.",
+      "detail": "La captura muestra solo filas 32–34 de un aviso. No incluye el sujeto de la frase.",
+      "sceneId": "mesa",
+      "source": "captura"
+    },
+    {
+      "id": "archive_manifest",
+      "title": "Ficha de archivo",
+      "summary": "Tablero MT-11 · revisión 4 · 14:10.",
+      "detail": "La captura de las 14:12 coincide con las filas 32–34 de la revisión 4; las filas 21–25 estaban arriba. Una mancha prueba procedencia, no integridad.",
+      "sceneId": "archivo",
+      "source": "archivo"
+    },
+    {
+      "id": "original_crop",
+      "title": "Aviso completo",
+      "summary": "La copia del archivo contiene una cabecera sobre el texto recortado.",
+      "detail": "Revisión 4: TERRAZA / CERRADO HOY. La revisión 3 decía Patio y no coincide con la captura de las 14:12.",
+      "sceneId": "archivo",
+      "source": "archivo"
+    },
+    {
+      "id": "cabecera-rota",
+      "title": "Tiras de cabecera",
+      "summary": "Dos tiras de imprenta encajan con la revisión 4.",
+      "detail": "Compara numeración y filas para reconstruir qué línea precedía a CERRADO HOY.",
+      "sceneId": "archivo",
+      "source": "tiras"
+    },
+    {
+      "id": "layout_proof",
+      "title": "Prueba de imprenta",
+      "summary": "La maqueta independiente muestra la disposición de las líneas.",
+      "detail": "Revisión 4, fila superior: TERRAZA. Fila inferior: CERRADO HOY. Revisión 3: Patio, una versión anterior.",
+      "sceneId": "imprenta",
+      "source": "imprenta"
+    },
+    {
+      "id": "source-sorter",
+      "title": "Mesa de fuentes",
+      "summary": "Las fuentes contestan preguntas diferentes.",
+      "detail": "El archivo documenta el alcance del aviso; el registro de servicio confirma si hubo operación después.",
+      "sceneId": "imprenta",
+      "source": "mesa"
+    },
+    {
+      "id": "dispatch_ledger",
+      "title": "Libro de salidas",
+      "summary": "Un pedido salió y fue recibido después de la foto.",
+      "detail": "Salida real 14:24 y recepción confirmada 14:38. Ticket del comedor a las 14:25. No es solo una notificación.",
+      "sceneId": "imprenta",
+      "source": "servicio"
+    },
+    {
+      "id": "clasifica_fuente",
+      "title": "Fuentes clasificadas",
+      "summary": "Hay una fuente para el aviso y otra para el servicio.",
+      "detail": "El archivo habla del alcance; el libro de salidas confirma actividad posterior.",
+      "sceneId": "imprenta",
+      "source": "inferencia"
+    },
+    {
+      "id": "rearmar_cabecera",
+      "title": "Cabecera reconstruida",
+      "summary": "La línea omitida pertenece a la revisión correcta.",
+      "detail": "TERRAZA antecede a CERRADO HOY en la revisión 4. La imagen reenviada conservó solo una parte auténtica.",
+      "sceneId": "archivo",
+      "source": "reconstrucción"
+    },
+    {
+      "id": "comedor_ticket",
+      "title": "Ticket del comedor",
+      "summary": "Mesa atendida a las 14:25.",
+      "detail": "El ticket de la mesa 6 confirma servicio en el comedor a las 14:25, después de la foto de las 14:12. Es un registro independiente del reparto.",
+      "sceneId": "comedor"
+    }
+  ],
+  "mechanics": [
+    {
+      "id": "clasificar",
+      "type": "assembly",
+      "evidenceId": "source-sorter",
+      "requires": [
+        "archive_manifest",
+        "dispatch_ledger"
+      ],
+      "reveals": "clasifica_fuente",
+      "solution": "archivo|servicio",
+      "slots": [
+        {
+          "id": "alcance",
+          "label": "¿Qué fuente determina qué área cerró?",
+          "options": [
+            {
+              "value": "archivo",
+              "label": "Archivo del aviso"
+            },
+            {
+              "value": "servicio",
+              "label": "Libro de salidas"
+            }
+          ]
+        },
+        {
+          "id": "operacion",
+          "label": "¿Qué fuente confirma entregas posteriores?",
+          "options": [
+            {
+              "value": "archivo",
+              "label": "Archivo del aviso"
+            },
+            {
+              "value": "servicio",
+              "label": "Libro de salidas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rearmar",
+      "type": "assembly",
+      "evidenceId": "cabecera-rota",
+      "requires": [
+        "archive_manifest",
+        "layout_proof"
+      ],
+      "reveals": "rearmar_cabecera",
+      "solution": "terraza|cerrado",
+      "slots": [
+        {
+          "id": "superior",
+          "label": "Línea anterior a la captura",
+          "options": [
+            {
+              "value": "patio",
+              "label": "PATIO (revisión 3)"
+            },
+            {
+              "value": "terraza",
+              "label": "TERRAZA (revisión 4)"
+            }
+          ]
+        },
+        {
+          "id": "inferior",
+          "label": "Línea visible en la captura",
+          "options": [
+            {
+              "value": "cerrado",
+              "label": "CERRADO HOY"
+            },
+            {
+              "value": "abierto",
+              "label": "ABIERTO HOY"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "fotografia",
+      "title": "Fotografía doblada",
+      "sceneId": "mesa",
+      "initialState": "cerrada",
+      "transitions": [
+        {
+          "from": "cerrada",
+          "to": "abierta",
+          "reveals": "viral_crop",
+          "feedback": "La foto muestra solo la parte inferior del aviso."
+        }
+      ]
+    },
+    {
+      "id": "trozo-foto",
+      "title": "Recorte con mancha",
+      "sceneId": "mesa",
+      "initialState": "sobre mesa",
+      "collectible": true,
+      "requires": [
+        "viral_crop"
+      ]
+    },
+    {
+      "id": "tira-imprenta",
+      "title": "Tira de imprenta",
+      "sceneId": "imprenta",
+      "initialState": "sobre mesa",
+      "collectible": true,
+      "requires": [
+        "layout_proof"
+      ]
+    },
+    {
+      "id": "cabecera-armada",
+      "title": "Cabecera ensamblada",
+      "sceneId": "archivo",
+      "initialState": "ausente",
+      "collectible": false
+    }
+  ],
+  "recipes": [
+    {
+      "id": "unir-tiras",
+      "inputs": [
+        "trozo-foto",
+        "tira-imprenta"
+      ],
+      "output": "cabecera-armada",
+      "reveals": "rearmar_cabecera",
+      "feedback": "Las marcas alinean revisión 4 y cabecera; la línea recortada queda restituida."
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "foto-original",
+      "left": "viral_crop",
+      "right": "original_crop",
+      "relations": [
+        {
+          "id": "parcial",
+          "label": "La foto es auténtica, pero omite el sujeto"
+        },
+        {
+          "id": "total",
+          "label": "La mancha demuestra que cerró todo el café"
+        }
+      ],
+      "correctRelation": "parcial",
+      "explanation": "La imagen procede del aviso; el recorte quita TERRAZA."
+    },
+    {
+      "id": "foto-imprenta",
+      "left": "viral_crop",
+      "right": "layout_proof",
+      "relations": [
+        {
+          "id": "parcial",
+          "label": "La imprenta sitúa una cabecera fuera del recorte"
+        },
+        {
+          "id": "version3",
+          "label": "El recorte pertenece a Patio, revisión 3"
+        }
+      ],
+      "correctRelation": "parcial",
+      "explanation": "La prueba de imprenta reconstruye la cabecera de revisión 4."
+    },
+    {
+      "id": "servicio-archivo",
+      "left": "dispatch_ledger",
+      "right": "original_crop",
+      "relations": [
+        {
+          "id": "canales",
+          "label": "Terraza cerrada; comedor y pedidos siguieron activos"
+        },
+        {
+          "id": "todo",
+          "label": "El cierre de la terraza cancela la entrega"
+        }
+      ],
+      "correctRelation": "canales",
+      "explanation": "Una restricción de terraza no explica una entrega ni el ticket posterior."
+    },
+    {
+      "id": "servicio-imprenta",
+      "left": "dispatch_ledger",
+      "right": "layout_proof",
+      "relations": [
+        {
+          "id": "canales",
+          "label": "Aviso de terraza y operación posterior son compatibles"
+        },
+        {
+          "id": "cancelado",
+          "label": "La prueba de imprenta anula la recepción"
+        }
+      ],
+      "correctRelation": "canales",
+      "explanation": "La prueba independiente y el recibo final cubren cuestiones distintas."
+    },
+    {
+      "id": "origen-foto",
+      "left": "archive_manifest",
+      "right": "viral_crop",
+      "relations": [
+        {
+          "id": "revision4",
+          "label": "La marca coincide con revisión 4, pero faltan filas"
+        },
+        {
+          "id": "completo",
+          "label": "La marca vuelve completo el recorte"
+        }
+      ],
+      "correctRelation": "revision4",
+      "explanation": "La marca y hora autentican el recorte, no su alcance."
+    },
+    {
+      "id": "cabecera-manifiesto",
+      "left": "archive_manifest",
+      "right": "rearmar_cabecera",
+      "relations": [
+        {
+          "id": "filas",
+          "label": "La cabecera reconstruida ocupa la fila que faltaba"
+        },
+        {
+          "id": "anterior",
+          "label": "La cabecera es de una revisión anterior"
+        }
+      ],
+      "correctRelation": "filas",
+      "explanation": "Las coordenadas de revisión 4 corresponden a las dos líneas."
+    },
+    {
+      "id": "servicio-ticket",
+      "left": "dispatch_ledger",
+      "right": "comedor_ticket",
+      "relations": [
+        {
+          "id": "continuidad",
+          "label": "Reparto y comedor siguieron operando"
+        },
+        {
+          "id": "cierre",
+          "label": "Ambos servicios cerraron"
+        }
+      ],
+      "correctRelation": "continuidad",
+      "explanation": "El pedido salió y fue recibido; el comedor registró una mesa atendida después de la foto."
+    }
+  ],
+  "claims": [
+    {
+      "id": "alcance",
+      "text": "La foto omite el área a la que se refiere el cierre",
+      "acceptedSets": [
+        [
+          "viral_crop",
+          "original_crop"
+        ],
+        [
+          "viral_crop",
+          "layout_proof"
+        ]
+      ],
+      "proofRoutes": [
+        {
+          "evidence": [
+            "viral_crop",
+            "original_crop"
+          ],
+          "interpretations": [
+            "foto-original"
+          ]
+        },
+        {
+          "evidence": [
+            "viral_crop",
+            "layout_proof"
+          ],
+          "interpretations": [
+            "foto-imprenta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "servicio",
+      "text": "El comedor y el reparto funcionaron después del aviso",
+      "acceptedSets": [
+        [
+          "dispatch_ledger",
+          "original_crop"
+        ],
+        [
+          "dispatch_ledger",
+          "layout_proof"
+        ],
+        [
+          "dispatch_ledger",
+          "comedor_ticket"
+        ]
+      ],
+      "proofRoutes": [
+        {
+          "evidence": [
+            "dispatch_ledger",
+            "original_crop"
+          ],
+          "interpretations": [
+            "servicio-archivo"
+          ]
+        },
+        {
+          "evidence": [
+            "dispatch_ledger",
+            "layout_proof"
+          ],
+          "interpretations": [
+            "servicio-imprenta"
+          ]
+        },
+        {
+          "evidence": [
+            "dispatch_ledger",
+            "comedor_ticket"
+          ],
+          "interpretations": [
+            "servicio-ticket"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "procedencia",
+      "text": "Una foto puede ser auténtica e incompleta",
+      "acceptedSets": [
+        [
+          "archive_manifest",
+          "viral_crop"
+        ]
+      ],
+      "requiresInterpretations": [
+        "origen-foto"
+      ]
+    },
+    {
+      "id": "reconstruccion",
+      "text": "La cabecera restaurada pertenece a la revisión vigente",
+      "acceptedSets": [
+        [
+          "archive_manifest",
+          "rearmar_cabecera"
+        ]
+      ],
+      "requiresInterpretations": [
+        "cabecera-manifiesto"
+      ]
+    }
+  ],
+  "modes": {
+    "casual": {
+      "required": [],
+      "objectives": [
+        "alcance",
+        "servicio"
+      ],
+      "dialogue": []
+    },
+    "normal": {
+      "required": [
+        "clasifica_fuente"
+      ],
+      "objectives": [
+        "alcance",
+        "servicio",
+        "procedencia"
+      ],
+      "dialogue": []
+    },
+    "expert": {
+      "required": [
+        "clasifica_fuente",
+        "rearmar_cabecera",
+        "comedor_ticket"
+      ],
+      "objectives": [
+        "alcance",
+        "servicio",
+        "procedencia",
+        "reconstruccion"
+      ],
+      "dialogue": []
+    }
+  },
+  "resolution": {
+    "prompts": [
+      {
+        "id": "aviso",
+        "question": "¿Qué comunicado corresponde a la revisión vigente?",
+        "options": [
+          {
+            "id": "terraza",
+            "label": "Terraza cerrada; comedor y pedidos abiertos"
+          },
+          {
+            "id": "todo",
+            "label": "Todo el café cerrado"
+          },
+          {
+            "id": "patio",
+            "label": "Patio cerrado; revisión antigua"
+          }
+        ],
+        "correct": "terraza"
+      }
+    ]
+  },
+  "conclusion": {
+    "text": "El aviso completo cerraba solo la terraza. El recorte auténtico quitó esa cabecera, mientras el comedor y las entregas continuaron. La autoría del recorte no quedó demostrada."
+  },
+  "hints": [
+    "viral_crop",
+    "archive_manifest",
+    "original_crop",
+    "dispatch_ledger",
+    "layout_proof"
+  ],
+  "hintStages": [
+    "Una imagen auténtica puede mostrar solo parte del aviso.",
+    "Compara la foto con la revisión y consulta qué ocurrió después del aviso.",
+    "La cabecera está encima del texto visible; confirma el servicio con una salida y recepción reales."
+  ]
+}

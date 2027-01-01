@@ -1,0 +1,1068 @@
+{
+  "schemaVersion": 2,
+  "adventures": [
+    {
+      "id": "receta-secreta",
+      "file": "receta-secreta.json",
+      "title": "El robo de la receta secreta",
+      "status": "piloto conservado",
+      "category": "misterio",
+      "engine": "mystery",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 5,
+        "max": 12
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "3.0.1"
+    },
+    {
+      "id": "C01",
+      "file": "C01.json",
+      "title": "El mural que cambió de acera",
+      "status": "prototipo sin validar",
+      "category": "misterio",
+      "engine": "mystery",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 5,
+        "max": 12
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "1.0.0-prototype"
+    },
+    {
+      "id": "C07",
+      "file": "C07.json",
+      "title": "El menú del lunes imposible",
+      "status": "Misterio experimental",
+      "category": "misterio",
+      "engine": "mystery",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 5,
+        "max": 12
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "3.3.0"
+    },
+    {
+      "id": "A06",
+      "file": "A06.json",
+      "title": "Biblioteca sin pasillos",
+      "status": "Escape room experimental",
+      "category": "escape",
+      "engine": "escape",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 5,
+        "max": 15
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "3.3.0"
+    },
+    {
+      "id": "ER05",
+      "file": "ER05.json",
+      "title": "Cámara de niebla de papel",
+      "status": "escape experimental · V3.2",
+      "category": "escape",
+      "engine": "escape",
+      "ageMin": 10,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 3,
+        "max": 15
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "3.3.0"
+    },
+    {
+      "id": "S01",
+      "file": "social-mesa-120.json",
+      "title": "La primera sobremesa",
+      "status": "experimental · Dot V1.5",
+      "category": "citas",
+      "engine": "social",
+      "contentVersion": "1.13.0-mesa",
+      "ageMin": 13,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [],
+      "confidence": {
+        "min": 1,
+        "max": 3
+      },
+      "playable": true,
+      "maxPlayers": 8
+    },
+    {
+      "id": "S02",
+      "file": "social-mesa-120.json",
+      "title": "Nuestro pequeño equipo",
+      "status": "experimental · Dot V1.5",
+      "category": "parejas",
+      "engine": "social",
+      "contentVersion": "1.13.0-mesa",
+      "ageMin": 13,
+      "players": {
+        "min": 2,
+        "max": 2
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [],
+      "confidence": {
+        "min": 1,
+        "max": 3
+      },
+      "playable": true
+    },
+    {
+      "id": "S03",
+      "file": "social-mesa-120.json",
+      "title": "¿Lo cuentas o lo inventas?",
+      "status": "experimental · Dot V1.5",
+      "category": "verdad_reto",
+      "engine": "social",
+      "contentVersion": "1.13.0-mesa",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [],
+      "confidence": {
+        "min": 1,
+        "max": 3
+      },
+      "playable": true
+    },
+    {
+      "id": "S04",
+      "file": "social-mesa-120.json",
+      "title": "Ese papel te queda",
+      "status": "experimental · Dot V1.5",
+      "category": "camaraderia",
+      "engine": "social",
+      "contentVersion": "1.13.0-mesa",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [],
+      "confidence": {
+        "min": 1,
+        "max": 3
+      },
+      "playable": true
+    },
+    {
+      "id": "S05",
+      "file": "social-dot19-dilemas.json",
+      "title": "Elige tu absurdo",
+      "status": "experimental · Dot V1.5",
+      "category": "dilemas",
+      "engine": "social",
+      "contentVersion": "1.8.1-dot19",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [],
+      "confidence": {
+        "min": 1,
+        "max": 3
+      },
+      "playable": true
+    },
+    {
+      "id": "S06",
+      "file": "social-mesa-120.json",
+      "title": "Misión entre platos",
+      "status": "experimental · Dot V1.5",
+      "category": "familia",
+      "engine": "social",
+      "contentVersion": "1.13.0-mesa",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [],
+      "confidence": {
+        "min": 1,
+        "max": 3
+      },
+      "playable": true
+    },
+    {
+      "id": "ME01",
+      "file": "ME01.json",
+      "title": "La valija de la marea",
+      "status": "experimental · Dot V1.5",
+      "category": "microescape",
+      "engine": "escape",
+      "contentVersion": "1.5.0",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 6
+      },
+      "duration": {
+        "min": 3,
+        "max": 5
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "confidence": null,
+      "playable": true
+    },
+    {
+      "id": "ME02",
+      "file": "ME02.json",
+      "title": "El teatro de las sombras",
+      "status": "experimental · Dot V1.5",
+      "category": "microescape",
+      "engine": "escape",
+      "contentVersion": "1.5.0",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 6
+      },
+      "duration": {
+        "min": 3,
+        "max": 5
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "confidence": null,
+      "playable": true
+    },
+    {
+      "id": "Q01",
+      "file": "trivia-140.json",
+      "title": "Cultura general",
+      "status": "experimental · V3.7",
+      "category": "cultura",
+      "engine": "trivia",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "6.0.0-sobremesa"
+    },
+    {
+      "id": "Q02",
+      "file": "trivia-140.json",
+      "title": "Mito o realidad",
+      "status": "experimental · V3.7",
+      "category": "cultura",
+      "engine": "trivia",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "playable": true,
+      "contentVersion": "6.0.0-sobremesa"
+    },
+    {
+      "id": "B01",
+      "title": "Cuatro cafés",
+      "engine": "classic",
+      "category": "clasicos",
+      "file": "tableros.json",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 2
+      },
+      "duration": {
+        "min": 2,
+        "max": 6
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.1.0-tableros",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Conecta cuatro fichas en línea."
+    },
+    {
+      "id": "B02",
+      "title": "Cierra la cuenta",
+      "engine": "classic",
+      "category": "clasicos",
+      "file": "tableros.json",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 2,
+        "max": 6
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.1.0-tableros",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Cierra cuadros y gana otra jugada."
+    },
+    {
+      "id": "B03",
+      "title": "Pares del menú",
+      "engine": "classic",
+      "category": "clasicos",
+      "file": "tableros.json",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 4
+      },
+      "duration": {
+        "min": 2,
+        "max": 6
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.1.0-tableros",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Encuentra las ocho parejas."
+    },
+    {
+      "id": "B04",
+      "title": "Del grano a la taza",
+      "engine": "classic",
+      "category": "clasicos",
+      "file": "tableros.json",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": {
+        "min": 2,
+        "max": 6
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.1.0-tableros",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Giren las piezas y conecten el camino."
+    },
+    {
+      "id": "P01",
+      "title": "¿Qué tanto me conoces?",
+      "engine": "classic",
+      "category": "camaraderia",
+      "file": "en-corto-140.json",
+      "ageMin": 13,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-corto",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Predice lo que dirá alguien más."
+    },
+    {
+      "id": "P02",
+      "title": "Opiniones divididas",
+      "engine": "classic",
+      "category": "camaraderia",
+      "file": "en-corto-140.json",
+      "ageMin": 13,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-corto",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Voten en secreto y comparen."
+    },
+    {
+      "id": "P03",
+      "title": "Chisme inventado",
+      "engine": "classic",
+      "category": "camaraderia",
+      "file": "en-corto-140.json",
+      "ageMin": 13,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-corto",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Inventen un chisme con un giro."
+    },
+    {
+      "id": "P04",
+      "title": "El ranking imposible",
+      "engine": "classic",
+      "category": "camaraderia",
+      "file": "en-corto-140.json",
+      "ageMin": 13,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-corto",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Ordenen tres opciones y comparen."
+    },
+    {
+      "id": "P05",
+      "title": "Tres pistas",
+      "engine": "classic",
+      "category": "camaraderia",
+      "file": "en-corto-140.json",
+      "ageMin": 13,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-corto",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Adivina con el menor número de pistas."
+    },
+    {
+      "id": "P06",
+      "title": "Reto exprés",
+      "engine": "classic",
+      "category": "camaraderia",
+      "file": "en-corto-140.json",
+      "ageMin": 13,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-corto",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Un reto sentado, con reloj opcional."
+    },
+    {
+      "id": "P07",
+      "title": "¿Tú qué harías?",
+      "engine": "classic",
+      "category": "camaraderia",
+      "file": "en-corto-140.json",
+      "ageMin": 13,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-corto",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Elige y defiende tu decisión."
+    },
+    {
+      "id": "P08",
+      "title": "Sin decirlo",
+      "engine": "classic",
+      "category": "camaraderia",
+      "file": "corto-120.json",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.2.0-corto",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Da pistas sin usar tres palabras prohibidas."
+    },
+    {
+      "id": "P09",
+      "title": "Ponlo en orden",
+      "engine": "classic",
+      "category": "camaraderia",
+      "file": "corto-120.json",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": {
+        "min": 3,
+        "max": 10
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.2.0-corto",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Descifra la pista y ordena tres piezas."
+    },
+    {
+      "id": "B05",
+      "title": "Luces del café",
+      "engine": "classic",
+      "category": "clasicos",
+      "file": "tableros.json",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "duration": {
+        "min": 2,
+        "max": 6
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.2.0-tableros",
+      "playable": true,
+      "status": "candidato",
+      "tagline": "Enciendan las nueve luces de cada mesa."
+    },
+    {
+      "id": "P10",
+      "title": "¿Qué suena?",
+      "tagline": "Mira el dibujo a escondidas. Imita su sonido para que lo adivinen.",
+      "engine": "classic",
+      "category": "camaraderia",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 2,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    },
+    {
+      "id": "P11",
+      "title": "Puro teatro",
+      "tagline": "Actúa sin hablar. ¿Adivinan qué te está pasando?",
+      "engine": "classic",
+      "category": "camaraderia",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 2,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    },
+    {
+      "id": "P12",
+      "title": "¿Me lees la mente?",
+      "tagline": "Elige en secreto. Alguien más intenta adivinar tu respuesta.",
+      "engine": "classic",
+      "category": "camaraderia",
+      "ageMin": 6,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 2,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    },
+    {
+      "id": "P13",
+      "title": "¿Te animas?",
+      "tagline": "Elige una verdad o un reto. El giro se revela después.",
+      "engine": "classic",
+      "category": "verdad_reto",
+      "ageMin": 13,
+      "players": {
+        "min": 2,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 2,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    },
+    {
+      "id": "P14",
+      "title": "Pasaporte en pistas",
+      "tagline": "Adivina el país. Cada pista que guardes suma un punto extra.",
+      "engine": "classic",
+      "category": "cultura",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 2,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    },
+    {
+      "id": "P15",
+      "title": "La cuenta, porfa",
+      "tagline": "Reparte una pizza, calcula cambios y rescata el pedido.",
+      "engine": "classic",
+      "category": "cultura",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 2,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    },
+    {
+      "id": "P16",
+      "title": "El detalle delator",
+      "tagline": "Lee la escena. Encuentra la única explicación que encaja.",
+      "engine": "classic",
+      "category": "misterio",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 2,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    },
+    {
+      "id": "P17",
+      "title": "¿Qué desapareció?",
+      "tagline": "Mira la bandeja. Cúbrela y encuentra el dibujo que falta.",
+      "engine": "classic",
+      "category": "camaraderia",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 2,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    },
+    {
+      "id": "P18",
+      "title": "Letras al vuelo",
+      "tagline": "Toca las letras para descubrir la palabra escondida.",
+      "engine": "classic",
+      "category": "camaraderia",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 2,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    },
+    {
+      "id": "B06",
+      "title": "La ruta del café",
+      "tagline": "Lleva el café a la salida y visita cada mesa una sola vez.",
+      "engine": "classic",
+      "category": "clasicos",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 2,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    },
+    {
+      "id": "P19",
+      "title": "¿Dónde estamos?",
+      "tagline": "Reconoce monumentos y lugares del mundo.",
+      "engine": "classic",
+      "category": "cultura",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 3,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    },
+    {
+      "id": "P21",
+      "title": "Sabores del mundo",
+      "tagline": "Reconoce platillos y descubre qué llevan.",
+      "engine": "classic",
+      "category": "cultura",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 3,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    },
+    {
+      "id": "P20",
+      "title": "¿Qué llegó primero?",
+      "tagline": "Ordena tres momentos de la historia, del más antiguo al más reciente.",
+      "engine": "classic",
+      "category": "cultura",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 3,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    },
+    {
+      "id": "P22",
+      "title": "Aunque no lo creas",
+      "tagline": "Descubre explicaciones sorprendentes de cosas cotidianas.",
+      "engine": "classic",
+      "category": "cultura",
+      "ageMin": 6,
+      "players": {
+        "min": 1,
+        "max": 8
+      },
+      "file": "fiesta-140.json",
+      "duration": {
+        "min": 3,
+        "max": 8
+      },
+      "difficulties": [
+        "casual",
+        "normal",
+        "expert"
+      ],
+      "contentVersion": "1.4.0-fiesta",
+      "playable": true,
+      "status": "disponible"
+    }
+  ]
+}
